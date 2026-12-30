@@ -1,0 +1,95 @@
+{
+  "format": "electrical-lab",
+  "version": 2,
+  "profile": "iec",
+  "name": "D flip-flop · sample and hold",
+  "components": [
+    {
+      "id": "d",
+      "type": "logicInput",
+      "x": 160,
+      "y": 180,
+      "tag": "D",
+      "rot": 0
+    },
+    {
+      "id": "clk",
+      "type": "logicInput",
+      "x": 160,
+      "y": 220,
+      "tag": "CLK",
+      "rot": 0
+    },
+    {
+      "id": "ff",
+      "type": "flipD",
+      "x": 340,
+      "y": 200,
+      "tag": "U1",
+      "rot": 0
+    },
+    {
+      "id": "q",
+      "type": "logicProbe",
+      "x": 520,
+      "y": 180,
+      "tag": "Q",
+      "rot": 0
+    },
+    {
+      "id": "qn",
+      "type": "logicProbe",
+      "x": 520,
+      "y": 220,
+      "tag": "Q̅",
+      "rot": 0
+    }
+  ],
+  "wires": [
+    {
+      "id": "tw1",
+      "a": [
+        200,
+        180
+      ],
+      "b": [
+        300,
+        180
+      ]
+    },
+    {
+      "id": "tw2",
+      "a": [
+        200,
+        220
+      ],
+      "b": [
+        300,
+        220
+      ]
+    },
+    {
+      "id": "tw3",
+      "a": [
+        380,
+        180
+      ],
+      "b": [
+        480,
+        180
+      ]
+    },
+    {
+      "id": "tw4",
+      "a": [
+        380,
+        220
+      ],
+      "b": [
+        480,
+        220
+      ]
+    }
+  ],
+  "solver": "electronic"
+}
