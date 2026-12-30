@@ -1,0 +1,4459 @@
+{
+  "sources": {
+    "EATON": {
+      "title": "Eaton — Machinery Equipment for North America, Fig. 15 (2015), Wiring Manual 06/11 pp. 9-30–31",
+      "url": "https://www.eaton.com/content/dam/eaton/markets/machinebuilding/protect-personnel-assets-and-machine-reliability/documents/documents-english-language/WP027007en_final_mar2015.pdf#page=25"
+    },
+    "SIEMENS": {
+      "title": "Siemens Industrial Controls Catalog, p. 19/24 — visual comparison",
+      "url": "https://www.motorsandcontrol.com/media/document/file/catalogs/siemens_industrial_controls/19_24.pdf"
+    },
+    "ROCKWELL": {
+      "title": "Rockwell Automation IC-AT001B-EN-P (2021), pp. 37–44 — IEC/NEMA cross-reference (text descriptions)",
+      "url": "https://literature.rockwellautomation.com/idc/groups/literature/documents/at/ic-at001_-en-p.pdf#page=40"
+    },
+    "F2007": {
+      "title": "IS/IEC 60947-5-2:2007, informative Annex F, Fig. F.1 — superseded edition",
+      "url": "https://law.resource.org/pub/in/bis/S05/is.iec.60947.5.2.2007.pdf#page=108"
+    },
+    "F2019": {
+      "title": "IEC 60947-5-2:2019 — Annex F updated; full current text not accessed",
+      "url": "https://webstore.iec.ch/en/publication/32517"
+    },
+    "IECDB": {
+      "title": "IEC 60617 official subscription database — normative references not fully accessed",
+      "url": "https://std.iec.ch/grasymb/grasymb.nsf/Welcome?OpenPage"
+    }
+  },
+  "records": [
+    {
+      "type": "pos",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "IECDB"
+      ],
+      "tr": "Yaygın devre gösterimi; tam norm referans numarası doğrulanmadı.",
+      "en": "Conventional circuit notation; exact normative identity not verified."
+    },
+    {
+      "type": "pos",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "IECDB"
+      ],
+      "tr": "Yaygın devre gösterimi; tam norm referans numarası doğrulanmadı.",
+      "en": "Conventional circuit notation; exact normative identity not verified."
+    },
+    {
+      "type": "neg",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "IECDB"
+      ],
+      "tr": "Yaygın devre gösterimi; tam norm referans numarası doğrulanmadı.",
+      "en": "Conventional circuit notation; exact normative identity not verified."
+    },
+    {
+      "type": "neg",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "IECDB"
+      ],
+      "tr": "Yaygın devre gösterimi; tam norm referans numarası doğrulanmadı.",
+      "en": "Conventional circuit notation; exact normative identity not verified."
+    },
+    {
+      "type": "pulseDC",
+      "profile": "iec",
+      "status": "draft",
+      "sources": [],
+      "tr": "Özgün eğitim amaçlı fonksiyon bloğu; gerçek cihaz pin dizilimi veya norm belgesi değildir.",
+      "en": "Original educational function block; not an actual device pinout or certified symbol."
+    },
+    {
+      "type": "pulseDC",
+      "profile": "ansi",
+      "status": "draft",
+      "sources": [],
+      "tr": "Özgün eğitim amaçlı fonksiyon bloğu; gerçek cihaz pin dizilimi veya norm belgesi değildir.",
+      "en": "Original educational function block; not an actual device pinout or certified symbol."
+    },
+    {
+      "type": "servoPulse",
+      "profile": "iec",
+      "status": "draft",
+      "sources": [],
+      "tr": "Özgün eğitim amaçlı fonksiyon bloğu; gerçek cihaz pin dizilimi veya norm belgesi değildir.",
+      "en": "Original educational function block; not an actual device pinout or certified symbol."
+    },
+    {
+      "type": "servoPulse",
+      "profile": "ansi",
+      "status": "draft",
+      "sources": [],
+      "tr": "Özgün eğitim amaçlı fonksiyon bloğu; gerçek cihaz pin dizilimi veya norm belgesi değildir.",
+      "en": "Original educational function block; not an actual device pinout or certified symbol."
+    },
+    {
+      "type": "logicInput",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "logicInput",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "logicInput3",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "logicInput3",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "logicProbe3",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "logicProbe3",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "logicProbe",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "logicProbe",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "opAmp",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "opAmp",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "logicNot",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "logicNot",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "logicAND2",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "logicAND2",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "logicAND3",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "logicAND3",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "logicAND4",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "logicAND4",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "logicNAND2",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "logicNAND2",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "logicNAND3",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "logicNAND3",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "logicNAND4",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "logicNAND4",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "logicOR2",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "logicOR2",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "logicOR3",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "logicOR3",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "logicOR4",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "logicOR4",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "logicNOR2",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "logicNOR2",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "logicNOR3",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "logicNOR3",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "logicNOR4",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "logicNOR4",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "logicXOR2",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "logicXOR2",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "logicXOR3",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "logicXOR3",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "logicXOR4",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "logicXOR4",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "logicXNOR2",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "logicXNOR2",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "logicXNOR3",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "logicXNOR3",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "logicXNOR4",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "logicXNOR4",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "flipD",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "flipD",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "flipDR",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "flipDR",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "flipJK",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "flipJK",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "flipJKR",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "flipJKR",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "latchSR",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "latchSR",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "counter4",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "counter4",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "counter2",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "counter2",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "counter3",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "counter3",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "counter5",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "counter5",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "counter6",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "counter6",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "counter8",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "counter8",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "ring10",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "ring10",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "timer555",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "timer555",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "analogSwitch",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "analogSwitch",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "ccII",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "ccII",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "vcvs",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "vcvs",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "vccs",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "vccs",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "cccs",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "cccs",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "ccvs",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "ccvs",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "elRelay1",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "elRelay1",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "elRelay2",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "elRelay2",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "elRelay3",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "elRelay3",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "elRelay4",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "elRelay4",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "spdt",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL",
+        "EATON",
+        "SIEMENS"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "spdt",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL",
+        "EATON",
+        "SIEMENS"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "display2",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "display2",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "display3",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "display3",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "display4",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "display4",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "display5",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "display5",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "display6",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "display6",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "display8",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "display8",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "currentSource",
+      "profile": "iec",
+      "status": "draft",
+      "sources": [],
+      "tr": "Yaygın elektronik gösterim; resmî IEC/ANSI kimliği doğrulanmadı.",
+      "en": "Conventional electronic notation; formal IEC/ANSI identity not verified."
+    },
+    {
+      "type": "currentSource",
+      "profile": "ansi",
+      "status": "draft",
+      "sources": [],
+      "tr": "Yaygın elektronik gösterim; resmî IEC/ANSI kimliği doğrulanmadı.",
+      "en": "Conventional electronic notation; formal IEC/ANSI identity not verified."
+    },
+    {
+      "type": "battery",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "IECDB"
+      ],
+      "tr": "Yaygın devre gösterimi; tam norm referans numarası doğrulanmadı.",
+      "en": "Conventional circuit notation; exact normative identity not verified."
+    },
+    {
+      "type": "battery",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "IECDB"
+      ],
+      "tr": "Yaygın devre gösterimi; tam norm referans numarası doğrulanmadı.",
+      "en": "Conventional circuit notation; exact normative identity not verified."
+    },
+    {
+      "type": "earth",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "IECDB"
+      ],
+      "tr": "Yaygın devre gösterimi; tam norm referans numarası doğrulanmadı.",
+      "en": "Conventional circuit notation; exact normative identity not verified."
+    },
+    {
+      "type": "earth",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "IECDB"
+      ],
+      "tr": "Yaygın devre gösterimi; tam norm referans numarası doğrulanmadı.",
+      "en": "Conventional circuit notation; exact normative identity not verified."
+    },
+    {
+      "type": "ac1",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "IECDB"
+      ],
+      "tr": "Yaygın devre gösterimi; tam norm referans numarası doğrulanmadı.",
+      "en": "Conventional circuit notation; exact normative identity not verified."
+    },
+    {
+      "type": "ac1",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "IECDB"
+      ],
+      "tr": "Yaygın devre gösterimi; tam norm referans numarası doğrulanmadı.",
+      "en": "Conventional circuit notation; exact normative identity not verified."
+    },
+    {
+      "type": "ac3",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "IECDB"
+      ],
+      "tr": "Yaygın devre gösterimi; tam norm referans numarası doğrulanmadı.",
+      "en": "Conventional circuit notation; exact normative identity not verified."
+    },
+    {
+      "type": "ac3",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "IECDB"
+      ],
+      "tr": "Yaygın devre gösterimi; tam norm referans numarası doğrulanmadı.",
+      "en": "Conventional circuit notation; exact normative identity not verified."
+    },
+    {
+      "type": "pe",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "IECDB"
+      ],
+      "tr": "Yaygın devre gösterimi; tam norm referans numarası doğrulanmadı.",
+      "en": "Conventional circuit notation; exact normative identity not verified."
+    },
+    {
+      "type": "pe",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "IECDB"
+      ],
+      "tr": "Yaygın devre gösterimi; tam norm referans numarası doğrulanmadı.",
+      "en": "Conventional circuit notation; exact normative identity not verified."
+    },
+    {
+      "type": "transformer",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "transformer",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "transformerSat",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "transformerSat",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "transformer3",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "transformer3",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "transformer3Sat",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "transformer3Sat",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "rectifier",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "rectifier",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "psu",
+      "profile": "iec",
+      "status": "draft",
+      "sources": [],
+      "tr": "İşlevsel, uçları ayrı çizim; tam norm şekli ve cihaz varyantı doğrulanmadı.",
+      "en": "Functional drawing with explicit terminals; exact standard symbol and variant unverified."
+    },
+    {
+      "type": "psu",
+      "profile": "ansi",
+      "status": "draft",
+      "sources": [],
+      "tr": "İşlevsel, uçları ayrı çizim; tam norm şekli ve cihaz varyantı doğrulanmadı.",
+      "en": "Functional drawing with explicit terminals; exact standard symbol and variant unverified."
+    },
+    {
+      "type": "no",
+      "profile": "iec",
+      "status": "compared",
+      "sources": [
+        "EATON",
+        "SIEMENS"
+      ],
+      "tr": "Üretici çizimiyle biçim karşılaştırıldı; resmî norm kimliği/onayı yok.",
+      "en": "Geometry compared with manufacturer illustrations; no formal symbol ID or conformity."
+    },
+    {
+      "type": "no",
+      "profile": "ansi",
+      "status": "compared",
+      "sources": [
+        "EATON",
+        "SIEMENS"
+      ],
+      "tr": "Üretici çizimiyle biçim karşılaştırıldı; resmî norm kimliği/onayı yok.",
+      "en": "Geometry compared with manufacturer illustrations; no formal symbol ID or conformity."
+    },
+    {
+      "type": "nc",
+      "profile": "iec",
+      "status": "compared",
+      "sources": [
+        "EATON",
+        "SIEMENS"
+      ],
+      "tr": "Üretici çizimiyle biçim karşılaştırıldı; resmî norm kimliği/onayı yok.",
+      "en": "Geometry compared with manufacturer illustrations; no formal symbol ID or conformity."
+    },
+    {
+      "type": "nc",
+      "profile": "ansi",
+      "status": "compared",
+      "sources": [
+        "EATON",
+        "SIEMENS"
+      ],
+      "tr": "Üretici çizimiyle biçim karşılaştırıldı; resmî norm kimliği/onayı yok.",
+      "en": "Geometry compared with manufacturer illustrations; no formal symbol ID or conformity."
+    },
+    {
+      "type": "comboButton",
+      "profile": "iec",
+      "status": "compared",
+      "sources": [
+        "EATON",
+        "SIEMENS"
+      ],
+      "tr": "Üretici çizimiyle biçim karşılaştırıldı; resmî norm kimliği/onayı yok.",
+      "en": "Geometry compared with manufacturer illustrations; no formal symbol ID or conformity."
+    },
+    {
+      "type": "comboButton",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "EATON",
+        "SIEMENS"
+      ],
+      "tr": "İki kontak, ortak mekanik bağ; iki kutuplu cihaz yerleşimi uyarlaması.",
+      "en": "Two contacts with common mechanical linkage; two-pole adaptation."
+    },
+    {
+      "type": "estop",
+      "profile": "iec",
+      "status": "compared",
+      "sources": [
+        "EATON",
+        "SIEMENS"
+      ],
+      "tr": "Üretici çizimiyle biçim karşılaştırıldı; resmî norm kimliği/onayı yok.",
+      "en": "Geometry compared with manufacturer illustrations; no formal symbol ID or conformity."
+    },
+    {
+      "type": "estop",
+      "profile": "ansi",
+      "status": "compared",
+      "sources": [
+        "EATON",
+        "SIEMENS"
+      ],
+      "tr": "Üretici çizimiyle biçim karşılaştırıldı; resmî norm kimliği/onayı yok.",
+      "en": "Geometry compared with manufacturer illustrations; no formal symbol ID or conformity."
+    },
+    {
+      "type": "switch",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL",
+        "EATON",
+        "SIEMENS"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "switch",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL",
+        "EATON",
+        "SIEMENS"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "switch2",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL",
+        "EATON",
+        "SIEMENS"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "switch2",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL",
+        "EATON",
+        "SIEMENS"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "switch3",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL",
+        "EATON",
+        "SIEMENS"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "switch3",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL",
+        "EATON",
+        "SIEMENS"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "changeover",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL",
+        "EATON",
+        "SIEMENS"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "changeover",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL",
+        "EATON",
+        "SIEMENS"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "limitNO",
+      "profile": "iec",
+      "status": "compared",
+      "sources": [
+        "EATON",
+        "SIEMENS"
+      ],
+      "tr": "Üretici çizimiyle biçim karşılaştırıldı; resmî norm kimliği/onayı yok.",
+      "en": "Geometry compared with manufacturer illustrations; no formal symbol ID or conformity."
+    },
+    {
+      "type": "limitNO",
+      "profile": "ansi",
+      "status": "compared",
+      "sources": [
+        "EATON",
+        "SIEMENS"
+      ],
+      "tr": "Üretici çizimiyle biçim karşılaştırıldı; resmî norm kimliği/onayı yok.",
+      "en": "Geometry compared with manufacturer illustrations; no formal symbol ID or conformity."
+    },
+    {
+      "type": "limitNC",
+      "profile": "iec",
+      "status": "compared",
+      "sources": [
+        "EATON",
+        "SIEMENS"
+      ],
+      "tr": "Üretici çizimiyle biçim karşılaştırıldı; resmî norm kimliği/onayı yok.",
+      "en": "Geometry compared with manufacturer illustrations; no formal symbol ID or conformity."
+    },
+    {
+      "type": "limitNC",
+      "profile": "ansi",
+      "status": "compared",
+      "sources": [
+        "EATON",
+        "SIEMENS"
+      ],
+      "tr": "Üretici çizimiyle biçim karşılaştırıldı; resmî norm kimliği/onayı yok.",
+      "en": "Geometry compared with manufacturer illustrations; no formal symbol ID or conformity."
+    },
+    {
+      "type": "proxNO",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "Genel yakınlık algılama bloğu, ideal kontak.",
+      "en": "Qualified process switch or generic proximity detection block; ideal contact adaptation."
+    },
+    {
+      "type": "proxNO",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "Genel yakınlık algılama bloğu, ideal kontak.",
+      "en": "Qualified process switch or generic proximity detection block; ideal contact adaptation."
+    },
+    {
+      "type": "proxNC",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "Genel yakınlık algılama bloğu, ideal kontak.",
+      "en": "Qualified process switch or generic proximity detection block; ideal contact adaptation."
+    },
+    {
+      "type": "proxNC",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "Genel yakınlık algılama bloğu, ideal kontak.",
+      "en": "Qualified process switch or generic proximity detection block; ideal contact adaptation."
+    },
+    {
+      "type": "pressure",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "Proses şalteri; mekanik kontak ile ölçülen büyüklük ayrıldı, çizim uyarlaması.",
+      "en": "Qualified process switch or generic proximity detection block; ideal contact adaptation."
+    },
+    {
+      "type": "pressure",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "Proses şalteri; mekanik kontak ile ölçülen büyüklük ayrıldı, çizim uyarlaması.",
+      "en": "Qualified process switch or generic proximity detection block; ideal contact adaptation."
+    },
+    {
+      "type": "temp",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "Proses şalteri; mekanik kontak ile ölçülen büyüklük ayrıldı, çizim uyarlaması.",
+      "en": "Qualified process switch or generic proximity detection block; ideal contact adaptation."
+    },
+    {
+      "type": "temp",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "Proses şalteri; mekanik kontak ile ölçülen büyüklük ayrıldı, çizim uyarlaması.",
+      "en": "Qualified process switch or generic proximity detection block; ideal contact adaptation."
+    },
+    {
+      "type": "level",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "Proses şalteri; mekanik kontak ile ölçülen büyüklük ayrıldı, çizim uyarlaması.",
+      "en": "Qualified process switch or generic proximity detection block; ideal contact adaptation."
+    },
+    {
+      "type": "level",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "Proses şalteri; mekanik kontak ile ölçülen büyüklük ayrıldı, çizim uyarlaması.",
+      "en": "Qualified process switch or generic proximity detection block; ideal contact adaptation."
+    },
+    {
+      "type": "contact",
+      "profile": "iec",
+      "status": "compared",
+      "sources": [
+        "EATON",
+        "SIEMENS"
+      ],
+      "tr": "Üretici çizimiyle biçim karşılaştırıldı; resmî norm kimliği/onayı yok.",
+      "en": "Geometry compared with manufacturer illustrations; no formal symbol ID or conformity."
+    },
+    {
+      "type": "contact",
+      "profile": "ansi",
+      "status": "compared",
+      "sources": [
+        "EATON",
+        "SIEMENS"
+      ],
+      "tr": "Üretici çizimiyle biçim karşılaştırıldı; resmî norm kimliği/onayı yok.",
+      "en": "Geometry compared with manufacturer illustrations; no formal symbol ID or conformity."
+    },
+    {
+      "type": "contactNC",
+      "profile": "iec",
+      "status": "compared",
+      "sources": [
+        "EATON",
+        "SIEMENS"
+      ],
+      "tr": "Üretici çizimiyle biçim karşılaştırıldı; resmî norm kimliği/onayı yok.",
+      "en": "Geometry compared with manufacturer illustrations; no formal symbol ID or conformity."
+    },
+    {
+      "type": "contactNC",
+      "profile": "ansi",
+      "status": "compared",
+      "sources": [
+        "EATON",
+        "SIEMENS"
+      ],
+      "tr": "Üretici çizimiyle biçim karşılaştırıldı; resmî norm kimliği/onayı yok.",
+      "en": "Geometry compared with manufacturer illustrations; no formal symbol ID or conformity."
+    },
+    {
+      "type": "contactCombo",
+      "profile": "iec",
+      "status": "compared",
+      "sources": [
+        "EATON",
+        "SIEMENS"
+      ],
+      "tr": "Üretici çizimiyle biçim karşılaştırıldı; resmî norm kimliği/onayı yok.",
+      "en": "Geometry compared with manufacturer illustrations; no formal symbol ID or conformity."
+    },
+    {
+      "type": "contactCombo",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "EATON",
+        "SIEMENS"
+      ],
+      "tr": "İki kontak, ortak mekanik bağ; iki kutuplu cihaz yerleşimi uyarlaması.",
+      "en": "Two contacts with common mechanical linkage; two-pole adaptation."
+    },
+    {
+      "type": "contactCO",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL",
+        "EATON",
+        "SIEMENS"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "contactCO",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL",
+        "EATON",
+        "SIEMENS"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "contact2",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "EATON",
+        "SIEMENS"
+      ],
+      "tr": "İki kontak, ortak mekanik bağ; iki kutuplu cihaz yerleşimi uyarlaması.",
+      "en": "Two contacts with common mechanical linkage; two-pole adaptation."
+    },
+    {
+      "type": "contact2",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "EATON",
+        "SIEMENS"
+      ],
+      "tr": "İki kontak, ortak mekanik bağ; iki kutuplu cihaz yerleşimi uyarlaması.",
+      "en": "Two contacts with common mechanical linkage; two-pole adaptation."
+    },
+    {
+      "type": "contact3",
+      "profile": "iec",
+      "status": "compared",
+      "sources": [
+        "SIEMENS",
+        "EATON"
+      ],
+      "tr": "Üretici çizimiyle biçim karşılaştırıldı; resmî norm kimliği/onayı yok.",
+      "en": "Geometry compared with manufacturer illustrations; no formal symbol ID or conformity."
+    },
+    {
+      "type": "contact3",
+      "profile": "ansi",
+      "status": "compared",
+      "sources": [
+        "SIEMENS",
+        "EATON"
+      ],
+      "tr": "Üretici çizimiyle biçim karşılaştırıldı; resmî norm kimliği/onayı yok.",
+      "en": "Geometry compared with manufacturer illustrations; no formal symbol ID or conformity."
+    },
+    {
+      "type": "contact4",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "EATON",
+        "SIEMENS"
+      ],
+      "tr": "İki kontak, ortak mekanik bağ; iki kutuplu cihaz yerleşimi uyarlaması.",
+      "en": "Two contacts with common mechanical linkage; two-pole adaptation."
+    },
+    {
+      "type": "contact4",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "EATON",
+        "SIEMENS"
+      ],
+      "tr": "İki kontak, ortak mekanik bağ; iki kutuplu cihaz yerleşimi uyarlaması.",
+      "en": "Two contacts with common mechanical linkage; two-pole adaptation."
+    },
+    {
+      "type": "timerNO",
+      "profile": "iec",
+      "status": "compared",
+      "sources": [
+        "SIEMENS",
+        "EATON"
+      ],
+      "tr": "Üretici çizimiyle biçim karşılaştırıldı; resmî norm kimliği/onayı yok.",
+      "en": "Geometry compared with manufacturer illustrations; no formal symbol ID or conformity."
+    },
+    {
+      "type": "timerNO",
+      "profile": "ansi",
+      "status": "compared",
+      "sources": [
+        "SIEMENS",
+        "EATON"
+      ],
+      "tr": "Üretici çizimiyle biçim karşılaştırıldı; resmî norm kimliği/onayı yok.",
+      "en": "Geometry compared with manufacturer illustrations; no formal symbol ID or conformity."
+    },
+    {
+      "type": "timerNC",
+      "profile": "iec",
+      "status": "compared",
+      "sources": [
+        "SIEMENS",
+        "EATON"
+      ],
+      "tr": "Üretici çizimiyle biçim karşılaştırıldı; resmî norm kimliği/onayı yok.",
+      "en": "Geometry compared with manufacturer illustrations; no formal symbol ID or conformity."
+    },
+    {
+      "type": "timerNC",
+      "profile": "ansi",
+      "status": "compared",
+      "sources": [
+        "SIEMENS",
+        "EATON"
+      ],
+      "tr": "Üretici çizimiyle biçim karşılaştırıldı; resmî norm kimliği/onayı yok.",
+      "en": "Geometry compared with manufacturer illustrations; no formal symbol ID or conformity."
+    },
+    {
+      "type": "coil",
+      "profile": "iec",
+      "status": "compared",
+      "sources": [
+        "EATON",
+        "SIEMENS"
+      ],
+      "tr": "Üretici çizimiyle biçim karşılaştırıldı; resmî norm kimliği/onayı yok.",
+      "en": "Geometry compared with manufacturer illustrations; no formal symbol ID or conformity."
+    },
+    {
+      "type": "coil",
+      "profile": "ansi",
+      "status": "compared",
+      "sources": [
+        "EATON",
+        "SIEMENS"
+      ],
+      "tr": "Üretici çizimiyle biçim karşılaştırıldı; resmî norm kimliği/onayı yok.",
+      "en": "Geometry compared with manufacturer illustrations; no formal symbol ID or conformity."
+    },
+    {
+      "type": "acCoil",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "EATON",
+        "SIEMENS"
+      ],
+      "tr": "AC anma gerilimli bobin için bağımsız eğitim uyarlaması; üretici pin ve norm onayı değil.",
+      "en": "Independent educational adaptation of a rated AC coil; not a certified manufacturer pinout or symbol."
+    },
+    {
+      "type": "acCoil",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "EATON",
+        "SIEMENS"
+      ],
+      "tr": "AC anma gerilimli bobin için bağımsız eğitim uyarlaması; üretici pin ve norm onayı değil.",
+      "en": "Independent educational adaptation of a rated AC coil; not a certified manufacturer pinout or symbol."
+    },
+    {
+      "type": "solenoid",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "solenoid",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "timerOn",
+      "profile": "iec",
+      "status": "compared",
+      "sources": [
+        "SIEMENS",
+        "EATON"
+      ],
+      "tr": "Üretici çizimiyle biçim karşılaştırıldı; resmî norm kimliği/onayı yok.",
+      "en": "Geometry compared with manufacturer illustrations; no formal symbol ID or conformity."
+    },
+    {
+      "type": "timerOn",
+      "profile": "ansi",
+      "status": "compared",
+      "sources": [
+        "SIEMENS",
+        "EATON"
+      ],
+      "tr": "Üretici çizimiyle biçim karşılaştırıldı; resmî norm kimliği/onayı yok.",
+      "en": "Geometry compared with manufacturer illustrations; no formal symbol ID or conformity."
+    },
+    {
+      "type": "timerOff",
+      "profile": "iec",
+      "status": "compared",
+      "sources": [
+        "SIEMENS",
+        "EATON"
+      ],
+      "tr": "Üretici çizimiyle biçim karşılaştırıldı; resmî norm kimliği/onayı yok.",
+      "en": "Geometry compared with manufacturer illustrations; no formal symbol ID or conformity."
+    },
+    {
+      "type": "timerOff",
+      "profile": "ansi",
+      "status": "compared",
+      "sources": [
+        "SIEMENS",
+        "EATON"
+      ],
+      "tr": "Üretici çizimiyle biçim karşılaştırıldı; resmî norm kimliği/onayı yok.",
+      "en": "Geometry compared with manufacturer illustrations; no formal symbol ID or conformity."
+    },
+    {
+      "type": "acTimerOn",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "acTimerOn",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "acTimerOff",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "acTimerOff",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "fuse",
+      "profile": "iec",
+      "status": "compared",
+      "sources": [
+        "SIEMENS",
+        "EATON"
+      ],
+      "tr": "Üretici çizimiyle biçim karşılaştırıldı; resmî norm kimliği/onayı yok.",
+      "en": "Geometry compared with manufacturer illustrations; no formal symbol ID or conformity."
+    },
+    {
+      "type": "fuse",
+      "profile": "ansi",
+      "status": "compared",
+      "sources": [
+        "SIEMENS",
+        "EATON"
+      ],
+      "tr": "Üretici çizimiyle biçim karşılaştırıldı; resmî norm kimliği/onayı yok.",
+      "en": "Geometry compared with manufacturer illustrations; no formal symbol ID or conformity."
+    },
+    {
+      "type": "fuse3",
+      "profile": "iec",
+      "status": "compared",
+      "sources": [
+        "SIEMENS",
+        "EATON"
+      ],
+      "tr": "Üretici çizimiyle biçim karşılaştırıldı; resmî norm kimliği/onayı yok.",
+      "en": "Geometry compared with manufacturer illustrations; no formal symbol ID or conformity."
+    },
+    {
+      "type": "fuse3",
+      "profile": "ansi",
+      "status": "compared",
+      "sources": [
+        "SIEMENS",
+        "EATON"
+      ],
+      "tr": "Üretici çizimiyle biçim karşılaştırıldı; resmî norm kimliği/onayı yok.",
+      "en": "Geometry compared with manufacturer illustrations; no formal symbol ID or conformity."
+    },
+    {
+      "type": "breaker",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL",
+        "EATON",
+        "SIEMENS"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "breaker",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL",
+        "EATON",
+        "SIEMENS"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "breaker2",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL",
+        "EATON",
+        "SIEMENS"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "breaker2",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL",
+        "EATON",
+        "SIEMENS"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "breaker3",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL",
+        "EATON",
+        "SIEMENS"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "breaker3",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL",
+        "EATON",
+        "SIEMENS"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "overload",
+      "profile": "iec",
+      "status": "compared",
+      "sources": [
+        "SIEMENS",
+        "EATON"
+      ],
+      "tr": "Üretici çizimiyle biçim karşılaştırıldı; resmî norm kimliği/onayı yok.",
+      "en": "Geometry compared with manufacturer illustrations; no formal symbol ID or conformity."
+    },
+    {
+      "type": "overload",
+      "profile": "ansi",
+      "status": "compared",
+      "sources": [
+        "SIEMENS",
+        "EATON"
+      ],
+      "tr": "Üretici çizimiyle biçim karşılaştırıldı; resmî norm kimliği/onayı yok.",
+      "en": "Geometry compared with manufacturer illustrations; no formal symbol ID or conformity."
+    },
+    {
+      "type": "phaseRelay",
+      "profile": "iec",
+      "status": "draft",
+      "sources": [],
+      "tr": "Özgün üç faz izleme bloğu; tam norm şekli ve üretici uç dizilimi doğrulanmadı.",
+      "en": "Original three-phase monitoring function block; exact normative symbol and device terminals unverified."
+    },
+    {
+      "type": "phaseRelay",
+      "profile": "ansi",
+      "status": "draft",
+      "sources": [],
+      "tr": "Özgün üç faz izleme bloğu; tam norm şekli ve üretici uç dizilimi doğrulanmadı.",
+      "en": "Original three-phase monitoring function block; exact normative symbol and device terminals unverified."
+    },
+    {
+      "type": "overloadNC",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL",
+        "EATON",
+        "SIEMENS"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "overloadNC",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL",
+        "EATON",
+        "SIEMENS"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "overloadNO",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL",
+        "EATON",
+        "SIEMENS"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "overloadNO",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL",
+        "EATON",
+        "SIEMENS"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "rcd",
+      "profile": "iec",
+      "status": "draft",
+      "sources": [],
+      "tr": "İşlevsel, uçları ayrı çizim; tam norm şekli ve cihaz varyantı doğrulanmadı.",
+      "en": "Functional drawing with explicit terminals; exact standard symbol and variant unverified."
+    },
+    {
+      "type": "rcd",
+      "profile": "ansi",
+      "status": "draft",
+      "sources": [],
+      "tr": "İşlevsel, uçları ayrı çizim; tam norm şekli ve cihaz varyantı doğrulanmadı.",
+      "en": "Functional drawing with explicit terminals; exact standard symbol and variant unverified."
+    },
+    {
+      "type": "motorProt",
+      "profile": "iec",
+      "status": "draft",
+      "sources": [],
+      "tr": "İşlevsel, uçları ayrı çizim; tam norm şekli ve cihaz varyantı doğrulanmadı.",
+      "en": "Functional drawing with explicit terminals; exact standard symbol and variant unverified."
+    },
+    {
+      "type": "motorProt",
+      "profile": "ansi",
+      "status": "draft",
+      "sources": [],
+      "tr": "İşlevsel, uçları ayrı çizim; tam norm şekli ve cihaz varyantı doğrulanmadı.",
+      "en": "Functional drawing with explicit terminals; exact standard symbol and variant unverified."
+    },
+    {
+      "type": "surge",
+      "profile": "iec",
+      "status": "draft",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlevsel, uçları ayrı çizim; tam norm şekli ve cihaz varyantı doğrulanmadı.",
+      "en": "Functional drawing with explicit terminals; exact standard symbol and variant unverified."
+    },
+    {
+      "type": "surge",
+      "profile": "ansi",
+      "status": "draft",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlevsel, uçları ayrı çizim; tam norm şekli ve cihaz varyantı doğrulanmadı.",
+      "en": "Functional drawing with explicit terminals; exact standard symbol and variant unverified."
+    },
+    {
+      "type": "lamp",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "lamp",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "lampGreen",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "lampGreen",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "lampRed",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "lampRed",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "buzzer",
+      "profile": "iec",
+      "status": "draft",
+      "sources": [],
+      "tr": "İşlevsel, uçları ayrı çizim; tam norm şekli ve cihaz varyantı doğrulanmadı.",
+      "en": "Functional drawing with explicit terminals; exact standard symbol and variant unverified."
+    },
+    {
+      "type": "buzzer",
+      "profile": "ansi",
+      "status": "draft",
+      "sources": [],
+      "tr": "İşlevsel, uçları ayrı çizim; tam norm şekli ve cihaz varyantı doğrulanmadı.",
+      "en": "Functional drawing with explicit terminals; exact standard symbol and variant unverified."
+    },
+    {
+      "type": "resistor",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "resistor",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "potentiometer",
+      "profile": "iec",
+      "status": "draft",
+      "sources": [
+        "IECDB"
+      ],
+      "tr": "Üç uçlu sürgü ve IEC/ANSI direnç biçimi; tam standart kimliği henüz doğrulanmadı.",
+      "en": "Three-terminal wiper and IEC/ANSI resistor form; exact normative identity not verified."
+    },
+    {
+      "type": "potentiometer",
+      "profile": "ansi",
+      "status": "draft",
+      "sources": [
+        "IECDB"
+      ],
+      "tr": "Üç uçlu sürgü ve IEC/ANSI direnç biçimi; tam standart kimliği henüz doğrulanmadı.",
+      "en": "Three-terminal wiper and IEC/ANSI resistor form; exact normative identity not verified."
+    },
+    {
+      "type": "heater",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "heater",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "capacitor",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "IECDB",
+        "ROCKWELL"
+      ],
+      "tr": "Yaygın devre gösterimi; tam norm referans numarası doğrulanmadı.",
+      "en": "Conventional circuit notation; exact normative identity not verified."
+    },
+    {
+      "type": "capacitor",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "IECDB",
+        "ROCKWELL"
+      ],
+      "tr": "Yaygın devre gösterimi; tam norm referans numarası doğrulanmadı.",
+      "en": "Conventional circuit notation; exact normative identity not verified."
+    },
+    {
+      "type": "inductor",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "IECDB",
+        "ROCKWELL"
+      ],
+      "tr": "Yaygın devre gösterimi; tam norm referans numarası doğrulanmadı.",
+      "en": "Conventional circuit notation; exact normative identity not verified."
+    },
+    {
+      "type": "inductor",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "IECDB",
+        "ROCKWELL"
+      ],
+      "tr": "Yaygın devre gösterimi; tam norm referans numarası doğrulanmadı.",
+      "en": "Conventional circuit notation; exact normative identity not verified."
+    },
+    {
+      "type": "inductorSat",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "IECDB",
+        "ROCKWELL"
+      ],
+      "tr": "Yaygın devre gösterimi; tam norm referans numarası doğrulanmadı.",
+      "en": "Conventional circuit notation; exact normative identity not verified."
+    },
+    {
+      "type": "inductorSat",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "IECDB",
+        "ROCKWELL"
+      ],
+      "tr": "Yaygın devre gösterimi; tam norm referans numarası doğrulanmadı.",
+      "en": "Conventional circuit notation; exact normative identity not verified."
+    },
+    {
+      "type": "zener",
+      "profile": "iec",
+      "status": "draft",
+      "sources": [],
+      "tr": "Yaygın elektronik gösterim; resmî IEC/ANSI kimliği doğrulanmadı.",
+      "en": "Conventional electronic notation; formal IEC/ANSI identity not verified."
+    },
+    {
+      "type": "zener",
+      "profile": "ansi",
+      "status": "draft",
+      "sources": [],
+      "tr": "Yaygın elektronik gösterim; resmî IEC/ANSI kimliği doğrulanmadı.",
+      "en": "Conventional electronic notation; formal IEC/ANSI identity not verified."
+    },
+    {
+      "type": "diode",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "diode",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "led",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "IECDB"
+      ],
+      "tr": "Yaygın devre gösterimi; tam norm referans numarası doğrulanmadı.",
+      "en": "Conventional circuit notation; exact normative identity not verified."
+    },
+    {
+      "type": "led",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "IECDB"
+      ],
+      "tr": "Yaygın devre gösterimi; tam norm referans numarası doğrulanmadı.",
+      "en": "Conventional circuit notation; exact normative identity not verified."
+    },
+    {
+      "type": "bjtNPN",
+      "profile": "iec",
+      "status": "draft",
+      "sources": [],
+      "tr": "Temel yarı iletken gösterimi; resmî IEC/IEEE sembol kimliği ve pin dizilimi doğrulanmadı.",
+      "en": "Basic semiconductor drawing; formal IEC/IEEE symbol identity and device pinout not verified."
+    },
+    {
+      "type": "bjtNPN",
+      "profile": "ansi",
+      "status": "draft",
+      "sources": [],
+      "tr": "Temel yarı iletken gösterimi; resmî IEC/IEEE sembol kimliği ve pin dizilimi doğrulanmadı.",
+      "en": "Basic semiconductor drawing; formal IEC/IEEE symbol identity and device pinout not verified."
+    },
+    {
+      "type": "bjtPNP",
+      "profile": "iec",
+      "status": "draft",
+      "sources": [],
+      "tr": "Temel yarı iletken gösterimi; resmî IEC/IEEE sembol kimliği ve pin dizilimi doğrulanmadı.",
+      "en": "Basic semiconductor drawing; formal IEC/IEEE symbol identity and device pinout not verified."
+    },
+    {
+      "type": "bjtPNP",
+      "profile": "ansi",
+      "status": "draft",
+      "sources": [],
+      "tr": "Temel yarı iletken gösterimi; resmî IEC/IEEE sembol kimliği ve pin dizilimi doğrulanmadı.",
+      "en": "Basic semiconductor drawing; formal IEC/IEEE symbol identity and device pinout not verified."
+    },
+    {
+      "type": "mosN",
+      "profile": "iec",
+      "status": "draft",
+      "sources": [],
+      "tr": "Temel yarı iletken gösterimi; resmî IEC/IEEE sembol kimliği ve pin dizilimi doğrulanmadı.",
+      "en": "Basic semiconductor drawing; formal IEC/IEEE symbol identity and device pinout not verified."
+    },
+    {
+      "type": "mosN",
+      "profile": "ansi",
+      "status": "draft",
+      "sources": [],
+      "tr": "Temel yarı iletken gösterimi; resmî IEC/IEEE sembol kimliği ve pin dizilimi doğrulanmadı.",
+      "en": "Basic semiconductor drawing; formal IEC/IEEE symbol identity and device pinout not verified."
+    },
+    {
+      "type": "mosP",
+      "profile": "iec",
+      "status": "draft",
+      "sources": [],
+      "tr": "Temel yarı iletken gösterimi; resmî IEC/IEEE sembol kimliği ve pin dizilimi doğrulanmadı.",
+      "en": "Basic semiconductor drawing; formal IEC/IEEE symbol identity and device pinout not verified."
+    },
+    {
+      "type": "mosP",
+      "profile": "ansi",
+      "status": "draft",
+      "sources": [],
+      "tr": "Temel yarı iletken gösterimi; resmî IEC/IEEE sembol kimliği ve pin dizilimi doğrulanmadı.",
+      "en": "Basic semiconductor drawing; formal IEC/IEEE symbol identity and device pinout not verified."
+    },
+    {
+      "type": "mosNDepletion",
+      "profile": "iec",
+      "status": "draft",
+      "sources": [],
+      "tr": "Temel yarı iletken gösterimi; resmî IEC/IEEE sembol kimliği ve pin dizilimi doğrulanmadı.",
+      "en": "Basic semiconductor drawing; formal IEC/IEEE symbol identity and device pinout not verified."
+    },
+    {
+      "type": "mosNDepletion",
+      "profile": "ansi",
+      "status": "draft",
+      "sources": [],
+      "tr": "Temel yarı iletken gösterimi; resmî IEC/IEEE sembol kimliği ve pin dizilimi doğrulanmadı.",
+      "en": "Basic semiconductor drawing; formal IEC/IEEE symbol identity and device pinout not verified."
+    },
+    {
+      "type": "mosPDepletion",
+      "profile": "iec",
+      "status": "draft",
+      "sources": [],
+      "tr": "Temel yarı iletken gösterimi; resmî IEC/IEEE sembol kimliği ve pin dizilimi doğrulanmadı.",
+      "en": "Basic semiconductor drawing; formal IEC/IEEE symbol identity and device pinout not verified."
+    },
+    {
+      "type": "mosPDepletion",
+      "profile": "ansi",
+      "status": "draft",
+      "sources": [],
+      "tr": "Temel yarı iletken gösterimi; resmî IEC/IEEE sembol kimliği ve pin dizilimi doğrulanmadı.",
+      "en": "Basic semiconductor drawing; formal IEC/IEEE symbol identity and device pinout not verified."
+    },
+    {
+      "type": "jfetN",
+      "profile": "iec",
+      "status": "draft",
+      "sources": [],
+      "tr": "Temel yarı iletken gösterimi; resmî IEC/IEEE sembol kimliği ve pin dizilimi doğrulanmadı.",
+      "en": "Basic semiconductor drawing; formal IEC/IEEE symbol identity and device pinout not verified."
+    },
+    {
+      "type": "jfetN",
+      "profile": "ansi",
+      "status": "draft",
+      "sources": [],
+      "tr": "Temel yarı iletken gösterimi; resmî IEC/IEEE sembol kimliği ve pin dizilimi doğrulanmadı.",
+      "en": "Basic semiconductor drawing; formal IEC/IEEE symbol identity and device pinout not verified."
+    },
+    {
+      "type": "jfetP",
+      "profile": "iec",
+      "status": "draft",
+      "sources": [],
+      "tr": "Temel yarı iletken gösterimi; resmî IEC/IEEE sembol kimliği ve pin dizilimi doğrulanmadı.",
+      "en": "Basic semiconductor drawing; formal IEC/IEEE symbol identity and device pinout not verified."
+    },
+    {
+      "type": "jfetP",
+      "profile": "ansi",
+      "status": "draft",
+      "sources": [],
+      "tr": "Temel yarı iletken gösterimi; resmî IEC/IEEE sembol kimliği ve pin dizilimi doğrulanmadı.",
+      "en": "Basic semiconductor drawing; formal IEC/IEEE symbol identity and device pinout not verified."
+    },
+    {
+      "type": "scr",
+      "profile": "iec",
+      "status": "draft",
+      "sources": [],
+      "tr": "Temel yarı iletken gösterimi; resmî IEC/IEEE sembol kimliği ve pin dizilimi doğrulanmadı.",
+      "en": "Basic semiconductor drawing; formal IEC/IEEE symbol identity and device pinout not verified."
+    },
+    {
+      "type": "scr",
+      "profile": "ansi",
+      "status": "draft",
+      "sources": [],
+      "tr": "Temel yarı iletken gösterimi; resmî IEC/IEEE sembol kimliği ve pin dizilimi doğrulanmadı.",
+      "en": "Basic semiconductor drawing; formal IEC/IEEE symbol identity and device pinout not verified."
+    },
+    {
+      "type": "triac",
+      "profile": "iec",
+      "status": "draft",
+      "sources": [],
+      "tr": "Temel yarı iletken gösterimi; resmî IEC/IEEE sembol kimliği ve pin dizilimi doğrulanmadı.",
+      "en": "Basic semiconductor drawing; formal IEC/IEEE symbol identity and device pinout not verified."
+    },
+    {
+      "type": "triac",
+      "profile": "ansi",
+      "status": "draft",
+      "sources": [],
+      "tr": "Temel yarı iletken gösterimi; resmî IEC/IEEE sembol kimliği ve pin dizilimi doğrulanmadı.",
+      "en": "Basic semiconductor drawing; formal IEC/IEEE symbol identity and device pinout not verified."
+    },
+    {
+      "type": "motorDC",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "motorDC",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "stepper",
+      "profile": "iec",
+      "status": "draft",
+      "sources": [],
+      "tr": "Özgün eğitim amaçlı fonksiyon bloğu; gerçek cihaz pin dizilimi veya norm belgesi değildir.",
+      "en": "Original educational function block; not an actual device pinout or certified symbol."
+    },
+    {
+      "type": "stepper",
+      "profile": "ansi",
+      "status": "draft",
+      "sources": [],
+      "tr": "Özgün eğitim amaçlı fonksiyon bloğu; gerçek cihaz pin dizilimi veya norm belgesi değildir.",
+      "en": "Original educational function block; not an actual device pinout or certified symbol."
+    },
+    {
+      "type": "servoDC",
+      "profile": "iec",
+      "status": "draft",
+      "sources": [],
+      "tr": "Özgün eğitim amaçlı fonksiyon bloğu; gerçek cihaz pin dizilimi veya norm belgesi değildir.",
+      "en": "Original educational function block; not an actual device pinout or certified symbol."
+    },
+    {
+      "type": "servoDC",
+      "profile": "ansi",
+      "status": "draft",
+      "sources": [],
+      "tr": "Özgün eğitim amaçlı fonksiyon bloğu; gerçek cihaz pin dizilimi veya norm belgesi değildir.",
+      "en": "Original educational function block; not an actual device pinout or certified symbol."
+    },
+    {
+      "type": "pwmServo",
+      "profile": "iec",
+      "status": "draft",
+      "sources": [],
+      "tr": "Özgün eğitim amaçlı fonksiyon bloğu; gerçek cihaz pin dizilimi veya norm belgesi değildir.",
+      "en": "Original educational function block; not an actual device pinout or certified symbol."
+    },
+    {
+      "type": "pwmServo",
+      "profile": "ansi",
+      "status": "draft",
+      "sources": [],
+      "tr": "Özgün eğitim amaçlı fonksiyon bloğu; gerçek cihaz pin dizilimi veya norm belgesi değildir.",
+      "en": "Original educational function block; not an actual device pinout or certified symbol."
+    },
+    {
+      "type": "motor1",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "motor1",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "motor3",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "motor3",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "motor6",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "motor6",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "vfd",
+      "profile": "iec",
+      "status": "draft",
+      "sources": [],
+      "tr": "İşlevsel, uçları ayrı çizim; tam norm şekli ve cihaz varyantı doğrulanmadı.",
+      "en": "Functional drawing with explicit terminals; exact standard symbol and variant unverified."
+    },
+    {
+      "type": "vfd",
+      "profile": "ansi",
+      "status": "draft",
+      "sources": [],
+      "tr": "İşlevsel, uçları ayrı çizim; tam norm şekli ve cihaz varyantı doğrulanmadı.",
+      "en": "Functional drawing with explicit terminals; exact standard symbol and variant unverified."
+    },
+    {
+      "type": "voltmeter",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "voltmeter",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "ammeter",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "ammeter",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "terminal",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "terminal",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "terminal2",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "terminal2",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "sheetLink",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "sheetLink",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "İşlev ve cihaz uçları korunarak kaynak ailesinden bağımsız uyarlama.",
+      "en": "Independent adaptation of reference family with preserved function and device terminals."
+    },
+    {
+      "type": "junction",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "IECDB"
+      ],
+      "tr": "Yaygın devre gösterimi; tam norm referans numarası doğrulanmadı.",
+      "en": "Conventional circuit notation; exact normative identity not verified."
+    },
+    {
+      "type": "junction",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "IECDB"
+      ],
+      "tr": "Yaygın devre gösterimi; tam norm referans numarası doğrulanmadı.",
+      "en": "Conventional circuit notation; exact normative identity not verified."
+    },
+    {
+      "type": "inductiveNO",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "2007 Ek F’deki algılama bölümü ve I/C/M/D/R/T/U işaretleri temel alındı; 2019 eki kontrol bekliyor. İdeal iki uç, gerçek pin dizilimi değil.",
+      "en": "Detection compartment and I/C/M/D/R/T/U qualifiers based on informative 2007 Annex F; 2019 annex pending. Ideal two terminals, not actual pinout."
+    },
+    {
+      "type": "inductiveNO",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "Üreticiye özgü cihaz bloğu; NEMA sensör şekli birebir doğrulanmadı. İdeal iki uç, gerçek pin dizilimi değil.",
+      "en": "Device-level representation; exact NEMA sensor symbol not verified. Ideal two terminals, not actual pinout."
+    },
+    {
+      "type": "inductivePNPNO",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "2007 Ek F’deki algılama bölümü ve I/C/M/D/R/T/U işaretleri temel alındı; 2019 eki kontrol bekliyor. PNP/NPN, anahtarlanan besleme hattıyla gösterildi; gerçek pin dizilimi değil.",
+      "en": "Detection compartment and I/C/M/D/R/T/U qualifiers based on informative 2007 Annex F; 2019 annex pending. PNP/NPN shown by switched supply; actual pinout unverified."
+    },
+    {
+      "type": "inductivePNPNO",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "Üreticiye özgü cihaz bloğu; NEMA sensör şekli birebir doğrulanmadı. PNP/NPN, anahtarlanan besleme hattıyla gösterildi; gerçek pin dizilimi değil.",
+      "en": "Device-level representation; exact NEMA sensor symbol not verified. PNP/NPN shown by switched supply; actual pinout unverified."
+    },
+    {
+      "type": "inductiveNPNNO",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "2007 Ek F’deki algılama bölümü ve I/C/M/D/R/T/U işaretleri temel alındı; 2019 eki kontrol bekliyor. PNP/NPN, anahtarlanan besleme hattıyla gösterildi; gerçek pin dizilimi değil.",
+      "en": "Detection compartment and I/C/M/D/R/T/U qualifiers based on informative 2007 Annex F; 2019 annex pending. PNP/NPN shown by switched supply; actual pinout unverified."
+    },
+    {
+      "type": "inductiveNPNNO",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "Üreticiye özgü cihaz bloğu; NEMA sensör şekli birebir doğrulanmadı. PNP/NPN, anahtarlanan besleme hattıyla gösterildi; gerçek pin dizilimi değil.",
+      "en": "Device-level representation; exact NEMA sensor symbol not verified. PNP/NPN shown by switched supply; actual pinout unverified."
+    },
+    {
+      "type": "inductiveNC",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "2007 Ek F’deki algılama bölümü ve I/C/M/D/R/T/U işaretleri temel alındı; 2019 eki kontrol bekliyor. İdeal iki uç, gerçek pin dizilimi değil.",
+      "en": "Detection compartment and I/C/M/D/R/T/U qualifiers based on informative 2007 Annex F; 2019 annex pending. Ideal two terminals, not actual pinout."
+    },
+    {
+      "type": "inductiveNC",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "Üreticiye özgü cihaz bloğu; NEMA sensör şekli birebir doğrulanmadı. İdeal iki uç, gerçek pin dizilimi değil.",
+      "en": "Device-level representation; exact NEMA sensor symbol not verified. Ideal two terminals, not actual pinout."
+    },
+    {
+      "type": "inductivePNPNC",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "2007 Ek F’deki algılama bölümü ve I/C/M/D/R/T/U işaretleri temel alındı; 2019 eki kontrol bekliyor. PNP/NPN, anahtarlanan besleme hattıyla gösterildi; gerçek pin dizilimi değil.",
+      "en": "Detection compartment and I/C/M/D/R/T/U qualifiers based on informative 2007 Annex F; 2019 annex pending. PNP/NPN shown by switched supply; actual pinout unverified."
+    },
+    {
+      "type": "inductivePNPNC",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "Üreticiye özgü cihaz bloğu; NEMA sensör şekli birebir doğrulanmadı. PNP/NPN, anahtarlanan besleme hattıyla gösterildi; gerçek pin dizilimi değil.",
+      "en": "Device-level representation; exact NEMA sensor symbol not verified. PNP/NPN shown by switched supply; actual pinout unverified."
+    },
+    {
+      "type": "inductiveNPNNC",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "2007 Ek F’deki algılama bölümü ve I/C/M/D/R/T/U işaretleri temel alındı; 2019 eki kontrol bekliyor. PNP/NPN, anahtarlanan besleme hattıyla gösterildi; gerçek pin dizilimi değil.",
+      "en": "Detection compartment and I/C/M/D/R/T/U qualifiers based on informative 2007 Annex F; 2019 annex pending. PNP/NPN shown by switched supply; actual pinout unverified."
+    },
+    {
+      "type": "inductiveNPNNC",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "Üreticiye özgü cihaz bloğu; NEMA sensör şekli birebir doğrulanmadı. PNP/NPN, anahtarlanan besleme hattıyla gösterildi; gerçek pin dizilimi değil.",
+      "en": "Device-level representation; exact NEMA sensor symbol not verified. PNP/NPN shown by switched supply; actual pinout unverified."
+    },
+    {
+      "type": "capacitiveNO",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "2007 Ek F’deki algılama bölümü ve I/C/M/D/R/T/U işaretleri temel alındı; 2019 eki kontrol bekliyor. İdeal iki uç, gerçek pin dizilimi değil.",
+      "en": "Detection compartment and I/C/M/D/R/T/U qualifiers based on informative 2007 Annex F; 2019 annex pending. Ideal two terminals, not actual pinout."
+    },
+    {
+      "type": "capacitiveNO",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "Üreticiye özgü cihaz bloğu; NEMA sensör şekli birebir doğrulanmadı. İdeal iki uç, gerçek pin dizilimi değil.",
+      "en": "Device-level representation; exact NEMA sensor symbol not verified. Ideal two terminals, not actual pinout."
+    },
+    {
+      "type": "capacitivePNPNO",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "2007 Ek F’deki algılama bölümü ve I/C/M/D/R/T/U işaretleri temel alındı; 2019 eki kontrol bekliyor. PNP/NPN, anahtarlanan besleme hattıyla gösterildi; gerçek pin dizilimi değil.",
+      "en": "Detection compartment and I/C/M/D/R/T/U qualifiers based on informative 2007 Annex F; 2019 annex pending. PNP/NPN shown by switched supply; actual pinout unverified."
+    },
+    {
+      "type": "capacitivePNPNO",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "Üreticiye özgü cihaz bloğu; NEMA sensör şekli birebir doğrulanmadı. PNP/NPN, anahtarlanan besleme hattıyla gösterildi; gerçek pin dizilimi değil.",
+      "en": "Device-level representation; exact NEMA sensor symbol not verified. PNP/NPN shown by switched supply; actual pinout unverified."
+    },
+    {
+      "type": "capacitiveNPNNO",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "2007 Ek F’deki algılama bölümü ve I/C/M/D/R/T/U işaretleri temel alındı; 2019 eki kontrol bekliyor. PNP/NPN, anahtarlanan besleme hattıyla gösterildi; gerçek pin dizilimi değil.",
+      "en": "Detection compartment and I/C/M/D/R/T/U qualifiers based on informative 2007 Annex F; 2019 annex pending. PNP/NPN shown by switched supply; actual pinout unverified."
+    },
+    {
+      "type": "capacitiveNPNNO",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "Üreticiye özgü cihaz bloğu; NEMA sensör şekli birebir doğrulanmadı. PNP/NPN, anahtarlanan besleme hattıyla gösterildi; gerçek pin dizilimi değil.",
+      "en": "Device-level representation; exact NEMA sensor symbol not verified. PNP/NPN shown by switched supply; actual pinout unverified."
+    },
+    {
+      "type": "capacitiveNC",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "2007 Ek F’deki algılama bölümü ve I/C/M/D/R/T/U işaretleri temel alındı; 2019 eki kontrol bekliyor. İdeal iki uç, gerçek pin dizilimi değil.",
+      "en": "Detection compartment and I/C/M/D/R/T/U qualifiers based on informative 2007 Annex F; 2019 annex pending. Ideal two terminals, not actual pinout."
+    },
+    {
+      "type": "capacitiveNC",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "Üreticiye özgü cihaz bloğu; NEMA sensör şekli birebir doğrulanmadı. İdeal iki uç, gerçek pin dizilimi değil.",
+      "en": "Device-level representation; exact NEMA sensor symbol not verified. Ideal two terminals, not actual pinout."
+    },
+    {
+      "type": "capacitivePNPNC",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "2007 Ek F’deki algılama bölümü ve I/C/M/D/R/T/U işaretleri temel alındı; 2019 eki kontrol bekliyor. PNP/NPN, anahtarlanan besleme hattıyla gösterildi; gerçek pin dizilimi değil.",
+      "en": "Detection compartment and I/C/M/D/R/T/U qualifiers based on informative 2007 Annex F; 2019 annex pending. PNP/NPN shown by switched supply; actual pinout unverified."
+    },
+    {
+      "type": "capacitivePNPNC",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "Üreticiye özgü cihaz bloğu; NEMA sensör şekli birebir doğrulanmadı. PNP/NPN, anahtarlanan besleme hattıyla gösterildi; gerçek pin dizilimi değil.",
+      "en": "Device-level representation; exact NEMA sensor symbol not verified. PNP/NPN shown by switched supply; actual pinout unverified."
+    },
+    {
+      "type": "capacitiveNPNNC",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "2007 Ek F’deki algılama bölümü ve I/C/M/D/R/T/U işaretleri temel alındı; 2019 eki kontrol bekliyor. PNP/NPN, anahtarlanan besleme hattıyla gösterildi; gerçek pin dizilimi değil.",
+      "en": "Detection compartment and I/C/M/D/R/T/U qualifiers based on informative 2007 Annex F; 2019 annex pending. PNP/NPN shown by switched supply; actual pinout unverified."
+    },
+    {
+      "type": "capacitiveNPNNC",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "Üreticiye özgü cihaz bloğu; NEMA sensör şekli birebir doğrulanmadı. PNP/NPN, anahtarlanan besleme hattıyla gösterildi; gerçek pin dizilimi değil.",
+      "en": "Device-level representation; exact NEMA sensor symbol not verified. PNP/NPN shown by switched supply; actual pinout unverified."
+    },
+    {
+      "type": "magneticNO",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "2007 Ek F’deki algılama bölümü ve I/C/M/D/R/T/U işaretleri temel alındı; 2019 eki kontrol bekliyor. İdeal iki uç, gerçek pin dizilimi değil.",
+      "en": "Detection compartment and I/C/M/D/R/T/U qualifiers based on informative 2007 Annex F; 2019 annex pending. Ideal two terminals, not actual pinout."
+    },
+    {
+      "type": "magneticNO",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "Üreticiye özgü cihaz bloğu; NEMA sensör şekli birebir doğrulanmadı. İdeal iki uç, gerçek pin dizilimi değil.",
+      "en": "Device-level representation; exact NEMA sensor symbol not verified. Ideal two terminals, not actual pinout."
+    },
+    {
+      "type": "magneticPNPNO",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "2007 Ek F’deki algılama bölümü ve I/C/M/D/R/T/U işaretleri temel alındı; 2019 eki kontrol bekliyor. PNP/NPN, anahtarlanan besleme hattıyla gösterildi; gerçek pin dizilimi değil.",
+      "en": "Detection compartment and I/C/M/D/R/T/U qualifiers based on informative 2007 Annex F; 2019 annex pending. PNP/NPN shown by switched supply; actual pinout unverified."
+    },
+    {
+      "type": "magneticPNPNO",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "Üreticiye özgü cihaz bloğu; NEMA sensör şekli birebir doğrulanmadı. PNP/NPN, anahtarlanan besleme hattıyla gösterildi; gerçek pin dizilimi değil.",
+      "en": "Device-level representation; exact NEMA sensor symbol not verified. PNP/NPN shown by switched supply; actual pinout unverified."
+    },
+    {
+      "type": "magneticNPNNO",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "2007 Ek F’deki algılama bölümü ve I/C/M/D/R/T/U işaretleri temel alındı; 2019 eki kontrol bekliyor. PNP/NPN, anahtarlanan besleme hattıyla gösterildi; gerçek pin dizilimi değil.",
+      "en": "Detection compartment and I/C/M/D/R/T/U qualifiers based on informative 2007 Annex F; 2019 annex pending. PNP/NPN shown by switched supply; actual pinout unverified."
+    },
+    {
+      "type": "magneticNPNNO",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "Üreticiye özgü cihaz bloğu; NEMA sensör şekli birebir doğrulanmadı. PNP/NPN, anahtarlanan besleme hattıyla gösterildi; gerçek pin dizilimi değil.",
+      "en": "Device-level representation; exact NEMA sensor symbol not verified. PNP/NPN shown by switched supply; actual pinout unverified."
+    },
+    {
+      "type": "magneticNC",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "2007 Ek F’deki algılama bölümü ve I/C/M/D/R/T/U işaretleri temel alındı; 2019 eki kontrol bekliyor. İdeal iki uç, gerçek pin dizilimi değil.",
+      "en": "Detection compartment and I/C/M/D/R/T/U qualifiers based on informative 2007 Annex F; 2019 annex pending. Ideal two terminals, not actual pinout."
+    },
+    {
+      "type": "magneticNC",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "Üreticiye özgü cihaz bloğu; NEMA sensör şekli birebir doğrulanmadı. İdeal iki uç, gerçek pin dizilimi değil.",
+      "en": "Device-level representation; exact NEMA sensor symbol not verified. Ideal two terminals, not actual pinout."
+    },
+    {
+      "type": "magneticPNPNC",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "2007 Ek F’deki algılama bölümü ve I/C/M/D/R/T/U işaretleri temel alındı; 2019 eki kontrol bekliyor. PNP/NPN, anahtarlanan besleme hattıyla gösterildi; gerçek pin dizilimi değil.",
+      "en": "Detection compartment and I/C/M/D/R/T/U qualifiers based on informative 2007 Annex F; 2019 annex pending. PNP/NPN shown by switched supply; actual pinout unverified."
+    },
+    {
+      "type": "magneticPNPNC",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "Üreticiye özgü cihaz bloğu; NEMA sensör şekli birebir doğrulanmadı. PNP/NPN, anahtarlanan besleme hattıyla gösterildi; gerçek pin dizilimi değil.",
+      "en": "Device-level representation; exact NEMA sensor symbol not verified. PNP/NPN shown by switched supply; actual pinout unverified."
+    },
+    {
+      "type": "magneticNPNNC",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "2007 Ek F’deki algılama bölümü ve I/C/M/D/R/T/U işaretleri temel alındı; 2019 eki kontrol bekliyor. PNP/NPN, anahtarlanan besleme hattıyla gösterildi; gerçek pin dizilimi değil.",
+      "en": "Detection compartment and I/C/M/D/R/T/U qualifiers based on informative 2007 Annex F; 2019 annex pending. PNP/NPN shown by switched supply; actual pinout unverified."
+    },
+    {
+      "type": "magneticNPNNC",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "Üreticiye özgü cihaz bloğu; NEMA sensör şekli birebir doğrulanmadı. PNP/NPN, anahtarlanan besleme hattıyla gösterildi; gerçek pin dizilimi değil.",
+      "en": "Device-level representation; exact NEMA sensor symbol not verified. PNP/NPN shown by switched supply; actual pinout unverified."
+    },
+    {
+      "type": "reedNO",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "F2007"
+      ],
+      "tr": "Manyetik reed: mekanik kontak; F.1 elektronik manyetik algılama ile aynı değildir.",
+      "en": "Mechanical reed contact, not the electronic magnetic switch in Annex F."
+    },
+    {
+      "type": "reedNO",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "F2007"
+      ],
+      "tr": "Manyetik reed: mekanik kontak; F.1 elektronik manyetik algılama ile aynı değildir.",
+      "en": "Mechanical reed contact, not the electronic magnetic switch in Annex F."
+    },
+    {
+      "type": "reedNC",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "F2007"
+      ],
+      "tr": "Manyetik reed: mekanik kontak; F.1 elektronik manyetik algılama ile aynı değildir.",
+      "en": "Mechanical reed contact, not the electronic magnetic switch in Annex F."
+    },
+    {
+      "type": "reedNC",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "F2007"
+      ],
+      "tr": "Manyetik reed: mekanik kontak; F.1 elektronik manyetik algılama ile aynı değildir.",
+      "en": "Mechanical reed contact, not the electronic magnetic switch in Annex F."
+    },
+    {
+      "type": "photoDiffuseNO",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "2007 Ek F’deki algılama bölümü ve I/C/M/D/R/T/U işaretleri temel alındı; 2019 eki kontrol bekliyor. İdeal iki uç, gerçek pin dizilimi değil.",
+      "en": "Detection compartment and I/C/M/D/R/T/U qualifiers based on informative 2007 Annex F; 2019 annex pending. Ideal two terminals, not actual pinout."
+    },
+    {
+      "type": "photoDiffuseNO",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "Üreticiye özgü cihaz bloğu; NEMA sensör şekli birebir doğrulanmadı. İdeal iki uç, gerçek pin dizilimi değil.",
+      "en": "Device-level representation; exact NEMA sensor symbol not verified. Ideal two terminals, not actual pinout."
+    },
+    {
+      "type": "photoDiffusePNPNO",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "2007 Ek F’deki algılama bölümü ve I/C/M/D/R/T/U işaretleri temel alındı; 2019 eki kontrol bekliyor. PNP/NPN, anahtarlanan besleme hattıyla gösterildi; gerçek pin dizilimi değil.",
+      "en": "Detection compartment and I/C/M/D/R/T/U qualifiers based on informative 2007 Annex F; 2019 annex pending. PNP/NPN shown by switched supply; actual pinout unverified."
+    },
+    {
+      "type": "photoDiffusePNPNO",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "Üreticiye özgü cihaz bloğu; NEMA sensör şekli birebir doğrulanmadı. PNP/NPN, anahtarlanan besleme hattıyla gösterildi; gerçek pin dizilimi değil.",
+      "en": "Device-level representation; exact NEMA sensor symbol not verified. PNP/NPN shown by switched supply; actual pinout unverified."
+    },
+    {
+      "type": "photoDiffuseNPNNO",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "2007 Ek F’deki algılama bölümü ve I/C/M/D/R/T/U işaretleri temel alındı; 2019 eki kontrol bekliyor. PNP/NPN, anahtarlanan besleme hattıyla gösterildi; gerçek pin dizilimi değil.",
+      "en": "Detection compartment and I/C/M/D/R/T/U qualifiers based on informative 2007 Annex F; 2019 annex pending. PNP/NPN shown by switched supply; actual pinout unverified."
+    },
+    {
+      "type": "photoDiffuseNPNNO",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "Üreticiye özgü cihaz bloğu; NEMA sensör şekli birebir doğrulanmadı. PNP/NPN, anahtarlanan besleme hattıyla gösterildi; gerçek pin dizilimi değil.",
+      "en": "Device-level representation; exact NEMA sensor symbol not verified. PNP/NPN shown by switched supply; actual pinout unverified."
+    },
+    {
+      "type": "photoDiffuseNC",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "2007 Ek F’deki algılama bölümü ve I/C/M/D/R/T/U işaretleri temel alındı; 2019 eki kontrol bekliyor. İdeal iki uç, gerçek pin dizilimi değil.",
+      "en": "Detection compartment and I/C/M/D/R/T/U qualifiers based on informative 2007 Annex F; 2019 annex pending. Ideal two terminals, not actual pinout."
+    },
+    {
+      "type": "photoDiffuseNC",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "Üreticiye özgü cihaz bloğu; NEMA sensör şekli birebir doğrulanmadı. İdeal iki uç, gerçek pin dizilimi değil.",
+      "en": "Device-level representation; exact NEMA sensor symbol not verified. Ideal two terminals, not actual pinout."
+    },
+    {
+      "type": "photoDiffusePNPNC",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "2007 Ek F’deki algılama bölümü ve I/C/M/D/R/T/U işaretleri temel alındı; 2019 eki kontrol bekliyor. PNP/NPN, anahtarlanan besleme hattıyla gösterildi; gerçek pin dizilimi değil.",
+      "en": "Detection compartment and I/C/M/D/R/T/U qualifiers based on informative 2007 Annex F; 2019 annex pending. PNP/NPN shown by switched supply; actual pinout unverified."
+    },
+    {
+      "type": "photoDiffusePNPNC",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "Üreticiye özgü cihaz bloğu; NEMA sensör şekli birebir doğrulanmadı. PNP/NPN, anahtarlanan besleme hattıyla gösterildi; gerçek pin dizilimi değil.",
+      "en": "Device-level representation; exact NEMA sensor symbol not verified. PNP/NPN shown by switched supply; actual pinout unverified."
+    },
+    {
+      "type": "photoDiffuseNPNNC",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "2007 Ek F’deki algılama bölümü ve I/C/M/D/R/T/U işaretleri temel alındı; 2019 eki kontrol bekliyor. PNP/NPN, anahtarlanan besleme hattıyla gösterildi; gerçek pin dizilimi değil.",
+      "en": "Detection compartment and I/C/M/D/R/T/U qualifiers based on informative 2007 Annex F; 2019 annex pending. PNP/NPN shown by switched supply; actual pinout unverified."
+    },
+    {
+      "type": "photoDiffuseNPNNC",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "Üreticiye özgü cihaz bloğu; NEMA sensör şekli birebir doğrulanmadı. PNP/NPN, anahtarlanan besleme hattıyla gösterildi; gerçek pin dizilimi değil.",
+      "en": "Device-level representation; exact NEMA sensor symbol not verified. PNP/NPN shown by switched supply; actual pinout unverified."
+    },
+    {
+      "type": "photoRetroNO",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "2007 Ek F’deki algılama bölümü ve I/C/M/D/R/T/U işaretleri temel alındı; 2019 eki kontrol bekliyor. İdeal iki uç, gerçek pin dizilimi değil.",
+      "en": "Detection compartment and I/C/M/D/R/T/U qualifiers based on informative 2007 Annex F; 2019 annex pending. Ideal two terminals, not actual pinout."
+    },
+    {
+      "type": "photoRetroNO",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "Üreticiye özgü cihaz bloğu; NEMA sensör şekli birebir doğrulanmadı. İdeal iki uç, gerçek pin dizilimi değil.",
+      "en": "Device-level representation; exact NEMA sensor symbol not verified. Ideal two terminals, not actual pinout."
+    },
+    {
+      "type": "photoRetroPNPNO",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "2007 Ek F’deki algılama bölümü ve I/C/M/D/R/T/U işaretleri temel alındı; 2019 eki kontrol bekliyor. PNP/NPN, anahtarlanan besleme hattıyla gösterildi; gerçek pin dizilimi değil.",
+      "en": "Detection compartment and I/C/M/D/R/T/U qualifiers based on informative 2007 Annex F; 2019 annex pending. PNP/NPN shown by switched supply; actual pinout unverified."
+    },
+    {
+      "type": "photoRetroPNPNO",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "Üreticiye özgü cihaz bloğu; NEMA sensör şekli birebir doğrulanmadı. PNP/NPN, anahtarlanan besleme hattıyla gösterildi; gerçek pin dizilimi değil.",
+      "en": "Device-level representation; exact NEMA sensor symbol not verified. PNP/NPN shown by switched supply; actual pinout unverified."
+    },
+    {
+      "type": "photoRetroNPNNO",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "2007 Ek F’deki algılama bölümü ve I/C/M/D/R/T/U işaretleri temel alındı; 2019 eki kontrol bekliyor. PNP/NPN, anahtarlanan besleme hattıyla gösterildi; gerçek pin dizilimi değil.",
+      "en": "Detection compartment and I/C/M/D/R/T/U qualifiers based on informative 2007 Annex F; 2019 annex pending. PNP/NPN shown by switched supply; actual pinout unverified."
+    },
+    {
+      "type": "photoRetroNPNNO",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "Üreticiye özgü cihaz bloğu; NEMA sensör şekli birebir doğrulanmadı. PNP/NPN, anahtarlanan besleme hattıyla gösterildi; gerçek pin dizilimi değil.",
+      "en": "Device-level representation; exact NEMA sensor symbol not verified. PNP/NPN shown by switched supply; actual pinout unverified."
+    },
+    {
+      "type": "photoRetroNC",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "2007 Ek F’deki algılama bölümü ve I/C/M/D/R/T/U işaretleri temel alındı; 2019 eki kontrol bekliyor. İdeal iki uç, gerçek pin dizilimi değil.",
+      "en": "Detection compartment and I/C/M/D/R/T/U qualifiers based on informative 2007 Annex F; 2019 annex pending. Ideal two terminals, not actual pinout."
+    },
+    {
+      "type": "photoRetroNC",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "Üreticiye özgü cihaz bloğu; NEMA sensör şekli birebir doğrulanmadı. İdeal iki uç, gerçek pin dizilimi değil.",
+      "en": "Device-level representation; exact NEMA sensor symbol not verified. Ideal two terminals, not actual pinout."
+    },
+    {
+      "type": "photoRetroPNPNC",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "2007 Ek F’deki algılama bölümü ve I/C/M/D/R/T/U işaretleri temel alındı; 2019 eki kontrol bekliyor. PNP/NPN, anahtarlanan besleme hattıyla gösterildi; gerçek pin dizilimi değil.",
+      "en": "Detection compartment and I/C/M/D/R/T/U qualifiers based on informative 2007 Annex F; 2019 annex pending. PNP/NPN shown by switched supply; actual pinout unverified."
+    },
+    {
+      "type": "photoRetroPNPNC",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "Üreticiye özgü cihaz bloğu; NEMA sensör şekli birebir doğrulanmadı. PNP/NPN, anahtarlanan besleme hattıyla gösterildi; gerçek pin dizilimi değil.",
+      "en": "Device-level representation; exact NEMA sensor symbol not verified. PNP/NPN shown by switched supply; actual pinout unverified."
+    },
+    {
+      "type": "photoRetroNPNNC",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "2007 Ek F’deki algılama bölümü ve I/C/M/D/R/T/U işaretleri temel alındı; 2019 eki kontrol bekliyor. PNP/NPN, anahtarlanan besleme hattıyla gösterildi; gerçek pin dizilimi değil.",
+      "en": "Detection compartment and I/C/M/D/R/T/U qualifiers based on informative 2007 Annex F; 2019 annex pending. PNP/NPN shown by switched supply; actual pinout unverified."
+    },
+    {
+      "type": "photoRetroNPNNC",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "Üreticiye özgü cihaz bloğu; NEMA sensör şekli birebir doğrulanmadı. PNP/NPN, anahtarlanan besleme hattıyla gösterildi; gerçek pin dizilimi değil.",
+      "en": "Device-level representation; exact NEMA sensor symbol not verified. PNP/NPN shown by switched supply; actual pinout unverified."
+    },
+    {
+      "type": "photoBeamNO",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "2007 Ek F’deki algılama bölümü ve I/C/M/D/R/T/U işaretleri temel alındı; 2019 eki kontrol bekliyor. Yalnız alıcı; ayrı yayıcı modellenmedi. İdeal iki uç, gerçek pin dizilimi değil.",
+      "en": "Detection compartment and I/C/M/D/R/T/U qualifiers based on informative 2007 Annex F; 2019 annex pending. Receiver only; separate emitter not modeled. Ideal two terminals, not actual pinout."
+    },
+    {
+      "type": "photoBeamNO",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "Üreticiye özgü cihaz bloğu; NEMA sensör şekli birebir doğrulanmadı. Yalnız alıcı; ayrı yayıcı modellenmedi. İdeal iki uç, gerçek pin dizilimi değil.",
+      "en": "Device-level representation; exact NEMA sensor symbol not verified. Receiver only; separate emitter not modeled. Ideal two terminals, not actual pinout."
+    },
+    {
+      "type": "photoBeamPNPNO",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "2007 Ek F’deki algılama bölümü ve I/C/M/D/R/T/U işaretleri temel alındı; 2019 eki kontrol bekliyor. Yalnız alıcı; ayrı yayıcı modellenmedi. PNP/NPN, anahtarlanan besleme hattıyla gösterildi; gerçek pin dizilimi değil.",
+      "en": "Detection compartment and I/C/M/D/R/T/U qualifiers based on informative 2007 Annex F; 2019 annex pending. Receiver only; separate emitter not modeled. PNP/NPN shown by switched supply; actual pinout unverified."
+    },
+    {
+      "type": "photoBeamPNPNO",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "Üreticiye özgü cihaz bloğu; NEMA sensör şekli birebir doğrulanmadı. Yalnız alıcı; ayrı yayıcı modellenmedi. PNP/NPN, anahtarlanan besleme hattıyla gösterildi; gerçek pin dizilimi değil.",
+      "en": "Device-level representation; exact NEMA sensor symbol not verified. Receiver only; separate emitter not modeled. PNP/NPN shown by switched supply; actual pinout unverified."
+    },
+    {
+      "type": "photoBeamNPNNO",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "2007 Ek F’deki algılama bölümü ve I/C/M/D/R/T/U işaretleri temel alındı; 2019 eki kontrol bekliyor. Yalnız alıcı; ayrı yayıcı modellenmedi. PNP/NPN, anahtarlanan besleme hattıyla gösterildi; gerçek pin dizilimi değil.",
+      "en": "Detection compartment and I/C/M/D/R/T/U qualifiers based on informative 2007 Annex F; 2019 annex pending. Receiver only; separate emitter not modeled. PNP/NPN shown by switched supply; actual pinout unverified."
+    },
+    {
+      "type": "photoBeamNPNNO",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "Üreticiye özgü cihaz bloğu; NEMA sensör şekli birebir doğrulanmadı. Yalnız alıcı; ayrı yayıcı modellenmedi. PNP/NPN, anahtarlanan besleme hattıyla gösterildi; gerçek pin dizilimi değil.",
+      "en": "Device-level representation; exact NEMA sensor symbol not verified. Receiver only; separate emitter not modeled. PNP/NPN shown by switched supply; actual pinout unverified."
+    },
+    {
+      "type": "photoBeamNC",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "2007 Ek F’deki algılama bölümü ve I/C/M/D/R/T/U işaretleri temel alındı; 2019 eki kontrol bekliyor. Yalnız alıcı; ayrı yayıcı modellenmedi. İdeal iki uç, gerçek pin dizilimi değil.",
+      "en": "Detection compartment and I/C/M/D/R/T/U qualifiers based on informative 2007 Annex F; 2019 annex pending. Receiver only; separate emitter not modeled. Ideal two terminals, not actual pinout."
+    },
+    {
+      "type": "photoBeamNC",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "Üreticiye özgü cihaz bloğu; NEMA sensör şekli birebir doğrulanmadı. Yalnız alıcı; ayrı yayıcı modellenmedi. İdeal iki uç, gerçek pin dizilimi değil.",
+      "en": "Device-level representation; exact NEMA sensor symbol not verified. Receiver only; separate emitter not modeled. Ideal two terminals, not actual pinout."
+    },
+    {
+      "type": "photoBeamPNPNC",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "2007 Ek F’deki algılama bölümü ve I/C/M/D/R/T/U işaretleri temel alındı; 2019 eki kontrol bekliyor. Yalnız alıcı; ayrı yayıcı modellenmedi. PNP/NPN, anahtarlanan besleme hattıyla gösterildi; gerçek pin dizilimi değil.",
+      "en": "Detection compartment and I/C/M/D/R/T/U qualifiers based on informative 2007 Annex F; 2019 annex pending. Receiver only; separate emitter not modeled. PNP/NPN shown by switched supply; actual pinout unverified."
+    },
+    {
+      "type": "photoBeamPNPNC",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "Üreticiye özgü cihaz bloğu; NEMA sensör şekli birebir doğrulanmadı. Yalnız alıcı; ayrı yayıcı modellenmedi. PNP/NPN, anahtarlanan besleme hattıyla gösterildi; gerçek pin dizilimi değil.",
+      "en": "Device-level representation; exact NEMA sensor symbol not verified. Receiver only; separate emitter not modeled. PNP/NPN shown by switched supply; actual pinout unverified."
+    },
+    {
+      "type": "photoBeamNPNNC",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "2007 Ek F’deki algılama bölümü ve I/C/M/D/R/T/U işaretleri temel alındı; 2019 eki kontrol bekliyor. Yalnız alıcı; ayrı yayıcı modellenmedi. PNP/NPN, anahtarlanan besleme hattıyla gösterildi; gerçek pin dizilimi değil.",
+      "en": "Detection compartment and I/C/M/D/R/T/U qualifiers based on informative 2007 Annex F; 2019 annex pending. Receiver only; separate emitter not modeled. PNP/NPN shown by switched supply; actual pinout unverified."
+    },
+    {
+      "type": "photoBeamNPNNC",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "Üreticiye özgü cihaz bloğu; NEMA sensör şekli birebir doğrulanmadı. Yalnız alıcı; ayrı yayıcı modellenmedi. PNP/NPN, anahtarlanan besleme hattıyla gösterildi; gerçek pin dizilimi değil.",
+      "en": "Device-level representation; exact NEMA sensor symbol not verified. Receiver only; separate emitter not modeled. PNP/NPN shown by switched supply; actual pinout unverified."
+    },
+    {
+      "type": "laserDiffuseNO",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "2007 Ek F’deki algılama bölümü ve I/C/M/D/R/T/U işaretleri temel alındı; 2019 eki kontrol bekliyor. Lazer tanımlayıcısı ek açıklamadır. İdeal iki uç, gerçek pin dizilimi değil.",
+      "en": "Detection compartment and I/C/M/D/R/T/U qualifiers based on informative 2007 Annex F; 2019 annex pending. Laser is a descriptive qualifier. Ideal two terminals, not actual pinout."
+    },
+    {
+      "type": "laserDiffuseNO",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "Üreticiye özgü cihaz bloğu; NEMA sensör şekli birebir doğrulanmadı. Lazer tanımlayıcısı ek açıklamadır. İdeal iki uç, gerçek pin dizilimi değil.",
+      "en": "Device-level representation; exact NEMA sensor symbol not verified. Laser is a descriptive qualifier. Ideal two terminals, not actual pinout."
+    },
+    {
+      "type": "laserDiffusePNPNO",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "2007 Ek F’deki algılama bölümü ve I/C/M/D/R/T/U işaretleri temel alındı; 2019 eki kontrol bekliyor. Lazer tanımlayıcısı ek açıklamadır. PNP/NPN, anahtarlanan besleme hattıyla gösterildi; gerçek pin dizilimi değil.",
+      "en": "Detection compartment and I/C/M/D/R/T/U qualifiers based on informative 2007 Annex F; 2019 annex pending. Laser is a descriptive qualifier. PNP/NPN shown by switched supply; actual pinout unverified."
+    },
+    {
+      "type": "laserDiffusePNPNO",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "Üreticiye özgü cihaz bloğu; NEMA sensör şekli birebir doğrulanmadı. Lazer tanımlayıcısı ek açıklamadır. PNP/NPN, anahtarlanan besleme hattıyla gösterildi; gerçek pin dizilimi değil.",
+      "en": "Device-level representation; exact NEMA sensor symbol not verified. Laser is a descriptive qualifier. PNP/NPN shown by switched supply; actual pinout unverified."
+    },
+    {
+      "type": "laserDiffuseNPNNO",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "2007 Ek F’deki algılama bölümü ve I/C/M/D/R/T/U işaretleri temel alındı; 2019 eki kontrol bekliyor. Lazer tanımlayıcısı ek açıklamadır. PNP/NPN, anahtarlanan besleme hattıyla gösterildi; gerçek pin dizilimi değil.",
+      "en": "Detection compartment and I/C/M/D/R/T/U qualifiers based on informative 2007 Annex F; 2019 annex pending. Laser is a descriptive qualifier. PNP/NPN shown by switched supply; actual pinout unverified."
+    },
+    {
+      "type": "laserDiffuseNPNNO",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "Üreticiye özgü cihaz bloğu; NEMA sensör şekli birebir doğrulanmadı. Lazer tanımlayıcısı ek açıklamadır. PNP/NPN, anahtarlanan besleme hattıyla gösterildi; gerçek pin dizilimi değil.",
+      "en": "Device-level representation; exact NEMA sensor symbol not verified. Laser is a descriptive qualifier. PNP/NPN shown by switched supply; actual pinout unverified."
+    },
+    {
+      "type": "laserDiffuseNC",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "2007 Ek F’deki algılama bölümü ve I/C/M/D/R/T/U işaretleri temel alındı; 2019 eki kontrol bekliyor. Lazer tanımlayıcısı ek açıklamadır. İdeal iki uç, gerçek pin dizilimi değil.",
+      "en": "Detection compartment and I/C/M/D/R/T/U qualifiers based on informative 2007 Annex F; 2019 annex pending. Laser is a descriptive qualifier. Ideal two terminals, not actual pinout."
+    },
+    {
+      "type": "laserDiffuseNC",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "Üreticiye özgü cihaz bloğu; NEMA sensör şekli birebir doğrulanmadı. Lazer tanımlayıcısı ek açıklamadır. İdeal iki uç, gerçek pin dizilimi değil.",
+      "en": "Device-level representation; exact NEMA sensor symbol not verified. Laser is a descriptive qualifier. Ideal two terminals, not actual pinout."
+    },
+    {
+      "type": "laserDiffusePNPNC",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "2007 Ek F’deki algılama bölümü ve I/C/M/D/R/T/U işaretleri temel alındı; 2019 eki kontrol bekliyor. Lazer tanımlayıcısı ek açıklamadır. PNP/NPN, anahtarlanan besleme hattıyla gösterildi; gerçek pin dizilimi değil.",
+      "en": "Detection compartment and I/C/M/D/R/T/U qualifiers based on informative 2007 Annex F; 2019 annex pending. Laser is a descriptive qualifier. PNP/NPN shown by switched supply; actual pinout unverified."
+    },
+    {
+      "type": "laserDiffusePNPNC",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "Üreticiye özgü cihaz bloğu; NEMA sensör şekli birebir doğrulanmadı. Lazer tanımlayıcısı ek açıklamadır. PNP/NPN, anahtarlanan besleme hattıyla gösterildi; gerçek pin dizilimi değil.",
+      "en": "Device-level representation; exact NEMA sensor symbol not verified. Laser is a descriptive qualifier. PNP/NPN shown by switched supply; actual pinout unverified."
+    },
+    {
+      "type": "laserDiffuseNPNNC",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "2007 Ek F’deki algılama bölümü ve I/C/M/D/R/T/U işaretleri temel alındı; 2019 eki kontrol bekliyor. Lazer tanımlayıcısı ek açıklamadır. PNP/NPN, anahtarlanan besleme hattıyla gösterildi; gerçek pin dizilimi değil.",
+      "en": "Detection compartment and I/C/M/D/R/T/U qualifiers based on informative 2007 Annex F; 2019 annex pending. Laser is a descriptive qualifier. PNP/NPN shown by switched supply; actual pinout unverified."
+    },
+    {
+      "type": "laserDiffuseNPNNC",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "Üreticiye özgü cihaz bloğu; NEMA sensör şekli birebir doğrulanmadı. Lazer tanımlayıcısı ek açıklamadır. PNP/NPN, anahtarlanan besleme hattıyla gösterildi; gerçek pin dizilimi değil.",
+      "en": "Device-level representation; exact NEMA sensor symbol not verified. Laser is a descriptive qualifier. PNP/NPN shown by switched supply; actual pinout unverified."
+    },
+    {
+      "type": "laserRetroNO",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "2007 Ek F’deki algılama bölümü ve I/C/M/D/R/T/U işaretleri temel alındı; 2019 eki kontrol bekliyor. Lazer tanımlayıcısı ek açıklamadır. İdeal iki uç, gerçek pin dizilimi değil.",
+      "en": "Detection compartment and I/C/M/D/R/T/U qualifiers based on informative 2007 Annex F; 2019 annex pending. Laser is a descriptive qualifier. Ideal two terminals, not actual pinout."
+    },
+    {
+      "type": "laserRetroNO",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "Üreticiye özgü cihaz bloğu; NEMA sensör şekli birebir doğrulanmadı. Lazer tanımlayıcısı ek açıklamadır. İdeal iki uç, gerçek pin dizilimi değil.",
+      "en": "Device-level representation; exact NEMA sensor symbol not verified. Laser is a descriptive qualifier. Ideal two terminals, not actual pinout."
+    },
+    {
+      "type": "laserRetroPNPNO",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "2007 Ek F’deki algılama bölümü ve I/C/M/D/R/T/U işaretleri temel alındı; 2019 eki kontrol bekliyor. Lazer tanımlayıcısı ek açıklamadır. PNP/NPN, anahtarlanan besleme hattıyla gösterildi; gerçek pin dizilimi değil.",
+      "en": "Detection compartment and I/C/M/D/R/T/U qualifiers based on informative 2007 Annex F; 2019 annex pending. Laser is a descriptive qualifier. PNP/NPN shown by switched supply; actual pinout unverified."
+    },
+    {
+      "type": "laserRetroPNPNO",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "Üreticiye özgü cihaz bloğu; NEMA sensör şekli birebir doğrulanmadı. Lazer tanımlayıcısı ek açıklamadır. PNP/NPN, anahtarlanan besleme hattıyla gösterildi; gerçek pin dizilimi değil.",
+      "en": "Device-level representation; exact NEMA sensor symbol not verified. Laser is a descriptive qualifier. PNP/NPN shown by switched supply; actual pinout unverified."
+    },
+    {
+      "type": "laserRetroNPNNO",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "2007 Ek F’deki algılama bölümü ve I/C/M/D/R/T/U işaretleri temel alındı; 2019 eki kontrol bekliyor. Lazer tanımlayıcısı ek açıklamadır. PNP/NPN, anahtarlanan besleme hattıyla gösterildi; gerçek pin dizilimi değil.",
+      "en": "Detection compartment and I/C/M/D/R/T/U qualifiers based on informative 2007 Annex F; 2019 annex pending. Laser is a descriptive qualifier. PNP/NPN shown by switched supply; actual pinout unverified."
+    },
+    {
+      "type": "laserRetroNPNNO",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "Üreticiye özgü cihaz bloğu; NEMA sensör şekli birebir doğrulanmadı. Lazer tanımlayıcısı ek açıklamadır. PNP/NPN, anahtarlanan besleme hattıyla gösterildi; gerçek pin dizilimi değil.",
+      "en": "Device-level representation; exact NEMA sensor symbol not verified. Laser is a descriptive qualifier. PNP/NPN shown by switched supply; actual pinout unverified."
+    },
+    {
+      "type": "laserRetroNC",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "2007 Ek F’deki algılama bölümü ve I/C/M/D/R/T/U işaretleri temel alındı; 2019 eki kontrol bekliyor. Lazer tanımlayıcısı ek açıklamadır. İdeal iki uç, gerçek pin dizilimi değil.",
+      "en": "Detection compartment and I/C/M/D/R/T/U qualifiers based on informative 2007 Annex F; 2019 annex pending. Laser is a descriptive qualifier. Ideal two terminals, not actual pinout."
+    },
+    {
+      "type": "laserRetroNC",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "Üreticiye özgü cihaz bloğu; NEMA sensör şekli birebir doğrulanmadı. Lazer tanımlayıcısı ek açıklamadır. İdeal iki uç, gerçek pin dizilimi değil.",
+      "en": "Device-level representation; exact NEMA sensor symbol not verified. Laser is a descriptive qualifier. Ideal two terminals, not actual pinout."
+    },
+    {
+      "type": "laserRetroPNPNC",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "2007 Ek F’deki algılama bölümü ve I/C/M/D/R/T/U işaretleri temel alındı; 2019 eki kontrol bekliyor. Lazer tanımlayıcısı ek açıklamadır. PNP/NPN, anahtarlanan besleme hattıyla gösterildi; gerçek pin dizilimi değil.",
+      "en": "Detection compartment and I/C/M/D/R/T/U qualifiers based on informative 2007 Annex F; 2019 annex pending. Laser is a descriptive qualifier. PNP/NPN shown by switched supply; actual pinout unverified."
+    },
+    {
+      "type": "laserRetroPNPNC",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "Üreticiye özgü cihaz bloğu; NEMA sensör şekli birebir doğrulanmadı. Lazer tanımlayıcısı ek açıklamadır. PNP/NPN, anahtarlanan besleme hattıyla gösterildi; gerçek pin dizilimi değil.",
+      "en": "Device-level representation; exact NEMA sensor symbol not verified. Laser is a descriptive qualifier. PNP/NPN shown by switched supply; actual pinout unverified."
+    },
+    {
+      "type": "laserRetroNPNNC",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "2007 Ek F’deki algılama bölümü ve I/C/M/D/R/T/U işaretleri temel alındı; 2019 eki kontrol bekliyor. Lazer tanımlayıcısı ek açıklamadır. PNP/NPN, anahtarlanan besleme hattıyla gösterildi; gerçek pin dizilimi değil.",
+      "en": "Detection compartment and I/C/M/D/R/T/U qualifiers based on informative 2007 Annex F; 2019 annex pending. Laser is a descriptive qualifier. PNP/NPN shown by switched supply; actual pinout unverified."
+    },
+    {
+      "type": "laserRetroNPNNC",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "Üreticiye özgü cihaz bloğu; NEMA sensör şekli birebir doğrulanmadı. Lazer tanımlayıcısı ek açıklamadır. PNP/NPN, anahtarlanan besleme hattıyla gösterildi; gerçek pin dizilimi değil.",
+      "en": "Device-level representation; exact NEMA sensor symbol not verified. Laser is a descriptive qualifier. PNP/NPN shown by switched supply; actual pinout unverified."
+    },
+    {
+      "type": "laserBeamNO",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "2007 Ek F’deki algılama bölümü ve I/C/M/D/R/T/U işaretleri temel alındı; 2019 eki kontrol bekliyor. Lazer tanımlayıcısı ek açıklamadır. Yalnız alıcı; ayrı yayıcı modellenmedi. İdeal iki uç, gerçek pin dizilimi değil.",
+      "en": "Detection compartment and I/C/M/D/R/T/U qualifiers based on informative 2007 Annex F; 2019 annex pending. Laser is a descriptive qualifier. Receiver only; separate emitter not modeled. Ideal two terminals, not actual pinout."
+    },
+    {
+      "type": "laserBeamNO",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "Üreticiye özgü cihaz bloğu; NEMA sensör şekli birebir doğrulanmadı. Lazer tanımlayıcısı ek açıklamadır. Yalnız alıcı; ayrı yayıcı modellenmedi. İdeal iki uç, gerçek pin dizilimi değil.",
+      "en": "Device-level representation; exact NEMA sensor symbol not verified. Laser is a descriptive qualifier. Receiver only; separate emitter not modeled. Ideal two terminals, not actual pinout."
+    },
+    {
+      "type": "laserBeamPNPNO",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "2007 Ek F’deki algılama bölümü ve I/C/M/D/R/T/U işaretleri temel alındı; 2019 eki kontrol bekliyor. Lazer tanımlayıcısı ek açıklamadır. Yalnız alıcı; ayrı yayıcı modellenmedi. PNP/NPN, anahtarlanan besleme hattıyla gösterildi; gerçek pin dizilimi değil.",
+      "en": "Detection compartment and I/C/M/D/R/T/U qualifiers based on informative 2007 Annex F; 2019 annex pending. Laser is a descriptive qualifier. Receiver only; separate emitter not modeled. PNP/NPN shown by switched supply; actual pinout unverified."
+    },
+    {
+      "type": "laserBeamPNPNO",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "Üreticiye özgü cihaz bloğu; NEMA sensör şekli birebir doğrulanmadı. Lazer tanımlayıcısı ek açıklamadır. Yalnız alıcı; ayrı yayıcı modellenmedi. PNP/NPN, anahtarlanan besleme hattıyla gösterildi; gerçek pin dizilimi değil.",
+      "en": "Device-level representation; exact NEMA sensor symbol not verified. Laser is a descriptive qualifier. Receiver only; separate emitter not modeled. PNP/NPN shown by switched supply; actual pinout unverified."
+    },
+    {
+      "type": "laserBeamNPNNO",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "2007 Ek F’deki algılama bölümü ve I/C/M/D/R/T/U işaretleri temel alındı; 2019 eki kontrol bekliyor. Lazer tanımlayıcısı ek açıklamadır. Yalnız alıcı; ayrı yayıcı modellenmedi. PNP/NPN, anahtarlanan besleme hattıyla gösterildi; gerçek pin dizilimi değil.",
+      "en": "Detection compartment and I/C/M/D/R/T/U qualifiers based on informative 2007 Annex F; 2019 annex pending. Laser is a descriptive qualifier. Receiver only; separate emitter not modeled. PNP/NPN shown by switched supply; actual pinout unverified."
+    },
+    {
+      "type": "laserBeamNPNNO",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "Üreticiye özgü cihaz bloğu; NEMA sensör şekli birebir doğrulanmadı. Lazer tanımlayıcısı ek açıklamadır. Yalnız alıcı; ayrı yayıcı modellenmedi. PNP/NPN, anahtarlanan besleme hattıyla gösterildi; gerçek pin dizilimi değil.",
+      "en": "Device-level representation; exact NEMA sensor symbol not verified. Laser is a descriptive qualifier. Receiver only; separate emitter not modeled. PNP/NPN shown by switched supply; actual pinout unverified."
+    },
+    {
+      "type": "laserBeamNC",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "2007 Ek F’deki algılama bölümü ve I/C/M/D/R/T/U işaretleri temel alındı; 2019 eki kontrol bekliyor. Lazer tanımlayıcısı ek açıklamadır. Yalnız alıcı; ayrı yayıcı modellenmedi. İdeal iki uç, gerçek pin dizilimi değil.",
+      "en": "Detection compartment and I/C/M/D/R/T/U qualifiers based on informative 2007 Annex F; 2019 annex pending. Laser is a descriptive qualifier. Receiver only; separate emitter not modeled. Ideal two terminals, not actual pinout."
+    },
+    {
+      "type": "laserBeamNC",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "Üreticiye özgü cihaz bloğu; NEMA sensör şekli birebir doğrulanmadı. Lazer tanımlayıcısı ek açıklamadır. Yalnız alıcı; ayrı yayıcı modellenmedi. İdeal iki uç, gerçek pin dizilimi değil.",
+      "en": "Device-level representation; exact NEMA sensor symbol not verified. Laser is a descriptive qualifier. Receiver only; separate emitter not modeled. Ideal two terminals, not actual pinout."
+    },
+    {
+      "type": "laserBeamPNPNC",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "2007 Ek F’deki algılama bölümü ve I/C/M/D/R/T/U işaretleri temel alındı; 2019 eki kontrol bekliyor. Lazer tanımlayıcısı ek açıklamadır. Yalnız alıcı; ayrı yayıcı modellenmedi. PNP/NPN, anahtarlanan besleme hattıyla gösterildi; gerçek pin dizilimi değil.",
+      "en": "Detection compartment and I/C/M/D/R/T/U qualifiers based on informative 2007 Annex F; 2019 annex pending. Laser is a descriptive qualifier. Receiver only; separate emitter not modeled. PNP/NPN shown by switched supply; actual pinout unverified."
+    },
+    {
+      "type": "laserBeamPNPNC",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "Üreticiye özgü cihaz bloğu; NEMA sensör şekli birebir doğrulanmadı. Lazer tanımlayıcısı ek açıklamadır. Yalnız alıcı; ayrı yayıcı modellenmedi. PNP/NPN, anahtarlanan besleme hattıyla gösterildi; gerçek pin dizilimi değil.",
+      "en": "Device-level representation; exact NEMA sensor symbol not verified. Laser is a descriptive qualifier. Receiver only; separate emitter not modeled. PNP/NPN shown by switched supply; actual pinout unverified."
+    },
+    {
+      "type": "laserBeamNPNNC",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "2007 Ek F’deki algılama bölümü ve I/C/M/D/R/T/U işaretleri temel alındı; 2019 eki kontrol bekliyor. Lazer tanımlayıcısı ek açıklamadır. Yalnız alıcı; ayrı yayıcı modellenmedi. PNP/NPN, anahtarlanan besleme hattıyla gösterildi; gerçek pin dizilimi değil.",
+      "en": "Detection compartment and I/C/M/D/R/T/U qualifiers based on informative 2007 Annex F; 2019 annex pending. Laser is a descriptive qualifier. Receiver only; separate emitter not modeled. PNP/NPN shown by switched supply; actual pinout unverified."
+    },
+    {
+      "type": "laserBeamNPNNC",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "Üreticiye özgü cihaz bloğu; NEMA sensör şekli birebir doğrulanmadı. Lazer tanımlayıcısı ek açıklamadır. Yalnız alıcı; ayrı yayıcı modellenmedi. PNP/NPN, anahtarlanan besleme hattıyla gösterildi; gerçek pin dizilimi değil.",
+      "en": "Device-level representation; exact NEMA sensor symbol not verified. Laser is a descriptive qualifier. Receiver only; separate emitter not modeled. PNP/NPN shown by switched supply; actual pinout unverified."
+    },
+    {
+      "type": "ultrasonicNO",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "2007 Ek F’deki algılama bölümü ve I/C/M/D/R/T/U işaretleri temel alındı; 2019 eki kontrol bekliyor. İdeal iki uç, gerçek pin dizilimi değil.",
+      "en": "Detection compartment and I/C/M/D/R/T/U qualifiers based on informative 2007 Annex F; 2019 annex pending. Ideal two terminals, not actual pinout."
+    },
+    {
+      "type": "ultrasonicNO",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "Üreticiye özgü cihaz bloğu; NEMA sensör şekli birebir doğrulanmadı. İdeal iki uç, gerçek pin dizilimi değil.",
+      "en": "Device-level representation; exact NEMA sensor symbol not verified. Ideal two terminals, not actual pinout."
+    },
+    {
+      "type": "ultrasonicPNPNO",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "2007 Ek F’deki algılama bölümü ve I/C/M/D/R/T/U işaretleri temel alındı; 2019 eki kontrol bekliyor. PNP/NPN, anahtarlanan besleme hattıyla gösterildi; gerçek pin dizilimi değil.",
+      "en": "Detection compartment and I/C/M/D/R/T/U qualifiers based on informative 2007 Annex F; 2019 annex pending. PNP/NPN shown by switched supply; actual pinout unverified."
+    },
+    {
+      "type": "ultrasonicPNPNO",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "Üreticiye özgü cihaz bloğu; NEMA sensör şekli birebir doğrulanmadı. PNP/NPN, anahtarlanan besleme hattıyla gösterildi; gerçek pin dizilimi değil.",
+      "en": "Device-level representation; exact NEMA sensor symbol not verified. PNP/NPN shown by switched supply; actual pinout unverified."
+    },
+    {
+      "type": "ultrasonicNPNNO",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "2007 Ek F’deki algılama bölümü ve I/C/M/D/R/T/U işaretleri temel alındı; 2019 eki kontrol bekliyor. PNP/NPN, anahtarlanan besleme hattıyla gösterildi; gerçek pin dizilimi değil.",
+      "en": "Detection compartment and I/C/M/D/R/T/U qualifiers based on informative 2007 Annex F; 2019 annex pending. PNP/NPN shown by switched supply; actual pinout unverified."
+    },
+    {
+      "type": "ultrasonicNPNNO",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "Üreticiye özgü cihaz bloğu; NEMA sensör şekli birebir doğrulanmadı. PNP/NPN, anahtarlanan besleme hattıyla gösterildi; gerçek pin dizilimi değil.",
+      "en": "Device-level representation; exact NEMA sensor symbol not verified. PNP/NPN shown by switched supply; actual pinout unverified."
+    },
+    {
+      "type": "ultrasonicNC",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "2007 Ek F’deki algılama bölümü ve I/C/M/D/R/T/U işaretleri temel alındı; 2019 eki kontrol bekliyor. İdeal iki uç, gerçek pin dizilimi değil.",
+      "en": "Detection compartment and I/C/M/D/R/T/U qualifiers based on informative 2007 Annex F; 2019 annex pending. Ideal two terminals, not actual pinout."
+    },
+    {
+      "type": "ultrasonicNC",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "Üreticiye özgü cihaz bloğu; NEMA sensör şekli birebir doğrulanmadı. İdeal iki uç, gerçek pin dizilimi değil.",
+      "en": "Device-level representation; exact NEMA sensor symbol not verified. Ideal two terminals, not actual pinout."
+    },
+    {
+      "type": "ultrasonicPNPNC",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "2007 Ek F’deki algılama bölümü ve I/C/M/D/R/T/U işaretleri temel alındı; 2019 eki kontrol bekliyor. PNP/NPN, anahtarlanan besleme hattıyla gösterildi; gerçek pin dizilimi değil.",
+      "en": "Detection compartment and I/C/M/D/R/T/U qualifiers based on informative 2007 Annex F; 2019 annex pending. PNP/NPN shown by switched supply; actual pinout unverified."
+    },
+    {
+      "type": "ultrasonicPNPNC",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "Üreticiye özgü cihaz bloğu; NEMA sensör şekli birebir doğrulanmadı. PNP/NPN, anahtarlanan besleme hattıyla gösterildi; gerçek pin dizilimi değil.",
+      "en": "Device-level representation; exact NEMA sensor symbol not verified. PNP/NPN shown by switched supply; actual pinout unverified."
+    },
+    {
+      "type": "ultrasonicNPNNC",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "2007 Ek F’deki algılama bölümü ve I/C/M/D/R/T/U işaretleri temel alındı; 2019 eki kontrol bekliyor. PNP/NPN, anahtarlanan besleme hattıyla gösterildi; gerçek pin dizilimi değil.",
+      "en": "Detection compartment and I/C/M/D/R/T/U qualifiers based on informative 2007 Annex F; 2019 annex pending. PNP/NPN shown by switched supply; actual pinout unverified."
+    },
+    {
+      "type": "ultrasonicNPNNC",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "F2007",
+        "F2019"
+      ],
+      "tr": "Üreticiye özgü cihaz bloğu; NEMA sensör şekli birebir doğrulanmadı. PNP/NPN, anahtarlanan besleme hattıyla gösterildi; gerçek pin dizilimi değil.",
+      "en": "Device-level representation; exact NEMA sensor symbol not verified. PNP/NPN shown by switched supply; actual pinout unverified."
+    },
+    {
+      "type": "pressureNC",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "Proses şalteri; mekanik kontak ile ölçülen büyüklük ayrıldı, çizim uyarlaması.",
+      "en": "Qualified process switch or generic proximity detection block; ideal contact adaptation."
+    },
+    {
+      "type": "pressureNC",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "Proses şalteri; mekanik kontak ile ölçülen büyüklük ayrıldı, çizim uyarlaması.",
+      "en": "Qualified process switch or generic proximity detection block; ideal contact adaptation."
+    },
+    {
+      "type": "tempNO",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "Proses şalteri; mekanik kontak ile ölçülen büyüklük ayrıldı, çizim uyarlaması.",
+      "en": "Qualified process switch or generic proximity detection block; ideal contact adaptation."
+    },
+    {
+      "type": "tempNO",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "Proses şalteri; mekanik kontak ile ölçülen büyüklük ayrıldı, çizim uyarlaması.",
+      "en": "Qualified process switch or generic proximity detection block; ideal contact adaptation."
+    },
+    {
+      "type": "levelNC",
+      "profile": "iec",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "Proses şalteri; mekanik kontak ile ölçülen büyüklük ayrıldı, çizim uyarlaması.",
+      "en": "Qualified process switch or generic proximity detection block; ideal contact adaptation."
+    },
+    {
+      "type": "levelNC",
+      "profile": "ansi",
+      "status": "adapted",
+      "sources": [
+        "ROCKWELL"
+      ],
+      "tr": "Proses şalteri; mekanik kontak ile ölçülen büyüklük ayrıldı, çizim uyarlaması.",
+      "en": "Qualified process switch or generic proximity detection block; ideal contact adaptation."
+    }
+  ],
+  "counts": {
+    "compared": 34,
+    "adapted": 346,
+    "draft": 50
+  }
+}

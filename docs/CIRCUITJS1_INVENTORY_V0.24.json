@@ -1,0 +1,6611 @@
+{
+  "count": 373,
+  "status": {
+    "adapted": 26,
+    "converted": 188,
+    "pending": 159
+  },
+  "records": [
+    {
+      "id": "3-cgand",
+      "file": "3-cgand.txt",
+      "en": "CGAND",
+      "tr": "CGAND",
+      "topic": "logic",
+      "level": 3,
+      "categories": [
+        "Logic Families",
+        "Ternary"
+      ],
+      "categoriesTR": [
+        "Lojik aileleri",
+        "Üçlü lojik"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 16
+    },
+    {
+      "id": "3-cgor",
+      "file": "3-cgor.txt",
+      "en": "CGOR",
+      "tr": "CGOR",
+      "topic": "logic",
+      "level": 3,
+      "categories": [
+        "Logic Families",
+        "Ternary"
+      ],
+      "categoriesTR": [
+        "Lojik aileleri",
+        "Üçlü lojik"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 17
+    },
+    {
+      "id": "3-f211",
+      "file": "3-f211.txt",
+      "en": "F211",
+      "tr": "F211",
+      "topic": "logic",
+      "level": 3,
+      "categories": [
+        "Logic Families",
+        "Ternary"
+      ],
+      "categoriesTR": [
+        "Lojik aileleri",
+        "Üçlü lojik"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 8
+    },
+    {
+      "id": "3-f220",
+      "file": "3-f220.txt",
+      "en": "F220",
+      "tr": "F220",
+      "topic": "logic",
+      "level": 3,
+      "categories": [
+        "Logic Families",
+        "Ternary"
+      ],
+      "categoriesTR": [
+        "Lojik aileleri",
+        "Üçlü lojik"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 7
+    },
+    {
+      "id": "3-f221",
+      "file": "3-f221.txt",
+      "en": "F221",
+      "tr": "F221",
+      "topic": "logic",
+      "level": 3,
+      "categories": [
+        "Logic Families",
+        "Ternary"
+      ],
+      "categoriesTR": [
+        "Lojik aileleri",
+        "Üçlü lojik"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 8
+    },
+    {
+      "id": "3-invert",
+      "file": "3-invert.txt",
+      "en": "Complement (F210)",
+      "tr": "Tümleyen (F210)",
+      "topic": "logic",
+      "level": 3,
+      "categories": [
+        "Logic Families",
+        "Ternary"
+      ],
+      "categoriesTR": [
+        "Lojik aileleri",
+        "Üçlü lojik"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 11
+    },
+    {
+      "id": "3motor",
+      "file": "3motor.txt",
+      "en": "3-Phase Motor",
+      "tr": "3-Phase Motor",
+      "topic": "misc",
+      "level": 2,
+      "categories": [
+        "Misc Devices"
+      ],
+      "categoriesTR": [
+        "Diğer elemanlar"
+      ],
+      "status": "pending",
+      "reason": "device",
+      "detail": "unsupported: 427"
+    },
+    {
+      "id": "3phasewye",
+      "file": "3phasewye.txt",
+      "en": "3-Phase Wye-Wye Balanced Load",
+      "tr": "Dengeli yıldız-yıldız üç faz yükü",
+      "topic": "passive",
+      "level": 2,
+      "categories": [
+        "Other Passive Circuits"
+      ],
+      "categoriesTR": [
+        "Diğer pasif devreler"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 7
+    },
+    {
+      "id": "3way",
+      "file": "3way.txt",
+      "en": "3-Way Light Switches",
+      "tr": "İki noktadan aydınlatma (vavien)",
+      "topic": "passive",
+      "level": 1,
+      "categories": [
+        "Other Passive Circuits"
+      ],
+      "categoriesTR": [
+        "Diğer pasif devreler"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 4
+    },
+    {
+      "id": "4way",
+      "file": "4way.txt",
+      "en": "3- and 4-Way Light Switches",
+      "tr": "3- and 4-Way Light Switches",
+      "topic": "passive",
+      "level": 2,
+      "categories": [
+        "Other Passive Circuits"
+      ],
+      "categoriesTR": [
+        "Diğer pasif devreler"
+      ],
+      "status": "pending",
+      "reason": "device",
+      "detail": "unsupported linked/center-off switch"
+    },
+    {
+      "id": "555dutycycle",
+      "file": "555dutycycle.txt",
+      "en": "Adjustable Duty Cycle Oscillator",
+      "tr": "Adjustable Duty Cycle Oscillator",
+      "topic": "timing",
+      "level": 3,
+      "categories": [
+        "555 Timer Chip"
+      ],
+      "categoriesTR": [
+        "555 zamanlayıcı"
+      ],
+      "status": "pending",
+      "reason": "model",
+      "detail": "custom diode model"
+    },
+    {
+      "id": "555int",
+      "file": "555int.txt",
+      "en": "Internals",
+      "tr": "Internals",
+      "topic": "timing",
+      "level": 3,
+      "categories": [
+        "555 Timer Chip"
+      ],
+      "categoriesTR": [
+        "555 zamanlayıcı"
+      ],
+      "status": "pending",
+      "reason": "device",
+      "detail": "unsupported: b"
+    },
+    {
+      "id": "555lowduty",
+      "file": "555lowduty.txt",
+      "en": "Low-duty-cycle Oscillator",
+      "tr": "Low-duty-cycle Oscillator",
+      "topic": "timing",
+      "level": 3,
+      "categories": [
+        "555 Timer Chip"
+      ],
+      "categoriesTR": [
+        "555 zamanlayıcı"
+      ],
+      "status": "pending",
+      "reason": "model",
+      "detail": "custom diode model"
+    },
+    {
+      "id": "555missing",
+      "file": "555missing.txt",
+      "en": "Missing Pulse Detector",
+      "tr": "555 eksik darbe algılama",
+      "topic": "timing",
+      "level": 3,
+      "categories": [
+        "555 Timer Chip"
+      ],
+      "categoriesTR": [
+        "555 zamanlayıcı"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 40
+    },
+    {
+      "id": "555monostable",
+      "file": "555monostable.txt",
+      "en": "Monostable Multivibrator",
+      "tr": "555 monostabil zamanlayıcı",
+      "topic": "timing",
+      "level": 3,
+      "categories": [
+        "555 Timer Chip"
+      ],
+      "categoriesTR": [
+        "555 zamanlayıcı"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 30
+    },
+    {
+      "id": "555pulsemod",
+      "file": "555pulsemod.txt",
+      "en": "Pulse Width Modulator",
+      "tr": "555 darbe genişliği modülasyonu",
+      "topic": "timing",
+      "level": 3,
+      "categories": [
+        "555 Timer Chip"
+      ],
+      "categoriesTR": [
+        "555 zamanlayıcı"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 31
+    },
+    {
+      "id": "555saw",
+      "file": "555saw.txt",
+      "en": "Sawtooth Oscillator",
+      "tr": "555 testere dişi üreteci",
+      "topic": "timing",
+      "level": 3,
+      "categories": [
+        "555 Timer Chip"
+      ],
+      "categoriesTR": [
+        "555 zamanlayıcı"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 37
+    },
+    {
+      "id": "555schmitt",
+      "file": "555schmitt.txt",
+      "en": "Schmitt Trigger (inverting)",
+      "tr": "555 Schmitt tetikleyici",
+      "topic": "timing",
+      "level": 3,
+      "categories": [
+        "555 Timer Chip"
+      ],
+      "categoriesTR": [
+        "555 zamanlayıcı"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 22
+    },
+    {
+      "id": "555sequencer",
+      "file": "555sequencer.txt",
+      "en": "Pulse Sequencer",
+      "tr": "555 sıralayıcı",
+      "topic": "timing",
+      "level": 3,
+      "categories": [
+        "555 Timer Chip"
+      ],
+      "categoriesTR": [
+        "555 zamanlayıcı"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 85
+    },
+    {
+      "id": "555square",
+      "file": "555square.txt",
+      "en": "Square Wave Generator",
+      "tr": "555 kare dalga üreteci",
+      "topic": "timing",
+      "level": 3,
+      "categories": [
+        "555 Timer Chip"
+      ],
+      "categoriesTR": [
+        "555 zamanlayıcı"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 25
+    },
+    {
+      "id": "7segdecoder",
+      "file": "7segdecoder.txt",
+      "en": "7-Segment LED Decoder",
+      "tr": "7-Segment LED Decoder",
+      "topic": "logic",
+      "level": 3,
+      "categories": [
+        "Combinational Logic"
+      ],
+      "categoriesTR": [
+        "Kombinasyonel lojik"
+      ],
+      "status": "pending",
+      "reason": "device",
+      "detail": "unsupported logic gate configuration"
+    },
+    {
+      "id": "actbutterband",
+      "file": "actbutterband.txt",
+      "en": "Butterworth Band-Pass",
+      "tr": "Butterworth Band-Pass",
+      "topic": "filters",
+      "level": 3,
+      "categories": [
+        "Active Filters"
+      ],
+      "categoriesTR": [
+        "Aktif filtreler"
+      ],
+      "status": "pending",
+      "reason": "device",
+      "detail": "unsupported: 211, n"
+    },
+    {
+      "id": "actbutterhi",
+      "file": "actbutterhi.txt",
+      "en": "Butterworth High-Pass",
+      "tr": "Butterworth High-Pass",
+      "topic": "filters",
+      "level": 3,
+      "categories": [
+        "Active Filters"
+      ],
+      "categoriesTR": [
+        "Aktif filtreler"
+      ],
+      "status": "pending",
+      "reason": "device",
+      "detail": "unsupported: 211, n"
+    },
+    {
+      "id": "actbutterlo",
+      "file": "actbutterlo.txt",
+      "en": "Butterworth Low-Pass",
+      "tr": "Butterworth Low-Pass",
+      "topic": "filters",
+      "level": 3,
+      "categories": [
+        "Active Filters"
+      ],
+      "categoriesTR": [
+        "Aktif filtreler"
+      ],
+      "status": "pending",
+      "reason": "device",
+      "detail": "unsupported: 211, n"
+    },
+    {
+      "id": "adder4-sc",
+      "file": "adder4-sc.txt",
+      "en": "Full Adder (nested)",
+      "tr": "Full Adder (nested)",
+      "topic": "subcircuits",
+      "level": 3,
+      "categories": [
+        "Subcircuits"
+      ],
+      "categoriesTR": [
+        "Alt devreler"
+      ],
+      "status": "pending",
+      "reason": "xml",
+      "detail": "XML unsupported: SevenSegDecoder"
+    },
+    {
+      "id": "allpass1",
+      "file": "allpass1.txt",
+      "en": "Allpass",
+      "tr": "Tüm geçiren filtre",
+      "topic": "filters",
+      "level": 2,
+      "categories": [
+        "Active Filters"
+      ],
+      "categoriesTR": [
+        "Aktif filtreler"
+      ],
+      "status": "converted",
+      "reason": "fixedSweep",
+      "count": 8
+    },
+    {
+      "id": "allpass2",
+      "file": "allpass2.txt",
+      "en": "Allpass w/ Square",
+      "tr": "Kare dalga ile tüm geçiren filtre",
+      "topic": "filters",
+      "level": 2,
+      "categories": [
+        "Active Filters"
+      ],
+      "categoriesTR": [
+        "Aktif filtreler"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 8
+    },
+    {
+      "id": "alu74181",
+      "file": "alu74181.txt",
+      "en": "74181 ALU",
+      "tr": "74181 ALU",
+      "topic": "logic",
+      "level": 3,
+      "categories": [
+        "Combinational Logic"
+      ],
+      "categoriesTR": [
+        "Kombinasyonel lojik"
+      ],
+      "status": "pending",
+      "reason": "xml",
+      "detail": "XML unsupported: Line"
+    },
+    {
+      "id": "amdetect",
+      "file": "amdetect.txt",
+      "en": "AM Detector",
+      "tr": "AM Detector",
+      "topic": "diodes",
+      "level": 2,
+      "categories": [
+        "Diodes"
+      ],
+      "categoriesTR": [
+        "Diyotlar"
+      ],
+      "status": "pending",
+      "reason": "device",
+      "detail": "unsupported: A"
+    },
+    {
+      "id": "amp-dfdx",
+      "file": "amp-dfdx.txt",
+      "en": "Differentiator (inverting)",
+      "tr": "Türev alıcı (tersleyen)",
+      "topic": "opamp",
+      "level": 3,
+      "categories": [
+        "Op-Amps"
+      ],
+      "categoriesTR": [
+        "İşlemsel yükselteçler"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 5
+    },
+    {
+      "id": "amp-diff",
+      "file": "amp-diff.txt",
+      "en": "Differential Amplifier",
+      "tr": "Fark yükselteci",
+      "topic": "opamp",
+      "level": 3,
+      "categories": [
+        "Op-Amps",
+        "Amplifiers"
+      ],
+      "categoriesTR": [
+        "İşlemsel yükselteçler",
+        "Yükselteçler"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 12
+    },
+    {
+      "id": "amp-follower",
+      "file": "amp-follower.txt",
+      "en": "Follower",
+      "tr": "Gerilim izleyici",
+      "topic": "opamp",
+      "level": 3,
+      "categories": [
+        "Op-Amps",
+        "Amplifiers"
+      ],
+      "categoriesTR": [
+        "İşlemsel yükselteçler",
+        "Yükselteçler"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 5
+    },
+    {
+      "id": "amp-fullrect",
+      "file": "amp-fullrect.txt",
+      "en": "Full-Wave Rectifier",
+      "tr": "Tam dalga doğrultucu",
+      "topic": "opamp",
+      "level": 3,
+      "categories": [
+        "Op-Amps"
+      ],
+      "categoriesTR": [
+        "İşlemsel yükselteçler"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 13
+    },
+    {
+      "id": "amp-integ",
+      "file": "amp-integ.txt",
+      "en": "Integrator",
+      "tr": "İntegral alıcı",
+      "topic": "opamp",
+      "level": 3,
+      "categories": [
+        "Op-Amps"
+      ],
+      "categoriesTR": [
+        "İşlemsel yükselteçler"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 6
+    },
+    {
+      "id": "amp-invert",
+      "file": "amp-invert.txt",
+      "en": "Inverting Amplifier",
+      "tr": "Tersleyen yükselteç",
+      "topic": "opamp",
+      "level": 3,
+      "categories": [
+        "Op-Amps",
+        "Amplifiers"
+      ],
+      "categoriesTR": [
+        "İşlemsel yükselteçler",
+        "Yükselteçler"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 5
+    },
+    {
+      "id": "amp-noninvert",
+      "file": "amp-noninvert.txt",
+      "en": "Noninverting Amplifier",
+      "tr": "Terslemeyen yükselteç",
+      "topic": "opamp",
+      "level": 3,
+      "categories": [
+        "Op-Amps",
+        "Amplifiers"
+      ],
+      "categoriesTR": [
+        "İşlemsel yükselteçler",
+        "Yükselteçler"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 5
+    },
+    {
+      "id": "amp-rect",
+      "file": "amp-rect.txt",
+      "en": "Half-Wave Rectifier (inverting)",
+      "tr": "Yarım dalga doğrultucu (tersleyen)",
+      "topic": "opamp",
+      "level": 3,
+      "categories": [
+        "Op-Amps"
+      ],
+      "categoriesTR": [
+        "İşlemsel yükselteçler"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 8
+    },
+    {
+      "id": "amp-schmitt",
+      "file": "amp-schmitt.txt",
+      "en": "Schmitt Trigger",
+      "tr": "Schmitt tetikleyici (op-amp)",
+      "topic": "opamp",
+      "level": 3,
+      "categories": [
+        "Op-Amps"
+      ],
+      "categoriesTR": [
+        "İşlemsel yükselteçler"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 10
+    },
+    {
+      "id": "amp-sum",
+      "file": "amp-sum.txt",
+      "en": "Summing Amplifier",
+      "tr": "Toplayıcı yükselteç",
+      "topic": "opamp",
+      "level": 3,
+      "categories": [
+        "Op-Amps",
+        "Amplifiers"
+      ],
+      "categoriesTR": [
+        "İşlemsel yükselteçler",
+        "Yükselteçler"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 9
+    },
+    {
+      "id": "analogrecip",
+      "file": "analogrecip.txt",
+      "en": "analogrecip",
+      "tr": "Analog ters değer devresi",
+      "topic": "misc",
+      "level": 3,
+      "categories": [],
+      "categoriesTR": [],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 77
+    },
+    {
+      "id": "avr8js-analog",
+      "file": "avr8js-analog.txt",
+      "en": "avr8js-analog",
+      "tr": "avr8js-analog",
+      "topic": "misc",
+      "level": 2,
+      "categories": [],
+      "categoriesTR": [],
+      "status": "pending",
+      "reason": "device",
+      "detail": "unsupported: 207, 418"
+    },
+    {
+      "id": "avr8js-logic",
+      "file": "avr8js-logic.txt",
+      "en": "avr8js-logic",
+      "tr": "avr8js-logic",
+      "topic": "misc",
+      "level": 2,
+      "categories": [],
+      "categoriesTR": [],
+      "status": "pending",
+      "reason": "device",
+      "detail": "unsupported: 207, 418"
+    },
+    {
+      "id": "avr8js-strobe",
+      "file": "avr8js-strobe.txt",
+      "en": "avr8js-strobe",
+      "tr": "avr8js-strobe",
+      "topic": "misc",
+      "level": 3,
+      "categories": [],
+      "categoriesTR": [],
+      "status": "pending",
+      "reason": "model",
+      "detail": "custom LED model"
+    },
+    {
+      "id": "bandnoise",
+      "file": "bandnoise.txt",
+      "en": "Band-pass w/ Noise",
+      "tr": "Band-pass w/ Noise",
+      "topic": "filters",
+      "level": 2,
+      "categories": [
+        "Passive Filters"
+      ],
+      "categoriesTR": [
+        "Pasif filtreler"
+      ],
+      "status": "pending",
+      "reason": "device",
+      "detail": "unsupported: 211, n"
+    },
+    {
+      "id": "bandpass",
+      "file": "bandpass.txt",
+      "en": "Band-pass Filter",
+      "tr": "Band-pass Filter",
+      "topic": "filters",
+      "level": 2,
+      "categories": [
+        "Passive Filters"
+      ],
+      "categoriesTR": [
+        "Pasif filtreler"
+      ],
+      "status": "adapted",
+      "reason": "previous"
+    },
+    {
+      "id": "besselbutter",
+      "file": "besselbutter.txt",
+      "en": "Bessel vs Butterworth",
+      "tr": "Bessel ve Butterworth filtreleri",
+      "topic": "filters",
+      "level": 3,
+      "categories": [
+        "Passive Filters"
+      ],
+      "categoriesTR": [
+        "Pasif filtreler"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 36
+    },
+    {
+      "id": "blank",
+      "file": "blank.txt",
+      "en": "Blank Circuit",
+      "tr": "Blank Circuit",
+      "topic": "misc",
+      "level": 2,
+      "categories": [],
+      "categoriesTR": [],
+      "status": "pending",
+      "reason": "model",
+      "detail": "no supported generator"
+    },
+    {
+      "id": "brentkung",
+      "file": "brentkung.txt",
+      "en": "Brent-Kung Adder",
+      "tr": "Brent-Kung Adder",
+      "topic": "logic",
+      "level": 3,
+      "categories": [
+        "Combinational Logic"
+      ],
+      "categoriesTR": [
+        "Kombinasyonel lojik"
+      ],
+      "status": "pending",
+      "reason": "xml",
+      "detail": "XML unsupported: ccm"
+    },
+    {
+      "id": "butter10hi",
+      "file": "butter10hi.txt",
+      "en": "Butterworth High-Pass (10 pole)",
+      "tr": "Butterworth yüksek geçiren filtre (10 kutup)",
+      "topic": "filters",
+      "level": 3,
+      "categories": [
+        "Passive Filters"
+      ],
+      "categoriesTR": [
+        "Pasif filtreler"
+      ],
+      "status": "converted",
+      "reason": "fixedSweep",
+      "count": 19
+    },
+    {
+      "id": "butter10hiaud",
+      "file": "butter10hiaud.txt",
+      "en": "Butterworth High-Pass w/ Noise",
+      "tr": "Butterworth High-Pass w/ Noise",
+      "topic": "filters",
+      "level": 3,
+      "categories": [
+        "Passive Filters"
+      ],
+      "categoriesTR": [
+        "Pasif filtreler"
+      ],
+      "status": "pending",
+      "reason": "device",
+      "detail": "unsupported: 211, n"
+    },
+    {
+      "id": "butter10lo",
+      "file": "butter10lo.txt",
+      "en": "Butterworth Low-Pass (10 pole)",
+      "tr": "10 kutuplu Butterworth alçak geçiren filtre",
+      "topic": "filters",
+      "level": 3,
+      "categories": [
+        "Passive Filters"
+      ],
+      "categoriesTR": [
+        "Pasif filtreler"
+      ],
+      "status": "converted",
+      "reason": "fixedSweep",
+      "count": 19
+    },
+    {
+      "id": "butter10loaud",
+      "file": "butter10loaud.txt",
+      "en": "Butterworth Low-Pass w/ Noise",
+      "tr": "Butterworth Low-Pass w/ Noise",
+      "topic": "filters",
+      "level": 3,
+      "categories": [
+        "Passive Filters"
+      ],
+      "categoriesTR": [
+        "Pasif filtreler"
+      ],
+      "status": "pending",
+      "reason": "device",
+      "detail": "unsupported: 211, n"
+    },
+    {
+      "id": "butterbandstop",
+      "file": "butterbandstop.txt",
+      "en": "Butterworth Band-Stop",
+      "tr": "Butterworth bant durduran filtre",
+      "topic": "filters",
+      "level": 3,
+      "categories": [
+        "Passive Filters"
+      ],
+      "categoriesTR": [
+        "Pasif filtreler"
+      ],
+      "status": "converted",
+      "reason": "fixedSweep",
+      "count": 24
+    },
+    {
+      "id": "cap",
+      "file": "cap.txt",
+      "en": "Capacitor",
+      "tr": "Capacitor",
+      "topic": "dc",
+      "level": 1,
+      "categories": [
+        "Basics"
+      ],
+      "categoriesTR": [
+        "Temel elektrik"
+      ],
+      "status": "adapted",
+      "reason": "previous"
+    },
+    {
+      "id": "capac",
+      "file": "capac.txt",
+      "en": "Capacitor",
+      "tr": "Capacitor",
+      "topic": "ac",
+      "level": 1,
+      "categories": [
+        "A/C Circuits"
+      ],
+      "categoriesTR": [
+        "AC devreleri"
+      ],
+      "status": "adapted",
+      "reason": "previous"
+    },
+    {
+      "id": "capmult",
+      "file": "capmult.txt",
+      "en": "Capacitance Multiplier",
+      "tr": "Kapasitans çarpanı",
+      "topic": "opamp",
+      "level": 3,
+      "categories": [
+        "Op-Amps"
+      ],
+      "categoriesTR": [
+        "İşlemsel yükselteçler"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 12
+    },
+    {
+      "id": "capmultcaps",
+      "file": "capmultcaps.txt",
+      "en": "Caps of Various Capacitances",
+      "tr": "Caps of Various Capacitances",
+      "topic": "ac",
+      "level": 2,
+      "categories": [
+        "A/C Circuits"
+      ],
+      "categoriesTR": [
+        "AC devreleri"
+      ],
+      "status": "adapted",
+      "reason": "previous"
+    },
+    {
+      "id": "capmultfreq",
+      "file": "capmultfreq.txt",
+      "en": "Caps w/ Various Frequencies",
+      "tr": "Caps w/ Various Frequencies",
+      "topic": "ac",
+      "level": 2,
+      "categories": [
+        "A/C Circuits"
+      ],
+      "categoriesTR": [
+        "AC devreleri"
+      ],
+      "status": "adapted",
+      "reason": "previous"
+    },
+    {
+      "id": "cappar",
+      "file": "cappar.txt",
+      "en": "Caps in Parallel",
+      "tr": "Caps in Parallel",
+      "topic": "passive",
+      "level": 2,
+      "categories": [
+        "Other Passive Circuits",
+        "Series/Parallel"
+      ],
+      "categoriesTR": [
+        "Diğer pasif devreler",
+        "Seri / paralel"
+      ],
+      "status": "adapted",
+      "reason": "previous"
+    },
+    {
+      "id": "capseries",
+      "file": "capseries.txt",
+      "en": "Caps in Series",
+      "tr": "Caps in Series",
+      "topic": "passive",
+      "level": 2,
+      "categories": [
+        "Other Passive Circuits",
+        "Series/Parallel"
+      ],
+      "categoriesTR": [
+        "Diğer pasif devreler",
+        "Seri / paralel"
+      ],
+      "status": "adapted",
+      "reason": "previous"
+    },
+    {
+      "id": "cc2",
+      "file": "cc2.txt",
+      "en": "CCII+",
+      "tr": "CCII+ akım taşıyıcı",
+      "topic": "misc",
+      "level": 2,
+      "categories": [
+        "Misc Devices",
+        "Current Conveyor"
+      ],
+      "categoriesTR": [
+        "Diğer elemanlar",
+        "Akım taşıyıcı"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 8
+    },
+    {
+      "id": "cc2imp",
+      "file": "cc2imp.txt",
+      "en": "CCII+ Implementation",
+      "tr": "CCII+ akım taşıyıcı",
+      "topic": "misc",
+      "level": 3,
+      "categories": [
+        "Misc Devices",
+        "Current Conveyor"
+      ],
+      "categoriesTR": [
+        "Diğer elemanlar",
+        "Akım taşıyıcı"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 22
+    },
+    {
+      "id": "cc2impn",
+      "file": "cc2impn.txt",
+      "en": "CCII- Implementation",
+      "tr": "CCII− gerçekleştirim devresi",
+      "topic": "misc",
+      "level": 3,
+      "categories": [
+        "Misc Devices",
+        "Current Conveyor"
+      ],
+      "categoriesTR": [
+        "Diğer elemanlar",
+        "Akım taşıyıcı"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 102
+    },
+    {
+      "id": "cc2n",
+      "file": "cc2n.txt",
+      "en": "CCII-",
+      "tr": "CCII− akım taşıyıcı",
+      "topic": "misc",
+      "level": 2,
+      "categories": [
+        "Misc Devices",
+        "Current Conveyor"
+      ],
+      "categoriesTR": [
+        "Diğer elemanlar",
+        "Akım taşıyıcı"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 8
+    },
+    {
+      "id": "ccdiff",
+      "file": "ccdiff.txt",
+      "en": "Current Differentiator",
+      "tr": "CCII türev alıcı",
+      "topic": "misc",
+      "level": 2,
+      "categories": [
+        "Misc Devices",
+        "Current Conveyor"
+      ],
+      "categoriesTR": [
+        "Diğer elemanlar",
+        "Akım taşıyıcı"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 13
+    },
+    {
+      "id": "cciamp",
+      "file": "cciamp.txt",
+      "en": "Current Amplifier",
+      "tr": "CCII akım yükselteci",
+      "topic": "misc",
+      "level": 2,
+      "categories": [
+        "Misc Devices",
+        "Current Conveyor"
+      ],
+      "categoriesTR": [
+        "Diğer elemanlar",
+        "Akım taşıyıcı"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 9
+    },
+    {
+      "id": "ccinductor",
+      "file": "ccinductor.txt",
+      "en": "Inductor Simulator",
+      "tr": "Inductor Simulator",
+      "topic": "misc",
+      "level": 2,
+      "categories": [
+        "Misc Devices",
+        "Current Conveyor"
+      ],
+      "categoriesTR": [
+        "Diğer elemanlar",
+        "Akım taşıyıcı"
+      ],
+      "status": "pending",
+      "reason": "device",
+      "detail": "unsupported CCII configuration"
+    },
+    {
+      "id": "ccint",
+      "file": "ccint.txt",
+      "en": "Current Integrator",
+      "tr": "CCII integral alıcı",
+      "topic": "misc",
+      "level": 2,
+      "categories": [
+        "Misc Devices",
+        "Current Conveyor"
+      ],
+      "categoriesTR": [
+        "Diğer elemanlar",
+        "Akım taşıyıcı"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 12
+    },
+    {
+      "id": "ccitov",
+      "file": "ccitov.txt",
+      "en": "Current-Controlled Voltage Source",
+      "tr": "CCII akım-gerilim dönüştürücü",
+      "topic": "misc",
+      "level": 2,
+      "categories": [
+        "Misc Devices",
+        "Current Conveyor"
+      ],
+      "categoriesTR": [
+        "Diğer elemanlar",
+        "Akım taşıyıcı"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 11
+    },
+    {
+      "id": "ccvccs",
+      "file": "ccvccs.txt",
+      "en": "VCCS",
+      "tr": "CCII gerilim kontrollü akım kaynağı",
+      "topic": "misc",
+      "level": 2,
+      "categories": [
+        "Misc Devices",
+        "Current Conveyor"
+      ],
+      "categoriesTR": [
+        "Diğer elemanlar",
+        "Akım taşıyıcı"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 7
+    },
+    {
+      "id": "ceamp",
+      "file": "ceamp.txt",
+      "en": "Common-Emitter Amplifier",
+      "tr": "Ortak emetör yükselteci",
+      "topic": "bjt",
+      "level": 2,
+      "categories": [
+        "Transistors"
+      ],
+      "categoriesTR": [
+        "BJT transistörler"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 14
+    },
+    {
+      "id": "chaos1",
+      "file": "chaos1.txt",
+      "en": "Chaos 1",
+      "tr": "Chaos 1",
+      "topic": "opamp",
+      "level": 3,
+      "categories": [
+        "Op-Amps",
+        "Chaotic Circuits"
+      ],
+      "categoriesTR": [
+        "İşlemsel yükselteçler",
+        "Kaotik devreler"
+      ],
+      "status": "pending",
+      "reason": "simulation",
+      "detail": "oscillation startup not validated"
+    },
+    {
+      "id": "chaos2",
+      "file": "chaos2.txt",
+      "en": "Chaos 2",
+      "tr": "Chaos 2",
+      "topic": "opamp",
+      "level": 3,
+      "categories": [
+        "Op-Amps",
+        "Chaotic Circuits"
+      ],
+      "categoriesTR": [
+        "İşlemsel yükselteçler",
+        "Kaotik devreler"
+      ],
+      "status": "pending",
+      "reason": "simulation",
+      "detail": "oscillation startup not validated"
+    },
+    {
+      "id": "chua",
+      "file": "chua.txt",
+      "en": "Chua",
+      "tr": "Chua",
+      "topic": "opamp",
+      "level": 3,
+      "categories": [
+        "Op-Amps",
+        "Chaotic Circuits"
+      ],
+      "categoriesTR": [
+        "İşlemsel yükselteçler",
+        "Kaotik devreler"
+      ],
+      "status": "pending",
+      "reason": "model",
+      "detail": "no supported generator"
+    },
+    {
+      "id": "classd",
+      "file": "classd.txt",
+      "en": "Class-D Amplifier",
+      "tr": "D sınıfı yükselteç",
+      "topic": "opamp",
+      "level": 3,
+      "categories": [
+        "Op-Amps",
+        "Amplifiers"
+      ],
+      "categoriesTR": [
+        "İşlemsel yükselteçler",
+        "Yükselteçler"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 15
+    },
+    {
+      "id": "clockedsrff",
+      "file": "clockedsrff.txt",
+      "en": "Clocked SR Flip-Flop",
+      "tr": "Clocked SR Flip-Flop",
+      "topic": "logic",
+      "level": 3,
+      "categories": [
+        "Sequential Logic",
+        "Flip-Flops"
+      ],
+      "categoriesTR": [
+        "Ardışıl lojik",
+        "Flip-flop"
+      ],
+      "status": "pending",
+      "reason": "simulation",
+      "detail": "simulation electronicConvergence"
+    },
+    {
+      "id": "cmosff",
+      "file": "cmosff.txt",
+      "en": "CMOS Flip-Flop",
+      "tr": "CMOS flip-flop",
+      "topic": "logic",
+      "level": 3,
+      "categories": [
+        "Logic Families",
+        "CMOS"
+      ],
+      "categoriesTR": [
+        "Lojik aileleri",
+        "CMOS"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 16
+    },
+    {
+      "id": "cmosinverter",
+      "file": "cmosinverter.txt",
+      "en": "CMOS Inverter",
+      "tr": "CMOS evirici",
+      "topic": "mosfet",
+      "level": 2,
+      "categories": [
+        "MOSFETs"
+      ],
+      "categoriesTR": [
+        "MOSFET"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 7
+    },
+    {
+      "id": "cmosinvertercap",
+      "file": "cmosinvertercap.txt",
+      "en": "CMOS Inverter (w/capacitance)",
+      "tr": "CMOS Inverter (w/capacitance)",
+      "topic": "mosfet",
+      "level": 2,
+      "categories": [
+        "MOSFETs"
+      ],
+      "categoriesTR": [
+        "MOSFET"
+      ],
+      "status": "pending",
+      "reason": "xml",
+      "detail": "XML unsupported: mm"
+    },
+    {
+      "id": "cmosinverterslow",
+      "file": "cmosinverterslow.txt",
+      "en": "CMOS Inverter (slow transition)",
+      "tr": "CMOS evirici (yavaş geçiş)",
+      "topic": "mosfet",
+      "level": 2,
+      "categories": [
+        "MOSFETs"
+      ],
+      "categoriesTR": [
+        "MOSFET"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 10
+    },
+    {
+      "id": "cmosmsff",
+      "file": "cmosmsff.txt",
+      "en": "CMOS Master-Slave Flip-Flop",
+      "tr": "CMOS Master-Slave Flip-Flop",
+      "topic": "logic",
+      "level": 3,
+      "categories": [
+        "Logic Families",
+        "CMOS"
+      ],
+      "categoriesTR": [
+        "Lojik aileleri",
+        "CMOS"
+      ],
+      "status": "pending",
+      "reason": "model",
+      "detail": "inverter slew-rate model"
+    },
+    {
+      "id": "cmosnand",
+      "file": "cmosnand.txt",
+      "en": "CMOS NAND",
+      "tr": "CMOS NAND",
+      "topic": "logic",
+      "level": 3,
+      "categories": [
+        "Logic Families",
+        "CMOS"
+      ],
+      "categoriesTR": [
+        "Lojik aileleri",
+        "CMOS"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 10
+    },
+    {
+      "id": "cmosnor",
+      "file": "cmosnor.txt",
+      "en": "CMOS NOR",
+      "tr": "CMOS NOR",
+      "topic": "logic",
+      "level": 3,
+      "categories": [
+        "Logic Families",
+        "CMOS"
+      ],
+      "categoriesTR": [
+        "Lojik aileleri",
+        "CMOS"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 11
+    },
+    {
+      "id": "cmostransgate",
+      "file": "cmostransgate.txt",
+      "en": "CMOS Transmission Gate",
+      "tr": "CMOS Transmission Gate",
+      "topic": "mosfet",
+      "level": 2,
+      "categories": [
+        "MOSFETs"
+      ],
+      "categoriesTR": [
+        "MOSFET"
+      ],
+      "status": "pending",
+      "reason": "model",
+      "detail": "MOSFET body/custom model"
+    },
+    {
+      "id": "cmosxor",
+      "file": "cmosxor.txt",
+      "en": "CMOS XOR",
+      "tr": "CMOS XOR",
+      "topic": "logic",
+      "level": 3,
+      "categories": [
+        "Logic Families",
+        "CMOS"
+      ],
+      "categoriesTR": [
+        "Lojik aileleri",
+        "CMOS"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 8
+    },
+    {
+      "id": "colpitts",
+      "file": "colpitts.txt",
+      "en": "Colpitts Oscillator",
+      "tr": "Colpitts Oscillator",
+      "topic": "bjt",
+      "level": 2,
+      "categories": [
+        "Transistors",
+        "Oscillators"
+      ],
+      "categoriesTR": [
+        "BJT transistörler",
+        "Osilatörler"
+      ],
+      "status": "pending",
+      "reason": "simulation",
+      "detail": "oscillation startup not validated"
+    },
+    {
+      "id": "comb",
+      "file": "comb.txt",
+      "en": "Comb Filter",
+      "tr": "Comb Filter",
+      "topic": "filters",
+      "level": 3,
+      "categories": [
+        "Passive Filters"
+      ],
+      "categoriesTR": [
+        "Pasif filtreler"
+      ],
+      "status": "pending",
+      "reason": "device",
+      "detail": "unsupported: 211, n"
+    },
+    {
+      "id": "conv-boost",
+      "file": "conv-boost.txt",
+      "en": "Boost Converter",
+      "tr": "Yükseltici DC-DC dönüştürücü (boost)",
+      "topic": "powerElectronics",
+      "level": 3,
+      "categories": [
+        "Power Converters"
+      ],
+      "categoriesTR": [
+        "Güç dönüştürücüleri"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 9
+    },
+    {
+      "id": "conv-buck",
+      "file": "conv-buck.txt",
+      "en": "Buck Converter",
+      "tr": "Düşürücü DC-DC dönüştürücü (buck)",
+      "topic": "powerElectronics",
+      "level": 3,
+      "categories": [
+        "Power Converters"
+      ],
+      "categoriesTR": [
+        "Güç dönüştürücüleri"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 9
+    },
+    {
+      "id": "conv-buckboost",
+      "file": "conv-buckboost.txt",
+      "en": "Buck-Boost Converter",
+      "tr": "Buck-Boost Converter",
+      "topic": "powerElectronics",
+      "level": 2,
+      "categories": [
+        "Power Converters"
+      ],
+      "categoriesTR": [
+        "Güç dönüştürücüleri"
+      ],
+      "status": "pending",
+      "reason": "model",
+      "detail": "custom diode model"
+    },
+    {
+      "id": "conv-cuk",
+      "file": "conv-cuk.txt",
+      "en": "Ćuk Converter",
+      "tr": "Ćuk DC-DC dönüştürücü",
+      "topic": "powerElectronics",
+      "level": 3,
+      "categories": [
+        "Power Converters"
+      ],
+      "categoriesTR": [
+        "Güç dönüştürücüleri"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 11
+    },
+    {
+      "id": "conv-sepic",
+      "file": "conv-sepic.txt",
+      "en": "SEPIC Converter",
+      "tr": "SEPIC DC-DC dönüştürücü",
+      "topic": "powerElectronics",
+      "level": 3,
+      "categories": [
+        "Power Converters"
+      ],
+      "categoriesTR": [
+        "Güç dönüştürücüleri"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 11
+    },
+    {
+      "id": "counter",
+      "file": "counter.txt",
+      "en": "4-Bit Ripple Counter",
+      "tr": "İkili sayaç",
+      "topic": "logic",
+      "level": 3,
+      "categories": [
+        "Sequential Logic",
+        "Counters"
+      ],
+      "categoriesTR": [
+        "Ardışıl lojik",
+        "Sayıcılar"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 43
+    },
+    {
+      "id": "counter8",
+      "file": "counter8.txt",
+      "en": "8-Bit Ripple Counter",
+      "tr": "8 bit ikili sayaç",
+      "topic": "logic",
+      "level": 3,
+      "categories": [
+        "Sequential Logic",
+        "Counters"
+      ],
+      "categoriesTR": [
+        "Ardışıl lojik",
+        "Sayıcılar"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 75
+    },
+    {
+      "id": "coupled1",
+      "file": "coupled1.txt",
+      "en": "LC Modes (2)",
+      "tr": "LC Modes (2)",
+      "topic": "passive",
+      "level": 3,
+      "categories": [
+        "Other Passive Circuits",
+        "Coupled LC's"
+      ],
+      "categoriesTR": [
+        "Diğer pasif devreler",
+        "Bağlaşık LC"
+      ],
+      "status": "pending",
+      "reason": "model",
+      "detail": "no supported generator"
+    },
+    {
+      "id": "coupled2",
+      "file": "coupled2.txt",
+      "en": "Weak Coupling",
+      "tr": "Weak Coupling",
+      "topic": "passive",
+      "level": 2,
+      "categories": [
+        "Other Passive Circuits",
+        "Coupled LC's"
+      ],
+      "categoriesTR": [
+        "Diğer pasif devreler",
+        "Bağlaşık LC"
+      ],
+      "status": "pending",
+      "reason": "model",
+      "detail": "no supported generator"
+    },
+    {
+      "id": "coupled3",
+      "file": "coupled3.txt",
+      "en": "LC Modes (3)",
+      "tr": "LC Modes (3)",
+      "topic": "passive",
+      "level": 3,
+      "categories": [
+        "Other Passive Circuits",
+        "Coupled LC's"
+      ],
+      "categoriesTR": [
+        "Diğer pasif devreler",
+        "Bağlaşık LC"
+      ],
+      "status": "pending",
+      "reason": "model",
+      "detail": "no supported generator"
+    },
+    {
+      "id": "crossover",
+      "file": "crossover.txt",
+      "en": "Crossover",
+      "tr": "Crossover",
+      "topic": "filters",
+      "level": 3,
+      "categories": [
+        "Passive Filters"
+      ],
+      "categoriesTR": [
+        "Pasif filtreler"
+      ],
+      "status": "pending",
+      "reason": "size",
+      "detail": "fallback layout too large; Invalid inductance"
+    },
+    {
+      "id": "crystalosc",
+      "file": "crystalosc.txt",
+      "en": "CMOS Crystal Oscillator",
+      "tr": "CMOS Crystal Oscillator",
+      "topic": "mosfet",
+      "level": 3,
+      "categories": [
+        "MOSFETs"
+      ],
+      "categoriesTR": [
+        "MOSFET"
+      ],
+      "status": "pending",
+      "reason": "simulation",
+      "detail": "oscillation startup not validated"
+    },
+    {
+      "id": "crystalosc2",
+      "file": "crystalosc2.txt",
+      "en": "Crystal Oscillator",
+      "tr": "Crystal Oscillator",
+      "topic": "bjt",
+      "level": 3,
+      "categories": [
+        "Transistors",
+        "Oscillators"
+      ],
+      "categoriesTR": [
+        "BJT transistörler",
+        "Osilatörler"
+      ],
+      "status": "pending",
+      "reason": "simulation",
+      "detail": "oscillation startup not validated"
+    },
+    {
+      "id": "cs-currentadder",
+      "file": "cs-currentadder.txt",
+      "en": "CCS Current Adder",
+      "tr": "CCS Current Adder",
+      "topic": "controlled",
+      "level": 3,
+      "categories": [
+        "Controlled Sources"
+      ],
+      "categoriesTR": [
+        "Kontrollü kaynaklar"
+      ],
+      "status": "pending",
+      "reason": "xml",
+      "detail": "XML unsupported: ci"
+    },
+    {
+      "id": "cs-diff",
+      "file": "cs-diff.txt",
+      "en": "CVS Differentiator",
+      "tr": "CVS Differentiator",
+      "topic": "controlled",
+      "level": 3,
+      "categories": [
+        "Controlled Sources"
+      ],
+      "categoriesTR": [
+        "Kontrollü kaynaklar"
+      ],
+      "status": "pending",
+      "reason": "xml",
+      "detail": "XML unsupported: cv"
+    },
+    {
+      "id": "cs-fullrectifier",
+      "file": "cs-fullrectifier.txt",
+      "en": "CVS Full Rectifier",
+      "tr": "CVS Full Rectifier",
+      "topic": "controlled",
+      "level": 3,
+      "categories": [
+        "Controlled Sources"
+      ],
+      "categoriesTR": [
+        "Kontrollü kaynaklar"
+      ],
+      "status": "pending",
+      "reason": "xml",
+      "detail": "XML unsupported: cv"
+    },
+    {
+      "id": "cs-integrator",
+      "file": "cs-integrator.txt",
+      "en": "CVS Integrator",
+      "tr": "CVS Integrator",
+      "topic": "controlled",
+      "level": 3,
+      "categories": [
+        "Controlled Sources"
+      ],
+      "categoriesTR": [
+        "Kontrollü kaynaklar"
+      ],
+      "status": "pending",
+      "reason": "xml",
+      "detail": "XML unsupported: VCVS"
+    },
+    {
+      "id": "cs-multiplier",
+      "file": "cs-multiplier.txt",
+      "en": "VCVS Multiplier",
+      "tr": "VCVS Multiplier",
+      "topic": "controlled",
+      "level": 3,
+      "categories": [
+        "Controlled Sources"
+      ],
+      "categoriesTR": [
+        "Kontrollü kaynaklar"
+      ],
+      "status": "pending",
+      "reason": "xml",
+      "detail": "XML unsupported: VCVS"
+    },
+    {
+      "id": "cs-opamp",
+      "file": "cs-opamp.txt",
+      "en": "CVS Op-Amp",
+      "tr": "CVS Op-Amp",
+      "topic": "controlled",
+      "level": 3,
+      "categories": [
+        "Controlled Sources"
+      ],
+      "categoriesTR": [
+        "Kontrollü kaynaklar"
+      ],
+      "status": "pending",
+      "reason": "xml",
+      "detail": "XML unsupported: cv"
+    },
+    {
+      "id": "cs-opamprail",
+      "file": "cs-opamprail.txt",
+      "en": "VCVS Op-Amp With Rails",
+      "tr": "VCVS Op-Amp With Rails",
+      "topic": "controlled",
+      "level": 3,
+      "categories": [
+        "Controlled Sources"
+      ],
+      "categoriesTR": [
+        "Kontrollü kaynaklar"
+      ],
+      "status": "pending",
+      "reason": "xml",
+      "detail": "XML unsupported: VCVS"
+    },
+    {
+      "id": "cs-ramp",
+      "file": "cs-ramp.txt",
+      "en": "CVS Voltage Ramp",
+      "tr": "CVS Voltage Ramp",
+      "topic": "controlled",
+      "level": 3,
+      "categories": [
+        "Controlled Sources"
+      ],
+      "categoriesTR": [
+        "Kontrollü kaynaklar"
+      ],
+      "status": "pending",
+      "reason": "xml",
+      "detail": "XML unsupported: cv"
+    },
+    {
+      "id": "cs-resistor",
+      "file": "cs-resistor.txt",
+      "en": "CCS Resistor",
+      "tr": "CCS Resistor",
+      "topic": "controlled",
+      "level": 3,
+      "categories": [
+        "Controlled Sources"
+      ],
+      "categoriesTR": [
+        "Kontrollü kaynaklar"
+      ],
+      "status": "pending",
+      "reason": "xml",
+      "detail": "XML unsupported: ci"
+    },
+    {
+      "id": "cs-varicap",
+      "file": "cs-varicap.txt",
+      "en": "CCS Variable Capacitor",
+      "tr": "CCS Variable Capacitor",
+      "topic": "controlled",
+      "level": 3,
+      "categories": [
+        "Controlled Sources"
+      ],
+      "categoriesTR": [
+        "Kontrollü kaynaklar"
+      ],
+      "status": "pending",
+      "reason": "xml",
+      "detail": "XML unsupported: ci"
+    },
+    {
+      "id": "cs-varinduct",
+      "file": "cs-varinduct.txt",
+      "en": "CCS Variable Inductor",
+      "tr": "CCS Variable Inductor",
+      "topic": "controlled",
+      "level": 3,
+      "categories": [
+        "Controlled Sources"
+      ],
+      "categoriesTR": [
+        "Kontrollü kaynaklar"
+      ],
+      "status": "pending",
+      "reason": "xml",
+      "detail": "XML unsupported: cv"
+    },
+    {
+      "id": "cs-varyresistor",
+      "file": "cs-varyresistor.txt",
+      "en": "CCS Varying Resistor",
+      "tr": "CCS Varying Resistor",
+      "topic": "controlled",
+      "level": 3,
+      "categories": [
+        "Controlled Sources"
+      ],
+      "categoriesTR": [
+        "Kontrollü kaynaklar"
+      ],
+      "status": "pending",
+      "reason": "xml",
+      "detail": "XML unsupported: ci"
+    },
+    {
+      "id": "cube",
+      "file": "cube.txt",
+      "en": "Resistor Cube",
+      "tr": "Resistor Cube",
+      "topic": "passive",
+      "level": 2,
+      "categories": [
+        "Other Passive Circuits"
+      ],
+      "categoriesTR": [
+        "Diğer pasif devreler"
+      ],
+      "status": "pending",
+      "reason": "device",
+      "detail": "unsupported: 82"
+    },
+    {
+      "id": "currentsrc",
+      "file": "currentsrc.txt",
+      "en": "Current Source",
+      "tr": "Transistörlü akım kaynağı",
+      "topic": "bjt",
+      "level": 2,
+      "categories": [
+        "Transistors"
+      ],
+      "categoriesTR": [
+        "BJT transistörler"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 9
+    },
+    {
+      "id": "currentsrcelm",
+      "file": "currentsrcelm.txt",
+      "en": "Current Source",
+      "tr": "İdeal akım kaynağı",
+      "topic": "passive",
+      "level": 2,
+      "categories": [
+        "Other Passive Circuits"
+      ],
+      "categoriesTR": [
+        "Diğer pasif devreler"
+      ],
+      "status": "pending",
+      "reason": "model",
+      "detail": "Invalid elCurrent; Invalid elCurrent"
+    },
+    {
+      "id": "currentsrcramp",
+      "file": "currentsrcramp.txt",
+      "en": "Current Source Ramp",
+      "tr": "Akım rampası",
+      "topic": "bjt",
+      "level": 2,
+      "categories": [
+        "Transistors"
+      ],
+      "categoriesTR": [
+        "BJT transistörler"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 10
+    },
+    {
+      "id": "dac",
+      "file": "dac.txt",
+      "en": "Binary-Weighted DAC",
+      "tr": "Sayısal-analog dönüştürücü",
+      "topic": "mixed",
+      "level": 3,
+      "categories": [
+        "Analog/Digital"
+      ],
+      "categoriesTR": [
+        "Analog / sayısal"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 11
+    },
+    {
+      "id": "darlington",
+      "file": "darlington.txt",
+      "en": "Darlington Pair",
+      "tr": "Darlington çifti",
+      "topic": "bjt",
+      "level": 2,
+      "categories": [
+        "Transistors"
+      ],
+      "categoriesTR": [
+        "BJT transistörler"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 8
+    },
+    {
+      "id": "dcrestoration",
+      "file": "dcrestoration.txt",
+      "en": "DC Restoration",
+      "tr": "DC seviye geri kazanımı",
+      "topic": "diodes",
+      "level": 2,
+      "categories": [
+        "Diodes"
+      ],
+      "categoriesTR": [
+        "Diyotlar"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 7
+    },
+    {
+      "id": "deccounter",
+      "file": "deccounter.txt",
+      "en": "Decimal Counter",
+      "tr": "Onluk sayaç",
+      "topic": "logic",
+      "level": 3,
+      "categories": [
+        "Sequential Logic",
+        "Counters"
+      ],
+      "categoriesTR": [
+        "Ardışıl lojik",
+        "Sayıcılar"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 61
+    },
+    {
+      "id": "decoder",
+      "file": "decoder.txt",
+      "en": "1-of-4 Decoder",
+      "tr": "Kod çözücü",
+      "topic": "logic",
+      "level": 3,
+      "categories": [
+        "Combinational Logic"
+      ],
+      "categoriesTR": [
+        "Kombinasyonel lojik"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 12
+    },
+    {
+      "id": "delayrc",
+      "file": "delayrc.txt",
+      "en": "Delayed Buffer",
+      "tr": "RC gecikmesi",
+      "topic": "mosfet",
+      "level": 2,
+      "categories": [
+        "MOSFETs"
+      ],
+      "categoriesTR": [
+        "MOSFET"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 15
+    },
+    {
+      "id": "delta-pwm",
+      "file": "delta-pwm.txt",
+      "en": "Delta PWM Encoder",
+      "tr": "Delta PWM Encoder",
+      "topic": "opamp",
+      "level": 3,
+      "categories": [
+        "Op-Amps"
+      ],
+      "categoriesTR": [
+        "İşlemsel yükselteçler"
+      ],
+      "status": "pending",
+      "reason": "device",
+      "detail": "unsupported: 183, 207"
+    },
+    {
+      "id": "deltasigma",
+      "file": "deltasigma.txt",
+      "en": "Delta-Sigma ADC",
+      "tr": "Delta-Sigma ADC",
+      "topic": "mixed",
+      "level": 3,
+      "categories": [
+        "Analog/Digital"
+      ],
+      "categoriesTR": [
+        "Analog / sayısal"
+      ],
+      "status": "pending",
+      "reason": "device",
+      "detail": "unsupported: 160, 168, 82"
+    },
+    {
+      "id": "diff",
+      "file": "diff.txt",
+      "en": "Differentiator",
+      "tr": "Türev alıcı RC devresi",
+      "topic": "passive",
+      "level": 1,
+      "categories": [
+        "Other Passive Circuits"
+      ],
+      "categoriesTR": [
+        "Diğer pasif devreler"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 3
+    },
+    {
+      "id": "digcompare",
+      "file": "digcompare.txt",
+      "en": "2-Bit Comparator",
+      "tr": "Sayısal karşılaştırıcı",
+      "topic": "logic",
+      "level": 3,
+      "categories": [
+        "Combinational Logic"
+      ],
+      "categoriesTR": [
+        "Kombinasyonel lojik"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 18
+    },
+    {
+      "id": "digsine",
+      "file": "digsine.txt",
+      "en": "Digital Sine Wave",
+      "tr": "Sayısal sinüs üreteci",
+      "topic": "mixed",
+      "level": 3,
+      "categories": [
+        "Analog/Digital"
+      ],
+      "categoriesTR": [
+        "Analog / sayısal"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 63
+    },
+    {
+      "id": "diodeclip",
+      "file": "diodeclip.txt",
+      "en": "Waveform Clipper",
+      "tr": "Diyot dalga kırpıcı",
+      "topic": "diodes",
+      "level": 1,
+      "categories": [
+        "Diodes"
+      ],
+      "categoriesTR": [
+        "Diyotlar"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 7
+    },
+    {
+      "id": "diodecurve",
+      "file": "diodecurve.txt",
+      "en": "Diode I/V Curve",
+      "tr": "Diyot akım-gerilim eğrisi",
+      "topic": "diodes",
+      "level": 1,
+      "categories": [
+        "Diodes"
+      ],
+      "categoriesTR": [
+        "Diyotlar"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 4
+    },
+    {
+      "id": "diodelimit",
+      "file": "diodelimit.txt",
+      "en": "Diode Limiter",
+      "tr": "Diode Limiter",
+      "topic": "diodes",
+      "level": 1,
+      "categories": [
+        "Diodes"
+      ],
+      "categoriesTR": [
+        "Diyotlar"
+      ],
+      "status": "pending",
+      "reason": "simulation",
+      "detail": "simulation electronicConvergence"
+    },
+    {
+      "id": "diodevar",
+      "file": "diodevar.txt",
+      "en": "Diode",
+      "tr": "Diyot karakteristiği",
+      "topic": "diodes",
+      "level": 1,
+      "categories": [
+        "Diodes"
+      ],
+      "categoriesTR": [
+        "Diyotlar"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 4
+    },
+    {
+      "id": "divideby2",
+      "file": "divideby2.txt",
+      "en": "Divide-by-2",
+      "tr": "İkiye bölücü",
+      "topic": "logic",
+      "level": 3,
+      "categories": [
+        "Sequential Logic"
+      ],
+      "categoriesTR": [
+        "Ardışıl lojik"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 12
+    },
+    {
+      "id": "divideby3",
+      "file": "divideby3.txt",
+      "en": "Divide-by-3",
+      "tr": "3’e bölücü",
+      "topic": "logic",
+      "level": 3,
+      "categories": [
+        "Sequential Logic"
+      ],
+      "categoriesTR": [
+        "Ardışıl lojik"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 6
+    },
+    {
+      "id": "dram",
+      "file": "dram.txt",
+      "en": "Dynamic RAM",
+      "tr": "Dinamik RAM hücresi",
+      "topic": "logic",
+      "level": 3,
+      "categories": [
+        "Sequential Logic"
+      ],
+      "categoriesTR": [
+        "Ardışıl lojik"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 87
+    },
+    {
+      "id": "dtlinverter",
+      "file": "dtlinverter.txt",
+      "en": "DTL Inverter",
+      "tr": "DTL evirici",
+      "topic": "logic",
+      "level": 3,
+      "categories": [
+        "Logic Families",
+        "DTL"
+      ],
+      "categoriesTR": [
+        "Lojik aileleri",
+        "DTL"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 10
+    },
+    {
+      "id": "dtlnand",
+      "file": "dtlnand.txt",
+      "en": "DTL NAND",
+      "tr": "DTL NAND",
+      "topic": "logic",
+      "level": 3,
+      "categories": [
+        "Logic Families",
+        "DTL"
+      ],
+      "categoriesTR": [
+        "Lojik aileleri",
+        "DTL"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 14
+    },
+    {
+      "id": "dtlnor",
+      "file": "dtlnor.txt",
+      "en": "DTL NOR",
+      "tr": "DTL NOR",
+      "topic": "logic",
+      "level": 3,
+      "categories": [
+        "Logic Families",
+        "DTL"
+      ],
+      "categoriesTR": [
+        "Lojik aileleri",
+        "DTL"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 17
+    },
+    {
+      "id": "early",
+      "file": "early.txt",
+      "en": "Early Effect",
+      "tr": "Early Effect",
+      "topic": "bjt",
+      "level": 2,
+      "categories": [
+        "Transistors"
+      ],
+      "categoriesTR": [
+        "BJT transistörler"
+      ],
+      "status": "pending",
+      "reason": "model",
+      "detail": "custom BJT model"
+    },
+    {
+      "id": "eclnor",
+      "file": "eclnor.txt",
+      "en": "ECL NOR/OR",
+      "tr": "ECL NOR/OR",
+      "topic": "logic",
+      "level": 3,
+      "categories": [
+        "Logic Families",
+        "ECL"
+      ],
+      "categoriesTR": [
+        "Lojik aileleri",
+        "ECL"
+      ],
+      "status": "pending",
+      "reason": "size",
+      "detail": "fallback layout too large; Invalid logicHigh"
+    },
+    {
+      "id": "eclosc",
+      "file": "eclosc.txt",
+      "en": "Emitter-Coupled LC Oscillator",
+      "tr": "Emitter-Coupled LC Oscillator",
+      "topic": "bjt",
+      "level": 2,
+      "categories": [
+        "Transistors",
+        "Oscillators"
+      ],
+      "categoriesTR": [
+        "BJT transistörler",
+        "Osilatörler"
+      ],
+      "status": "pending",
+      "reason": "simulation",
+      "detail": "oscillation startup not validated"
+    },
+    {
+      "id": "edgedff",
+      "file": "edgedff.txt",
+      "en": "Edge-Triggered D Flip-Flop",
+      "tr": "Edge-Triggered D Flip-Flop",
+      "topic": "logic",
+      "level": 3,
+      "categories": [
+        "Sequential Logic",
+        "Flip-Flops"
+      ],
+      "categoriesTR": [
+        "Ardışıl lojik",
+        "Flip-flop"
+      ],
+      "status": "pending",
+      "reason": "simulation",
+      "detail": "simulation electronicConvergence"
+    },
+    {
+      "id": "fanout",
+      "file": "fanout.txt",
+      "en": "Fan-Out",
+      "tr": "Mantık fan-out",
+      "topic": "logic",
+      "level": 3,
+      "categories": [
+        "Logic Families",
+        "TTL"
+      ],
+      "categoriesTR": [
+        "Lojik aileleri",
+        "TTL"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 172
+    },
+    {
+      "id": "filt-hipass-l",
+      "file": "filt-hipass-l.txt",
+      "en": "High-Pass Filter (RL)",
+      "tr": "High-Pass Filter (RL)",
+      "topic": "filters",
+      "level": 2,
+      "categories": [
+        "Passive Filters"
+      ],
+      "categoriesTR": [
+        "Pasif filtreler"
+      ],
+      "status": "adapted",
+      "reason": "previous"
+    },
+    {
+      "id": "filt-hipass",
+      "file": "filt-hipass.txt",
+      "en": "High-Pass Filter (RC)",
+      "tr": "High-Pass Filter (RC)",
+      "topic": "filters",
+      "level": 2,
+      "categories": [
+        "Passive Filters"
+      ],
+      "categoriesTR": [
+        "Pasif filtreler"
+      ],
+      "status": "adapted",
+      "reason": "previous"
+    },
+    {
+      "id": "filt-lopass-l",
+      "file": "filt-lopass-l.txt",
+      "en": "Low-Pass Filter (RL)",
+      "tr": "Low-Pass Filter (RL)",
+      "topic": "filters",
+      "level": 2,
+      "categories": [
+        "Passive Filters"
+      ],
+      "categoriesTR": [
+        "Pasif filtreler"
+      ],
+      "status": "adapted",
+      "reason": "previous"
+    },
+    {
+      "id": "filt-lopass",
+      "file": "filt-lopass.txt",
+      "en": "Low-Pass Filter (RC)",
+      "tr": "Low-Pass Filter (RC)",
+      "topic": "filters",
+      "level": 2,
+      "categories": [
+        "Passive Filters"
+      ],
+      "categoriesTR": [
+        "Pasif filtreler"
+      ],
+      "status": "adapted",
+      "reason": "previous"
+    },
+    {
+      "id": "filt-vcvs-hipass",
+      "file": "filt-vcvs-hipass.txt",
+      "en": "VCVS High-Pass Filter",
+      "tr": "Aktif yüksek geçiren filtre",
+      "topic": "filters",
+      "level": 2,
+      "categories": [
+        "Active Filters"
+      ],
+      "categoriesTR": [
+        "Aktif filtreler"
+      ],
+      "status": "converted",
+      "reason": "fixedSweep",
+      "count": 12
+    },
+    {
+      "id": "filt-vcvs-lopass",
+      "file": "filt-vcvs-lopass.txt",
+      "en": "VCVS Low-Pass Filter",
+      "tr": "VCVS alçak geçiren filtre",
+      "topic": "filters",
+      "level": 2,
+      "categories": [
+        "Active Filters"
+      ],
+      "categoriesTR": [
+        "Aktif filtreler"
+      ],
+      "status": "converted",
+      "reason": "fixedSweep",
+      "count": 12
+    },
+    {
+      "id": "flashadc",
+      "file": "flashadc.txt",
+      "en": "Flash ADC",
+      "tr": "Flash ADC",
+      "topic": "mixed",
+      "level": 3,
+      "categories": [
+        "Analog/Digital"
+      ],
+      "categoriesTR": [
+        "Analog / sayısal"
+      ],
+      "status": "pending",
+      "reason": "device",
+      "detail": "unsupported logic gate configuration"
+    },
+    {
+      "id": "follower",
+      "file": "follower.txt",
+      "en": "Emitter Follower",
+      "tr": "Emetör izleyici",
+      "topic": "bjt",
+      "level": 2,
+      "categories": [
+        "Transistors"
+      ],
+      "categoriesTR": [
+        "BJT transistörler"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 10
+    },
+    {
+      "id": "freqdouble",
+      "file": "freqdouble.txt",
+      "en": "Frequency Doubler",
+      "tr": "Frequency Doubler",
+      "topic": "timing",
+      "level": 3,
+      "categories": [
+        "Phase-Locked Loops"
+      ],
+      "categoriesTR": [
+        "Faz kilitlemeli döngüler"
+      ],
+      "status": "pending",
+      "reason": "xml",
+      "detail": "XML unsupported: VCO"
+    },
+    {
+      "id": "fulladd",
+      "file": "fulladd.txt",
+      "en": "Full Adder",
+      "tr": "Tam toplayıcı",
+      "topic": "logic",
+      "level": 3,
+      "categories": [
+        "Combinational Logic"
+      ],
+      "categoriesTR": [
+        "Kombinasyonel lojik"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 10
+    },
+    {
+      "id": "fullrect-sc",
+      "file": "fullrect-sc.txt",
+      "en": "Full Rectifier",
+      "tr": "Full Rectifier",
+      "topic": "subcircuits",
+      "level": 3,
+      "categories": [
+        "Subcircuits"
+      ],
+      "categoriesTR": [
+        "Alt devreler"
+      ],
+      "status": "pending",
+      "reason": "xml",
+      "detail": "XML unsupported: ccm"
+    },
+    {
+      "id": "fullrect",
+      "file": "fullrect.txt",
+      "en": "Full-Wave Rectifier",
+      "tr": "Full-Wave Rectifier",
+      "topic": "diodes",
+      "level": 2,
+      "categories": [
+        "Diodes"
+      ],
+      "categoriesTR": [
+        "Diyotlar"
+      ],
+      "status": "adapted",
+      "reason": "previous"
+    },
+    {
+      "id": "fullrectf",
+      "file": "fullrectf.txt",
+      "en": "Full-Wave Rectifier w/ Filter",
+      "tr": "Full-Wave Rectifier w/ Filter",
+      "topic": "diodes",
+      "level": 2,
+      "categories": [
+        "Diodes"
+      ],
+      "categoriesTR": [
+        "Diyotlar"
+      ],
+      "status": "adapted",
+      "reason": "previous"
+    },
+    {
+      "id": "gilbertcell",
+      "file": "gilbertcell.txt",
+      "en": "Gilbert Cell Multiplier",
+      "tr": "Gilbert hücresi",
+      "topic": "bjt",
+      "level": 3,
+      "categories": [
+        "Transistors"
+      ],
+      "categoriesTR": [
+        "BJT transistörler"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 129
+    },
+    {
+      "id": "graycode",
+      "file": "graycode.txt",
+      "en": "Gray Code Counter",
+      "tr": "Gray kodlu sayaç",
+      "topic": "logic",
+      "level": 3,
+      "categories": [
+        "Sequential Logic",
+        "Counters"
+      ],
+      "categoriesTR": [
+        "Ardışıl lojik",
+        "Sayıcılar"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 37
+    },
+    {
+      "id": "grid",
+      "file": "grid.txt",
+      "en": "Resistor Grid",
+      "tr": "Direnç ağı",
+      "topic": "passive",
+      "level": 3,
+      "categories": [
+        "Other Passive Circuits"
+      ],
+      "categoriesTR": [
+        "Diğer pasif devreler"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 181
+    },
+    {
+      "id": "grid2",
+      "file": "grid2.txt",
+      "en": "Resistor Grid 2",
+      "tr": "Resistor Grid 2",
+      "topic": "passive",
+      "level": 3,
+      "categories": [
+        "Other Passive Circuits"
+      ],
+      "categoriesTR": [
+        "Diğer pasif devreler"
+      ],
+      "status": "pending",
+      "reason": "size",
+      "detail": "simulation electronicLimit"
+    },
+    {
+      "id": "gyrator",
+      "file": "gyrator.txt",
+      "en": "Gyrator",
+      "tr": "Jiratör",
+      "topic": "opamp",
+      "level": 3,
+      "categories": [
+        "Op-Amps"
+      ],
+      "categoriesTR": [
+        "İşlemsel yükselteçler"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 12
+    },
+    {
+      "id": "gyratorelm",
+      "file": "gyratorelm.txt",
+      "en": "Gyrator",
+      "tr": "Gyrator",
+      "topic": "misc",
+      "level": 3,
+      "categories": [
+        "Misc Devices"
+      ],
+      "categoriesTR": [
+        "Diğer elemanlar"
+      ],
+      "status": "pending",
+      "reason": "xml",
+      "detail": "XML unsupported: Gyrator"
+    },
+    {
+      "id": "halfadd",
+      "file": "halfadd.txt",
+      "en": "Half Adder",
+      "tr": "Yarım toplayıcı",
+      "topic": "logic",
+      "level": 3,
+      "categories": [
+        "Combinational Logic"
+      ],
+      "categoriesTR": [
+        "Kombinasyonel lojik"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 6
+    },
+    {
+      "id": "hartley",
+      "file": "hartley.txt",
+      "en": "Hartley Oscillator",
+      "tr": "Hartley Oscillator",
+      "topic": "bjt",
+      "level": 2,
+      "categories": [
+        "Transistors",
+        "Oscillators"
+      ],
+      "categoriesTR": [
+        "BJT transistörler",
+        "Osilatörler"
+      ],
+      "status": "pending",
+      "reason": "simulation",
+      "detail": "oscillation startup not validated"
+    },
+    {
+      "id": "hfadc",
+      "file": "hfadc.txt",
+      "en": "Half-Flash (Subranging) ADC",
+      "tr": "Half-Flash (Subranging) ADC",
+      "topic": "mixed",
+      "level": 3,
+      "categories": [
+        "Analog/Digital"
+      ],
+      "categoriesTR": [
+        "Analog / sayısal"
+      ],
+      "status": "pending",
+      "reason": "device",
+      "detail": "unsupported: 166, 167"
+    },
+    {
+      "id": "howland",
+      "file": "howland.txt",
+      "en": "Howland Current Source",
+      "tr": "Howland akım kaynağı",
+      "topic": "opamp",
+      "level": 3,
+      "categories": [
+        "Op-Amps"
+      ],
+      "categoriesTR": [
+        "İşlemsel yükselteçler"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 11
+    },
+    {
+      "id": "impedance",
+      "file": "impedance.txt",
+      "en": "Impedances of Same Magnitude",
+      "tr": "Eşit empedans büyüklükleri",
+      "topic": "ac",
+      "level": 2,
+      "categories": [
+        "A/C Circuits"
+      ],
+      "categoriesTR": [
+        "AC devreleri"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 8
+    },
+    {
+      "id": "indmultfreq",
+      "file": "indmultfreq.txt",
+      "en": "Inductors w/ Various Frequencies",
+      "tr": "Inductors w/ Various Frequencies",
+      "topic": "ac",
+      "level": 2,
+      "categories": [
+        "A/C Circuits"
+      ],
+      "categoriesTR": [
+        "AC devreleri"
+      ],
+      "status": "adapted",
+      "reason": "previous"
+    },
+    {
+      "id": "indmultind",
+      "file": "indmultind.txt",
+      "en": "Inductors of Various Inductances",
+      "tr": "Inductors of Various Inductances",
+      "topic": "ac",
+      "level": 2,
+      "categories": [
+        "A/C Circuits"
+      ],
+      "categoriesTR": [
+        "AC devreleri"
+      ],
+      "status": "adapted",
+      "reason": "previous"
+    },
+    {
+      "id": "indpar",
+      "file": "indpar.txt",
+      "en": "Inductors in Parallel",
+      "tr": "Inductors in Parallel",
+      "topic": "passive",
+      "level": 2,
+      "categories": [
+        "Other Passive Circuits",
+        "Series/Parallel"
+      ],
+      "categoriesTR": [
+        "Diğer pasif devreler",
+        "Seri / paralel"
+      ],
+      "status": "adapted",
+      "reason": "previous"
+    },
+    {
+      "id": "indseries",
+      "file": "indseries.txt",
+      "en": "Inductors in Series",
+      "tr": "Inductors in Series",
+      "topic": "passive",
+      "level": 2,
+      "categories": [
+        "Other Passive Circuits",
+        "Series/Parallel"
+      ],
+      "categoriesTR": [
+        "Diğer pasif devreler",
+        "Seri / paralel"
+      ],
+      "status": "adapted",
+      "reason": "previous"
+    },
+    {
+      "id": "induct",
+      "file": "induct.txt",
+      "en": "Inductor",
+      "tr": "Inductor",
+      "topic": "dc",
+      "level": 2,
+      "categories": [
+        "Basics"
+      ],
+      "categoriesTR": [
+        "Temel elektrik"
+      ],
+      "status": "adapted",
+      "reason": "previous"
+    },
+    {
+      "id": "inductac",
+      "file": "inductac.txt",
+      "en": "Inductor",
+      "tr": "Inductor",
+      "topic": "ac",
+      "level": 1,
+      "categories": [
+        "A/C Circuits"
+      ],
+      "categoriesTR": [
+        "AC devreleri"
+      ],
+      "status": "adapted",
+      "reason": "previous"
+    },
+    {
+      "id": "inductkick-block",
+      "file": "inductkick-block.txt",
+      "en": "Blocking Inductive Kickback",
+      "tr": "Endüktif gerilim sıçraması · diyot",
+      "topic": "diodes",
+      "level": 2,
+      "categories": [
+        "Diodes"
+      ],
+      "categoriesTR": [
+        "Diyotlar"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 6
+    },
+    {
+      "id": "inductkick-snub",
+      "file": "inductkick-snub.txt",
+      "en": "Blocking Inductive Kickback",
+      "tr": "Endüktif gerilim sıçraması · snubber",
+      "topic": "passive",
+      "level": 2,
+      "categories": [
+        "Other Passive Circuits"
+      ],
+      "categoriesTR": [
+        "Diğer pasif devreler"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 7
+    },
+    {
+      "id": "inductkick",
+      "file": "inductkick.txt",
+      "en": "Inductive Kickback",
+      "tr": "Endüktif gerilim sıçraması",
+      "topic": "passive",
+      "level": 1,
+      "categories": [
+        "Other Passive Circuits"
+      ],
+      "categoriesTR": [
+        "Diğer pasif devreler"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 5
+    },
+    {
+      "id": "inv-osc",
+      "file": "inv-osc.txt",
+      "en": "Inverter Oscillator",
+      "tr": "Inverter Oscillator",
+      "topic": "mosfet",
+      "level": 2,
+      "categories": [
+        "MOSFETs"
+      ],
+      "categoriesTR": [
+        "MOSFET"
+      ],
+      "status": "pending",
+      "reason": "simulation",
+      "detail": "oscillation startup not validated"
+    },
+    {
+      "id": "invertamp",
+      "file": "invertamp.txt",
+      "en": "Inverter Amplifier",
+      "tr": "Tersleyen yükselteç",
+      "topic": "mosfet",
+      "level": 2,
+      "categories": [
+        "MOSFETs"
+      ],
+      "categoriesTR": [
+        "MOSFET"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 9
+    },
+    {
+      "id": "itov",
+      "file": "itov.txt",
+      "en": "I-to-V Converter",
+      "tr": "Akım-gerilim dönüştürücü",
+      "topic": "opamp",
+      "level": 3,
+      "categories": [
+        "Op-Amps"
+      ],
+      "categoriesTR": [
+        "İşlemsel yükselteçler"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 6
+    },
+    {
+      "id": "jerk",
+      "file": "jerk.txt",
+      "en": "Jerk",
+      "tr": "Jerk",
+      "topic": "opamp",
+      "level": 3,
+      "categories": [
+        "Op-Amps",
+        "Chaotic Circuits"
+      ],
+      "categoriesTR": [
+        "İşlemsel yükselteçler",
+        "Kaotik devreler"
+      ],
+      "status": "pending",
+      "reason": "model",
+      "detail": "no supported generator"
+    },
+    {
+      "id": "jfetamp",
+      "file": "jfetamp.txt",
+      "en": "Common-Source Amplifier",
+      "tr": "Ortak kaynaklı JFET yükselteci",
+      "topic": "misc",
+      "level": 2,
+      "categories": [
+        "Misc Devices",
+        "JFETs"
+      ],
+      "categoriesTR": [
+        "Diğer elemanlar",
+        "JFET"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 12
+    },
+    {
+      "id": "jfetcurrentsrc",
+      "file": "jfetcurrentsrc.txt",
+      "en": "JFET Current Source",
+      "tr": "JFET akım kaynağı",
+      "topic": "misc",
+      "level": 2,
+      "categories": [
+        "Misc Devices",
+        "JFETs"
+      ],
+      "categoriesTR": [
+        "Diğer elemanlar",
+        "JFET"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 7
+    },
+    {
+      "id": "jfetfollower-nooff",
+      "file": "jfetfollower-nooff.txt",
+      "en": "JFET Follower w/zero offset",
+      "tr": "Sıfır ofsetli JFET izleyici",
+      "topic": "misc",
+      "level": 2,
+      "categories": [
+        "Misc Devices",
+        "JFETs"
+      ],
+      "categoriesTR": [
+        "Diğer elemanlar",
+        "JFET"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 10
+    },
+    {
+      "id": "jfetfollower",
+      "file": "jfetfollower.txt",
+      "en": "JFET Follower",
+      "tr": "JFET izleyici",
+      "topic": "misc",
+      "level": 2,
+      "categories": [
+        "Misc Devices",
+        "JFETs"
+      ],
+      "categoriesTR": [
+        "Diğer elemanlar",
+        "JFET"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 7
+    },
+    {
+      "id": "jkff",
+      "file": "jkff.txt",
+      "en": "JK Flip-Flop",
+      "tr": "JK Flip-Flop",
+      "topic": "logic",
+      "level": 3,
+      "categories": [
+        "Sequential Logic",
+        "Flip-Flops"
+      ],
+      "categoriesTR": [
+        "Ardışıl lojik",
+        "Flip-flop"
+      ],
+      "status": "pending",
+      "reason": "simulation",
+      "detail": "simulation electronicConvergence"
+    },
+    {
+      "id": "johnsonctr",
+      "file": "johnsonctr.txt",
+      "en": "Johnson Counter",
+      "tr": "Johnson sayacı",
+      "topic": "logic",
+      "level": 3,
+      "categories": [
+        "Sequential Logic",
+        "Counters"
+      ],
+      "categoriesTR": [
+        "Ardışıl lojik",
+        "Sayıcılar"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 100
+    },
+    {
+      "id": "joule-thief",
+      "file": "joule-thief.txt",
+      "en": "Joule Thief",
+      "tr": "Joule Thief",
+      "topic": "bjt",
+      "level": 2,
+      "categories": [
+        "Transistors"
+      ],
+      "categoriesTR": [
+        "BJT transistörler"
+      ],
+      "status": "pending",
+      "reason": "model",
+      "detail": "transformer polarity geometry unsupported"
+    },
+    {
+      "id": "jsinterface",
+      "file": "jsinterface.txt",
+      "en": "jsinterface",
+      "tr": "jsinterface",
+      "topic": "misc",
+      "level": 3,
+      "categories": [],
+      "categoriesTR": [],
+      "status": "pending",
+      "reason": "device",
+      "detail": "unsupported: 207, 418"
+    },
+    {
+      "id": "ladder",
+      "file": "ladder.txt",
+      "en": "LC Ladder",
+      "tr": "LC merdiven ağı",
+      "topic": "passive",
+      "level": 3,
+      "categories": [
+        "Other Passive Circuits",
+        "Coupled LC's"
+      ],
+      "categoriesTR": [
+        "Diğer pasif devreler",
+        "Bağlaşık LC"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 134
+    },
+    {
+      "id": "lambda-diode-osc",
+      "file": "lambda-diode-osc.txt",
+      "en": "Lambda Diode Oscillator",
+      "tr": "Lambda Diode Oscillator",
+      "topic": "misc",
+      "level": 2,
+      "categories": [
+        "Misc Devices",
+        "JFETs"
+      ],
+      "categoriesTR": [
+        "Diğer elemanlar",
+        "JFET"
+      ],
+      "status": "pending",
+      "reason": "simulation",
+      "detail": "oscillation startup not validated"
+    },
+    {
+      "id": "lambda-diode",
+      "file": "lambda-diode.txt",
+      "en": "Lambda Diode",
+      "tr": "Lambda diyot",
+      "topic": "misc",
+      "level": 2,
+      "categories": [
+        "Misc Devices",
+        "JFETs"
+      ],
+      "categoriesTR": [
+        "Diğer elemanlar",
+        "JFET"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 5
+    },
+    {
+      "id": "latchingrelay",
+      "file": "latchingrelay.txt",
+      "en": "Latching Relay",
+      "tr": "Latching Relay",
+      "topic": "misc",
+      "level": 2,
+      "categories": [
+        "Misc Devices"
+      ],
+      "categoriesTR": [
+        "Diğer elemanlar"
+      ],
+      "status": "pending",
+      "reason": "device",
+      "detail": "unsupported: 425, 426"
+    },
+    {
+      "id": "leadingedge",
+      "file": "leadingedge.txt",
+      "en": "Leading-Edge Detector",
+      "tr": "Leading-Edge Detector",
+      "topic": "mosfet",
+      "level": 3,
+      "categories": [
+        "MOSFETs"
+      ],
+      "categoriesTR": [
+        "MOSFET"
+      ],
+      "status": "pending",
+      "reason": "bandwidth",
+      "detail": "waveform/rate outside native solver"
+    },
+    {
+      "id": "ledarray",
+      "file": "ledarray.txt",
+      "en": "LED Array",
+      "tr": "LED Array",
+      "topic": "misc",
+      "level": 3,
+      "categories": [
+        "Misc Devices"
+      ],
+      "categoriesTR": [
+        "Diğer elemanlar"
+      ],
+      "status": "pending",
+      "reason": "device",
+      "detail": "unsupported: !, 185, 208, 405"
+    },
+    {
+      "id": "ledflasher",
+      "file": "ledflasher.txt",
+      "en": "LED Flasher",
+      "tr": "LED flaşör",
+      "topic": "logic",
+      "level": 3,
+      "categories": [
+        "Sequential Logic"
+      ],
+      "categoriesTR": [
+        "Ardışıl lojik"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 67
+    },
+    {
+      "id": "lightbulb",
+      "file": "lightbulb.txt",
+      "en": "Light Bulb",
+      "tr": "Light Bulb",
+      "topic": "misc",
+      "level": 2,
+      "categories": [
+        "Misc Devices",
+        "Light Bulb"
+      ],
+      "categoriesTR": [
+        "Diğer elemanlar",
+        "Ampul"
+      ],
+      "status": "pending",
+      "reason": "device",
+      "detail": "unsupported: 181"
+    },
+    {
+      "id": "lissa",
+      "file": "lissa.txt",
+      "en": "Lissajous Figures",
+      "tr": "Lissajous Figures",
+      "topic": "mixed",
+      "level": 3,
+      "categories": [
+        "2-D Scope"
+      ],
+      "categoriesTR": [
+        "2B osiloskop"
+      ],
+      "status": "pending",
+      "reason": "device",
+      "detail": "unsupported: 118"
+    },
+    {
+      "id": "logconvert",
+      "file": "logconvert.txt",
+      "en": "Log Amplifier",
+      "tr": "Logaritmik yükselteç",
+      "topic": "opamp",
+      "level": 3,
+      "categories": [
+        "Op-Amps",
+        "Amplifiers"
+      ],
+      "categoriesTR": [
+        "İşlemsel yükselteçler",
+        "Yükselteçler"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 18
+    },
+    {
+      "id": "longdist",
+      "file": "longdist.txt",
+      "en": "Long-Distance Power Transmission",
+      "tr": "Uzun mesafe enerji iletimi",
+      "topic": "transformers",
+      "level": 3,
+      "categories": [
+        "Other Passive Circuits",
+        "Transformers"
+      ],
+      "categoriesTR": [
+        "Diğer pasif devreler",
+        "Transformatörler"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 16
+    },
+    {
+      "id": "lrc-critical",
+      "file": "lrc-critical.txt",
+      "en": "Critically Damped LRC",
+      "tr": "Kritik sönümlü RLC",
+      "topic": "passive",
+      "level": 2,
+      "categories": [
+        "Other Passive Circuits"
+      ],
+      "categoriesTR": [
+        "Diğer pasif devreler"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 6
+    },
+    {
+      "id": "lrc",
+      "file": "lrc.txt",
+      "en": "LRC Circuit",
+      "tr": "RLC devresi",
+      "topic": "dc",
+      "level": 2,
+      "categories": [
+        "Basics"
+      ],
+      "categoriesTR": [
+        "Temel elektrik"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 6
+    },
+    {
+      "id": "majority",
+      "file": "majority.txt",
+      "en": "Majority Logic",
+      "tr": "Çoğunluk mantığı",
+      "topic": "logic",
+      "level": 3,
+      "categories": [
+        "Combinational Logic"
+      ],
+      "categoriesTR": [
+        "Kombinasyonel lojik"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 8
+    },
+    {
+      "id": "masterslaveff",
+      "file": "masterslaveff.txt",
+      "en": "Master-Slave Flip-Flop",
+      "tr": "Master-Slave Flip-Flop",
+      "topic": "logic",
+      "level": 3,
+      "categories": [
+        "Sequential Logic",
+        "Flip-Flops"
+      ],
+      "categoriesTR": [
+        "Ardışıl lojik",
+        "Flip-flop"
+      ],
+      "status": "pending",
+      "reason": "simulation",
+      "detail": "simulation electronicConvergence"
+    },
+    {
+      "id": "mirror",
+      "file": "mirror.txt",
+      "en": "Current Mirror",
+      "tr": "Akım aynası",
+      "topic": "bjt",
+      "level": 2,
+      "categories": [
+        "Transistors"
+      ],
+      "categoriesTR": [
+        "BJT transistörler"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 14
+    },
+    {
+      "id": "moscurrentramp",
+      "file": "moscurrentramp.txt",
+      "en": "Current Ramp",
+      "tr": "MOSFET akım rampası",
+      "topic": "mosfet",
+      "level": 2,
+      "categories": [
+        "MOSFETs"
+      ],
+      "categoriesTR": [
+        "MOSFET"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 10
+    },
+    {
+      "id": "moscurrentsrc",
+      "file": "moscurrentsrc.txt",
+      "en": "Current Source",
+      "tr": "MOSFET akım kaynağı",
+      "topic": "mosfet",
+      "level": 2,
+      "categories": [
+        "MOSFETs"
+      ],
+      "categoriesTR": [
+        "MOSFET"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 8
+    },
+    {
+      "id": "mosfetamp",
+      "file": "mosfetamp.txt",
+      "en": "Common-Source Amplifier",
+      "tr": "MOSFET yükselteç",
+      "topic": "mosfet",
+      "level": 2,
+      "categories": [
+        "MOSFETs"
+      ],
+      "categoriesTR": [
+        "MOSFET"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 13
+    },
+    {
+      "id": "mosfollower",
+      "file": "mosfollower.txt",
+      "en": "Source Follower",
+      "tr": "MOSFET izleyici",
+      "topic": "mosfet",
+      "level": 2,
+      "categories": [
+        "MOSFETs"
+      ],
+      "categoriesTR": [
+        "MOSFET"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 9
+    },
+    {
+      "id": "mosmirror",
+      "file": "mosmirror.txt",
+      "en": "Current Mirror",
+      "tr": "MOSFET akım aynası",
+      "topic": "mosfet",
+      "level": 2,
+      "categories": [
+        "MOSFETs"
+      ],
+      "categoriesTR": [
+        "MOSFET"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 12
+    },
+    {
+      "id": "mosswitch",
+      "file": "mosswitch.txt",
+      "en": "Switch",
+      "tr": "MOSFET anahtar",
+      "topic": "mosfet",
+      "level": 1,
+      "categories": [
+        "MOSFETs"
+      ],
+      "categoriesTR": [
+        "MOSFET"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 6
+    },
+    {
+      "id": "motorprotect",
+      "file": "motorprotect.txt",
+      "en": "motorprotect",
+      "tr": "motorprotect",
+      "topic": "misc",
+      "level": 2,
+      "categories": [],
+      "categoriesTR": [],
+      "status": "pending",
+      "reason": "device",
+      "detail": "unsupported: 426, 428"
+    },
+    {
+      "id": "mr-crossbar",
+      "file": "mr-crossbar.txt",
+      "en": "Crossbar Memory",
+      "tr": "Crossbar Memory",
+      "topic": "misc",
+      "level": 3,
+      "categories": [
+        "Misc Devices",
+        "Memristors"
+      ],
+      "categoriesTR": [
+        "Diğer elemanlar",
+        "Memristörler"
+      ],
+      "status": "pending",
+      "reason": "bandwidth",
+      "detail": "waveform/rate outside native solver"
+    },
+    {
+      "id": "mr-sine",
+      "file": "mr-sine.txt",
+      "en": "Sine Wave",
+      "tr": "Sine Wave",
+      "topic": "misc",
+      "level": 2,
+      "categories": [
+        "Misc Devices",
+        "Memristors"
+      ],
+      "categoriesTR": [
+        "Diğer elemanlar",
+        "Memristörler"
+      ],
+      "status": "pending",
+      "reason": "device",
+      "detail": "unsupported: m"
+    },
+    {
+      "id": "mr-sine2",
+      "file": "mr-sine2.txt",
+      "en": "Hard-Switching 1",
+      "tr": "Hard-Switching 1",
+      "topic": "misc",
+      "level": 2,
+      "categories": [
+        "Misc Devices",
+        "Memristors"
+      ],
+      "categoriesTR": [
+        "Diğer elemanlar",
+        "Memristörler"
+      ],
+      "status": "pending",
+      "reason": "device",
+      "detail": "unsupported: m"
+    },
+    {
+      "id": "mr-sine3",
+      "file": "mr-sine3.txt",
+      "en": "Hard-Switching 2",
+      "tr": "Hard-Switching 2",
+      "topic": "misc",
+      "level": 2,
+      "categories": [
+        "Misc Devices",
+        "Memristors"
+      ],
+      "categoriesTR": [
+        "Diğer elemanlar",
+        "Memristörler"
+      ],
+      "status": "pending",
+      "reason": "device",
+      "detail": "unsupported: m"
+    },
+    {
+      "id": "mr-square",
+      "file": "mr-square.txt",
+      "en": "Square Wave",
+      "tr": "Square Wave",
+      "topic": "misc",
+      "level": 2,
+      "categories": [
+        "Misc Devices",
+        "Memristors"
+      ],
+      "categoriesTR": [
+        "Diğer elemanlar",
+        "Memristörler"
+      ],
+      "status": "pending",
+      "reason": "device",
+      "detail": "unsupported: m"
+    },
+    {
+      "id": "mr-triangle",
+      "file": "mr-triangle.txt",
+      "en": "Triangle Wave",
+      "tr": "Triangle Wave",
+      "topic": "misc",
+      "level": 2,
+      "categories": [
+        "Misc Devices",
+        "Memristors"
+      ],
+      "categoriesTR": [
+        "Diğer elemanlar",
+        "Memristörler"
+      ],
+      "status": "pending",
+      "reason": "device",
+      "detail": "unsupported: m"
+    },
+    {
+      "id": "mr",
+      "file": "mr.txt",
+      "en": "Memristor",
+      "tr": "Memristor",
+      "topic": "misc",
+      "level": 2,
+      "categories": [
+        "Misc Devices",
+        "Memristors"
+      ],
+      "categoriesTR": [
+        "Diğer elemanlar",
+        "Memristörler"
+      ],
+      "status": "pending",
+      "reason": "device",
+      "detail": "unsupported: m"
+    },
+    {
+      "id": "multivib-a",
+      "file": "multivib-a.txt",
+      "en": "Astable Multivib",
+      "tr": "Astable Multivib",
+      "topic": "bjt",
+      "level": 3,
+      "categories": [
+        "Transistors",
+        "Multivibrators"
+      ],
+      "categoriesTR": [
+        "BJT transistörler",
+        "Multivibratörler"
+      ],
+      "status": "pending",
+      "reason": "device",
+      "detail": "unsupported: 403"
+    },
+    {
+      "id": "multivib-bi",
+      "file": "multivib-bi.txt",
+      "en": "Bistable Multivib (Flip-Flop)",
+      "tr": "Bistabil multivibratör",
+      "topic": "bjt",
+      "level": 3,
+      "categories": [
+        "Transistors",
+        "Multivibrators"
+      ],
+      "categoriesTR": [
+        "BJT transistörler",
+        "Multivibratörler"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 16
+    },
+    {
+      "id": "multivib-mono",
+      "file": "multivib-mono.txt",
+      "en": "Monostable Multivib (One-Shot)",
+      "tr": "Monostable Multivib (One-Shot)",
+      "topic": "bjt",
+      "level": 2,
+      "categories": [
+        "Transistors",
+        "Multivibrators"
+      ],
+      "categoriesTR": [
+        "BJT transistörler",
+        "Multivibratörler"
+      ],
+      "status": "pending",
+      "reason": "simulation",
+      "detail": "simulation electronicConvergence"
+    },
+    {
+      "id": "mux",
+      "file": "mux.txt",
+      "en": "CMOS Multiplexer",
+      "tr": "CMOS Multiplexer",
+      "topic": "mosfet",
+      "level": 2,
+      "categories": [
+        "MOSFETs"
+      ],
+      "categoriesTR": [
+        "MOSFET"
+      ],
+      "status": "pending",
+      "reason": "model",
+      "detail": "MOSFET body/custom model"
+    },
+    {
+      "id": "mux3state",
+      "file": "mux3state.txt",
+      "en": "2-to-1 Mux",
+      "tr": "Üç durumlu çoklayıcı",
+      "topic": "logic",
+      "level": 3,
+      "categories": [
+        "Combinational Logic"
+      ],
+      "categoriesTR": [
+        "Kombinasyonel lojik"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 21
+    },
+    {
+      "id": "nandff",
+      "file": "nandff.txt",
+      "en": "SR Flip-Flop",
+      "tr": "SR Flip-Flop",
+      "topic": "logic",
+      "level": 3,
+      "categories": [
+        "Sequential Logic",
+        "Flip-Flops"
+      ],
+      "categoriesTR": [
+        "Ardışıl lojik",
+        "Flip-flop"
+      ],
+      "status": "pending",
+      "reason": "simulation",
+      "detail": "simulation electronicConvergence"
+    },
+    {
+      "id": "nic-r",
+      "file": "nic-r.txt",
+      "en": "Negative Impedance Converter",
+      "tr": "Negatif empedans dönüştürücü",
+      "topic": "opamp",
+      "level": 3,
+      "categories": [
+        "Op-Amps"
+      ],
+      "categoriesTR": [
+        "İşlemsel yükselteçler"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 11
+    },
+    {
+      "id": "nmosfet",
+      "file": "nmosfet.txt",
+      "en": "n-MOSFET",
+      "tr": "N kanal MOSFET",
+      "topic": "mosfet",
+      "level": 1,
+      "categories": [
+        "MOSFETs"
+      ],
+      "categoriesTR": [
+        "MOSFET"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 6
+    },
+    {
+      "id": "nmosinverter",
+      "file": "nmosinverter.txt",
+      "en": "NMOS Inverter",
+      "tr": "NMOS evirici",
+      "topic": "logic",
+      "level": 3,
+      "categories": [
+        "Logic Families",
+        "NMOS"
+      ],
+      "categoriesTR": [
+        "Lojik aileleri",
+        "NMOS"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 7
+    },
+    {
+      "id": "nmosinverter2",
+      "file": "nmosinverter2.txt",
+      "en": "Inverter with only MOSFETs",
+      "tr": "Yalnız MOSFET ile evirici",
+      "topic": "logic",
+      "level": 3,
+      "categories": [
+        "Logic Families",
+        "NMOS"
+      ],
+      "categoriesTR": [
+        "Lojik aileleri",
+        "NMOS"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 7
+    },
+    {
+      "id": "nmosinverter3",
+      "file": "nmosinverter3.txt",
+      "en": "Depletion-load NMOS Inverter",
+      "tr": "Depletion yüklü NMOS evirici",
+      "topic": "logic",
+      "level": 3,
+      "categories": [
+        "Logic Families",
+        "NMOS"
+      ],
+      "categoriesTR": [
+        "Lojik aileleri",
+        "NMOS"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 7
+    },
+    {
+      "id": "nmosnand",
+      "file": "nmosnand.txt",
+      "en": "NMOS NAND",
+      "tr": "NMOS NAND",
+      "topic": "logic",
+      "level": 3,
+      "categories": [
+        "Logic Families",
+        "NMOS"
+      ],
+      "categoriesTR": [
+        "Lojik aileleri",
+        "NMOS"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 9
+    },
+    {
+      "id": "norton-invert",
+      "file": "norton-invert.txt",
+      "en": "Norton Inverting Amplifier",
+      "tr": "Norton Inverting Amplifier",
+      "topic": "misc",
+      "level": 2,
+      "categories": [
+        "Misc Devices",
+        "Norton Amplifier"
+      ],
+      "categoriesTR": [
+        "Diğer elemanlar",
+        "Norton yükselteci"
+      ],
+      "status": "pending",
+      "reason": "xml",
+      "detail": "XML unsupported: nor"
+    },
+    {
+      "id": "norton-noninvert",
+      "file": "norton-noninvert.txt",
+      "en": "Norton Noninverting Amplifier",
+      "tr": "Norton Noninverting Amplifier",
+      "topic": "misc",
+      "level": 3,
+      "categories": [
+        "Misc Devices",
+        "Norton Amplifier"
+      ],
+      "categoriesTR": [
+        "Diğer elemanlar",
+        "Norton yükselteci"
+      ],
+      "status": "pending",
+      "reason": "xml",
+      "detail": "XML unsupported: nor"
+    },
+    {
+      "id": "norton-saw",
+      "file": "norton-saw.txt",
+      "en": "Norton Sawtooth Oscillator",
+      "tr": "Norton Sawtooth Oscillator",
+      "topic": "misc",
+      "level": 3,
+      "categories": [
+        "Misc Devices",
+        "Norton Amplifier"
+      ],
+      "categoriesTR": [
+        "Diğer elemanlar",
+        "Norton yükselteci"
+      ],
+      "status": "pending",
+      "reason": "simulation",
+      "detail": "oscillation startup not validated"
+    },
+    {
+      "id": "norton",
+      "file": "norton.txt",
+      "en": "Norton's Theorem",
+      "tr": "Norton teoremi",
+      "topic": "dc",
+      "level": 3,
+      "categories": [
+        "Basics"
+      ],
+      "categoriesTR": [
+        "Temel elektrik"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 79
+    },
+    {
+      "id": "notch",
+      "file": "notch.txt",
+      "en": "Notch Filter",
+      "tr": "Notch Filter",
+      "topic": "filters",
+      "level": 2,
+      "categories": [
+        "Passive Filters"
+      ],
+      "categoriesTR": [
+        "Pasif filtreler"
+      ],
+      "status": "adapted",
+      "reason": "previous"
+    },
+    {
+      "id": "npn",
+      "file": "npn.txt",
+      "en": "NPN Transistor",
+      "tr": "NPN transistör",
+      "topic": "bjt",
+      "level": 1,
+      "categories": [
+        "Transistors"
+      ],
+      "categoriesTR": [
+        "BJT transistörler"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 6
+    },
+    {
+      "id": "ohms",
+      "file": "ohms.txt",
+      "en": "Ohm's Law",
+      "tr": "Ohm's Law",
+      "topic": "dc",
+      "level": 1,
+      "categories": [
+        "Basics"
+      ],
+      "categoriesTR": [
+        "Temel elektrik"
+      ],
+      "status": "adapted",
+      "reason": "previous"
+    },
+    {
+      "id": "opamp-regulator",
+      "file": "opamp-regulator.txt",
+      "en": "Voltage Regulator",
+      "tr": "Gerilim regülatörü",
+      "topic": "opamp",
+      "level": 3,
+      "categories": [
+        "Op-Amps"
+      ],
+      "categoriesTR": [
+        "İşlemsel yükselteçler"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 14
+    },
+    {
+      "id": "opamp",
+      "file": "opamp.txt",
+      "en": "Op-Amp",
+      "tr": "İşlemsel yükselteç",
+      "topic": "opamp",
+      "level": 3,
+      "categories": [
+        "Op-Amps"
+      ],
+      "categoriesTR": [
+        "İşlemsel yükselteçler"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 5
+    },
+    {
+      "id": "opampfeedback",
+      "file": "opampfeedback.txt",
+      "en": "Op-Amp Feedback",
+      "tr": "Op-amp geri besleme",
+      "topic": "opamp",
+      "level": 3,
+      "categories": [
+        "Op-Amps"
+      ],
+      "categoriesTR": [
+        "İşlemsel yükselteçler"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 3
+    },
+    {
+      "id": "opint-current",
+      "file": "opint-current.txt",
+      "en": "741 Current Limits",
+      "tr": "741 Current Limits",
+      "topic": "opamp",
+      "level": 3,
+      "categories": [
+        "Op-Amps"
+      ],
+      "categoriesTR": [
+        "İşlemsel yükselteçler"
+      ],
+      "status": "pending",
+      "reason": "simulation",
+      "detail": "simulation electronicConvergence"
+    },
+    {
+      "id": "opint-invert-amp",
+      "file": "opint-invert-amp.txt",
+      "en": "741 (inverting amplifier)",
+      "tr": "741 (inverting amplifier)",
+      "topic": "opamp",
+      "level": 3,
+      "categories": [
+        "Op-Amps"
+      ],
+      "categoriesTR": [
+        "İşlemsel yükselteçler"
+      ],
+      "status": "pending",
+      "reason": "simulation",
+      "detail": "simulation electronicConvergence"
+    },
+    {
+      "id": "opint-slew",
+      "file": "opint-slew.txt",
+      "en": "741 Slew Rate",
+      "tr": "Op-amp geçiş hızı",
+      "topic": "opamp",
+      "level": 3,
+      "categories": [
+        "Op-Amps"
+      ],
+      "categoriesTR": [
+        "İşlemsel yükselteçler"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 139
+    },
+    {
+      "id": "opint",
+      "file": "opint.txt",
+      "en": "741 Internals",
+      "tr": "Op-amp iç devresi",
+      "topic": "opamp",
+      "level": 3,
+      "categories": [
+        "Op-Amps"
+      ],
+      "categoriesTR": [
+        "İşlemsel yükselteçler"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 133
+    },
+    {
+      "id": "ota-gain",
+      "file": "ota-gain.txt",
+      "en": "LM137000 Gain Oddity",
+      "tr": "LM137000 Gain Oddity",
+      "topic": "misc",
+      "level": 3,
+      "categories": [
+        "Misc Devices",
+        "Operational Transconductance Amplifier (OTA)"
+      ],
+      "categoriesTR": [
+        "Diğer elemanlar",
+        "OTA yükselteç"
+      ],
+      "status": "pending",
+      "reason": "device",
+      "detail": "unsupported linked/center-off switch"
+    },
+    {
+      "id": "ota-ringmod",
+      "file": "ota-ringmod.txt",
+      "en": "OTA Ring Modulator",
+      "tr": "OTA Ring Modulator",
+      "topic": "misc",
+      "level": 3,
+      "categories": [
+        "Misc Devices",
+        "Operational Transconductance Amplifier (OTA)"
+      ],
+      "categoriesTR": [
+        "Diğer elemanlar",
+        "OTA yükselteç"
+      ],
+      "status": "pending",
+      "reason": "device",
+      "detail": "unsupported: 400, 402"
+    },
+    {
+      "id": "ota-vca",
+      "file": "ota-vca.txt",
+      "en": "OTA Voltage Controlled Amplifier (VCA)",
+      "tr": "OTA Voltage Controlled Amplifier (VCA)",
+      "topic": "misc",
+      "level": 2,
+      "categories": [
+        "Misc Devices",
+        "Operational Transconductance Amplifier (OTA)"
+      ],
+      "categoriesTR": [
+        "Diğer elemanlar",
+        "OTA yükselteç"
+      ],
+      "status": "pending",
+      "reason": "device",
+      "detail": "unsupported: 402"
+    },
+    {
+      "id": "ota-vcf-single",
+      "file": "ota-vcf-single.txt",
+      "en": "OTA Single Stage VCF (low pass)",
+      "tr": "OTA Single Stage VCF (low pass)",
+      "topic": "misc",
+      "level": 3,
+      "categories": [
+        "Misc Devices",
+        "Operational Transconductance Amplifier (OTA)"
+      ],
+      "categoriesTR": [
+        "Diğer elemanlar",
+        "OTA yükselteç"
+      ],
+      "status": "pending",
+      "reason": "device",
+      "detail": "unsupported: 400, 402"
+    },
+    {
+      "id": "peak-detect",
+      "file": "peak-detect.txt",
+      "en": "Peak Detector",
+      "tr": "Tepe algılayıcı",
+      "topic": "opamp",
+      "level": 3,
+      "categories": [
+        "Op-Amps"
+      ],
+      "categoriesTR": [
+        "İşlemsel yükselteçler"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 10
+    },
+    {
+      "id": "phasecomp",
+      "file": "phasecomp.txt",
+      "en": "Phase Comparator (Type II)",
+      "tr": "Phase Comparator (Type II)",
+      "topic": "timing",
+      "level": 3,
+      "categories": [
+        "Phase-Locked Loops"
+      ],
+      "categoriesTR": [
+        "Faz kilitlemeli döngüler"
+      ],
+      "status": "pending",
+      "reason": "device",
+      "detail": "unsupported: 161"
+    },
+    {
+      "id": "phasecompint",
+      "file": "phasecompint.txt",
+      "en": "Phase Comparator Internals",
+      "tr": "Faz karşılaştırıcı iç devresi",
+      "topic": "timing",
+      "level": 3,
+      "categories": [
+        "Phase-Locked Loops"
+      ],
+      "categoriesTR": [
+        "Faz kilitlemeli döngüler"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 21
+    },
+    {
+      "id": "phaseseq",
+      "file": "phaseseq.txt",
+      "en": "Phase-Sequence Network",
+      "tr": "Faz sırası ağı",
+      "topic": "passive",
+      "level": 3,
+      "categories": [
+        "Other Passive Circuits"
+      ],
+      "categoriesTR": [
+        "Diğer pasif devreler"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 102
+    },
+    {
+      "id": "phaseshiftosc",
+      "file": "phaseshiftosc.txt",
+      "en": "Phase-Shift Oscillator",
+      "tr": "Phase-Shift Oscillator",
+      "topic": "opamp",
+      "level": 3,
+      "categories": [
+        "Op-Amps",
+        "Oscillators"
+      ],
+      "categoriesTR": [
+        "İşlemsel yükselteçler",
+        "Osilatörler"
+      ],
+      "status": "pending",
+      "reason": "simulation",
+      "detail": "oscillation startup not validated"
+    },
+    {
+      "id": "phasesplit",
+      "file": "phasesplit.txt",
+      "en": "Unity-Gain Phase Splitter",
+      "tr": "Faz ayırıcı",
+      "topic": "bjt",
+      "level": 2,
+      "categories": [
+        "Transistors"
+      ],
+      "categoriesTR": [
+        "BJT transistörler"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 15
+    },
+    {
+      "id": "piso-sr",
+      "file": "piso-sr.txt",
+      "en": "Parallel-In Serial-Out",
+      "tr": "Parallel-In Serial-Out",
+      "topic": "logic",
+      "level": 3,
+      "categories": [
+        "Sequential Logic",
+        "Shift Registers"
+      ],
+      "categoriesTR": [
+        "Ardışıl lojik",
+        "Kaydırmalı yazmaçlar"
+      ],
+      "status": "pending",
+      "reason": "device",
+      "detail": "unsupported: 184"
+    },
+    {
+      "id": "pll",
+      "file": "pll.txt",
+      "en": "Type I PLL",
+      "tr": "Type I PLL",
+      "topic": "timing",
+      "level": 3,
+      "categories": [
+        "Phase-Locked Loops"
+      ],
+      "categoriesTR": [
+        "Faz kilitlemeli döngüler"
+      ],
+      "status": "pending",
+      "reason": "device",
+      "detail": "unsupported: 158"
+    },
+    {
+      "id": "pll2",
+      "file": "pll2.txt",
+      "en": "Type II PLL",
+      "tr": "Type II PLL",
+      "topic": "timing",
+      "level": 3,
+      "categories": [
+        "Phase-Locked Loops"
+      ],
+      "categoriesTR": [
+        "Faz kilitlemeli döngüler"
+      ],
+      "status": "pending",
+      "reason": "xml",
+      "detail": "XML unsupported: VCO"
+    },
+    {
+      "id": "pll2a",
+      "file": "pll2a.txt",
+      "en": "Type II PLL (fast)",
+      "tr": "Type II PLL (fast)",
+      "topic": "timing",
+      "level": 3,
+      "categories": [
+        "Phase-Locked Loops"
+      ],
+      "categoriesTR": [
+        "Faz kilitlemeli döngüler"
+      ],
+      "status": "pending",
+      "reason": "xml",
+      "detail": "XML unsupported: VCO"
+    },
+    {
+      "id": "plot2d-checker",
+      "file": "plot2d-checker.txt",
+      "en": "Checkerboard",
+      "tr": "Checkerboard",
+      "topic": "mixed",
+      "level": 3,
+      "categories": [
+        "2-D Scope"
+      ],
+      "categoriesTR": [
+        "2B osiloskop"
+      ],
+      "status": "pending",
+      "reason": "xml",
+      "detail": "XML unsupported: ADC"
+    },
+    {
+      "id": "plot2d-color",
+      "file": "plot2d-color.txt",
+      "en": "Color Checkerboard",
+      "tr": "Color Checkerboard",
+      "topic": "mixed",
+      "level": 3,
+      "categories": [
+        "2-D Scope"
+      ],
+      "categoriesTR": [
+        "2B osiloskop"
+      ],
+      "status": "pending",
+      "reason": "xml",
+      "detail": "XML unsupported: ADC"
+    },
+    {
+      "id": "plot2d-smile",
+      "file": "plot2d-smile.txt",
+      "en": "Smiley",
+      "tr": "Smiley",
+      "topic": "mixed",
+      "level": 3,
+      "categories": [
+        "2-D Scope"
+      ],
+      "categoriesTR": [
+        "2B osiloskop"
+      ],
+      "status": "pending",
+      "reason": "xml",
+      "detail": "XML unsupported: ADC"
+    },
+    {
+      "id": "pmosfet",
+      "file": "pmosfet.txt",
+      "en": "p-MOSFET",
+      "tr": "P kanal MOSFET",
+      "topic": "mosfet",
+      "level": 1,
+      "categories": [
+        "MOSFETs"
+      ],
+      "categoriesTR": [
+        "MOSFET"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 7
+    },
+    {
+      "id": "pnp",
+      "file": "pnp.txt",
+      "en": "PNP Transistor",
+      "tr": "PNP transistör",
+      "topic": "bjt",
+      "level": 1,
+      "categories": [
+        "Transistors"
+      ],
+      "categoriesTR": [
+        "BJT transistörler"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 7
+    },
+    {
+      "id": "pot",
+      "file": "pot.txt",
+      "en": "Potentiometer",
+      "tr": "Potansiyometre",
+      "topic": "dc",
+      "level": 1,
+      "categories": [
+        "Basics"
+      ],
+      "categoriesTR": [
+        "Temel elektrik"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 3
+    },
+    {
+      "id": "potdivide",
+      "file": "potdivide.txt",
+      "en": "Potentiometer Divider",
+      "tr": "Potansiyometreli gerilim bölücü",
+      "topic": "dc",
+      "level": 1,
+      "categories": [
+        "Basics"
+      ],
+      "categoriesTR": [
+        "Temel elektrik"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 2
+    },
+    {
+      "id": "powerfactor1",
+      "file": "powerfactor1.txt",
+      "en": "Power Factor",
+      "tr": "Güç faktörü",
+      "topic": "passive",
+      "level": 1,
+      "categories": [
+        "Other Passive Circuits"
+      ],
+      "categoriesTR": [
+        "Diğer pasif devreler"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 4
+    },
+    {
+      "id": "powerfactor2",
+      "file": "powerfactor2.txt",
+      "en": "Power Factor Correction",
+      "tr": "Güç faktörü düzeltme",
+      "topic": "passive",
+      "level": 1,
+      "categories": [
+        "Other Passive Circuits"
+      ],
+      "categoriesTR": [
+        "Diğer pasif devreler"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 5
+    },
+    {
+      "id": "priencoder",
+      "file": "priencoder.txt",
+      "en": "Priority Encoder",
+      "tr": "Öncelikli kodlayıcı",
+      "topic": "logic",
+      "level": 3,
+      "categories": [
+        "Combinational Logic"
+      ],
+      "categoriesTR": [
+        "Kombinasyonel lojik"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 12
+    },
+    {
+      "id": "pushpull",
+      "file": "pushpull.txt",
+      "en": "Improved",
+      "tr": "İtme-çekme çıkış katı",
+      "topic": "bjt",
+      "level": 2,
+      "categories": [
+        "Transistors",
+        "Push-Pull Follower"
+      ],
+      "categoriesTR": [
+        "BJT transistörler",
+        "İtme-çekme izleyici"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 14
+    },
+    {
+      "id": "pushpullxover",
+      "file": "pushpullxover.txt",
+      "en": "Simple, with distortion",
+      "tr": "İtme-çekme geçiş bozulması",
+      "topic": "bjt",
+      "level": 2,
+      "categories": [
+        "Transistors",
+        "Push-Pull Follower"
+      ],
+      "categoriesTR": [
+        "BJT transistörler",
+        "İtme-çekme izleyici"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 10
+    },
+    {
+      "id": "qam-256",
+      "file": "qam-256.txt",
+      "en": "QAM-256 Modulator/Demodulator",
+      "tr": "QAM-256 Modulator/Demodulator",
+      "topic": "mixed",
+      "level": 3,
+      "categories": [
+        "Analog/Digital"
+      ],
+      "categoriesTR": [
+        "Analog / sayısal"
+      ],
+      "status": "pending",
+      "reason": "device",
+      "detail": "unsupported: 160, 166, 167, 168, 182, 193, 212, 213, 403"
+    },
+    {
+      "id": "r2rladder",
+      "file": "r2rladder.txt",
+      "en": "R-2R Ladder DAC",
+      "tr": "R-2R Ladder DAC",
+      "topic": "mixed",
+      "level": 3,
+      "categories": [
+        "Analog/Digital"
+      ],
+      "categoriesTR": [
+        "Analog / sayısal"
+      ],
+      "status": "pending",
+      "reason": "device",
+      "detail": "unsupported: 160"
+    },
+    {
+      "id": "rectify",
+      "file": "rectify.txt",
+      "en": "Half-Wave Rectifier",
+      "tr": "Half-Wave Rectifier",
+      "topic": "diodes",
+      "level": 1,
+      "categories": [
+        "Diodes"
+      ],
+      "categoriesTR": [
+        "Diyotlar"
+      ],
+      "status": "adapted",
+      "reason": "previous"
+    },
+    {
+      "id": "relaxosc",
+      "file": "relaxosc.txt",
+      "en": "Relaxation Oscillator",
+      "tr": "Relaxation Oscillator",
+      "topic": "opamp",
+      "level": 3,
+      "categories": [
+        "Op-Amps",
+        "Oscillators"
+      ],
+      "categoriesTR": [
+        "İşlemsel yükselteçler",
+        "Osilatörler"
+      ],
+      "status": "pending",
+      "reason": "simulation",
+      "detail": "oscillation startup not validated"
+    },
+    {
+      "id": "relay",
+      "file": "relay.txt",
+      "en": "Relay",
+      "tr": "Elektromekanik röle",
+      "topic": "control",
+      "level": 2,
+      "categories": [
+        "Other Passive Circuits",
+        "Relays"
+      ],
+      "categoriesTR": [
+        "Diğer pasif devreler",
+        "Röleler"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 10
+    },
+    {
+      "id": "relayand",
+      "file": "relayand.txt",
+      "en": "Relay AND",
+      "tr": "Röleli AND",
+      "topic": "control",
+      "level": 2,
+      "categories": [
+        "Other Passive Circuits",
+        "Relays"
+      ],
+      "categoriesTR": [
+        "Diğer pasif devreler",
+        "Röleler"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 14
+    },
+    {
+      "id": "relayctr",
+      "file": "relayctr.txt",
+      "en": "Relay Counter",
+      "tr": "Relay Counter",
+      "topic": "control",
+      "level": 3,
+      "categories": [
+        "Other Passive Circuits",
+        "Relays"
+      ],
+      "categoriesTR": [
+        "Diğer pasif devreler",
+        "Röleler"
+      ],
+      "status": "pending",
+      "reason": "model",
+      "detail": "custom LED model"
+    },
+    {
+      "id": "relayff",
+      "file": "relayff.txt",
+      "en": "Relay Flip-Flop",
+      "tr": "Röleli flip-flop",
+      "topic": "control",
+      "level": 2,
+      "categories": [
+        "Other Passive Circuits",
+        "Relays"
+      ],
+      "categoriesTR": [
+        "Diğer pasif devreler",
+        "Röleler"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 25
+    },
+    {
+      "id": "relaymux",
+      "file": "relaymux.txt",
+      "en": "Relay Mux",
+      "tr": "Röleli çoklayıcı",
+      "topic": "control",
+      "level": 3,
+      "categories": [
+        "Other Passive Circuits",
+        "Relays"
+      ],
+      "categoriesTR": [
+        "Diğer pasif devreler",
+        "Röleler"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 63
+    },
+    {
+      "id": "relayor",
+      "file": "relayor.txt",
+      "en": "Relay OR",
+      "tr": "Röleli OR",
+      "topic": "control",
+      "level": 3,
+      "categories": [
+        "Other Passive Circuits",
+        "Relays"
+      ],
+      "categoriesTR": [
+        "Diğer pasif devreler",
+        "Röleler"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 18
+    },
+    {
+      "id": "relayosc",
+      "file": "relayosc.txt",
+      "en": "Relay Oscillator",
+      "tr": "Relay Oscillator",
+      "topic": "control",
+      "level": 1,
+      "categories": [
+        "Other Passive Circuits",
+        "Relays"
+      ],
+      "categoriesTR": [
+        "Diğer pasif devreler",
+        "Röleler"
+      ],
+      "status": "pending",
+      "reason": "simulation",
+      "detail": "oscillation startup not validated"
+    },
+    {
+      "id": "relays",
+      "file": "relays.txt",
+      "en": "relays",
+      "tr": "relays",
+      "topic": "misc",
+      "level": 3,
+      "categories": [],
+      "categoriesTR": [],
+      "status": "pending",
+      "reason": "device",
+      "detail": "unsupported: 425, 426, 430"
+    },
+    {
+      "id": "relaytff",
+      "file": "relaytff.txt",
+      "en": "Relay Toggle Flip-Flop",
+      "tr": "Röleli T flip-flop",
+      "topic": "control",
+      "level": 2,
+      "categories": [
+        "Other Passive Circuits",
+        "Relays"
+      ],
+      "categoriesTR": [
+        "Diğer pasif devreler",
+        "Röleler"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 29
+    },
+    {
+      "id": "relayxor",
+      "file": "relayxor.txt",
+      "en": "Relay XOR",
+      "tr": "Röleli XOR",
+      "topic": "control",
+      "level": 2,
+      "categories": [
+        "Other Passive Circuits",
+        "Relays"
+      ],
+      "categoriesTR": [
+        "Diğer pasif devreler",
+        "Röleler"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 32
+    },
+    {
+      "id": "res-par",
+      "file": "res-par.txt",
+      "en": "Parallel Resonance",
+      "tr": "Parallel Resonance",
+      "topic": "ac",
+      "level": 3,
+      "categories": [
+        "A/C Circuits"
+      ],
+      "categoriesTR": [
+        "AC devreleri"
+      ],
+      "status": "adapted",
+      "reason": "previous"
+    },
+    {
+      "id": "res-series",
+      "file": "res-series.txt",
+      "en": "Series Resonance",
+      "tr": "Series Resonance",
+      "topic": "ac",
+      "level": 2,
+      "categories": [
+        "A/C Circuits"
+      ],
+      "categoriesTR": [
+        "AC devreleri"
+      ],
+      "status": "adapted",
+      "reason": "previous"
+    },
+    {
+      "id": "resistors",
+      "file": "resistors.txt",
+      "en": "Resistors",
+      "tr": "Resistors",
+      "topic": "dc",
+      "level": 2,
+      "categories": [
+        "Basics"
+      ],
+      "categoriesTR": [
+        "Temel elektrik"
+      ],
+      "status": "adapted",
+      "reason": "previous"
+    },
+    {
+      "id": "ringcascade",
+      "file": "ringcascade.txt",
+      "en": "Cascading Ring Counters",
+      "tr": "Kaskat halka sayaç",
+      "topic": "logic",
+      "level": 3,
+      "categories": [
+        "Sequential Logic",
+        "Counters"
+      ],
+      "categoriesTR": [
+        "Ardışıl lojik",
+        "Sayıcılar"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 77
+    },
+    {
+      "id": "ringing",
+      "file": "ringing.txt",
+      "en": "Band-pass with Ringing",
+      "tr": "Filtrede geçici salınım",
+      "topic": "filters",
+      "level": 2,
+      "categories": [
+        "Passive Filters"
+      ],
+      "categoriesTR": [
+        "Pasif filtreler"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 6
+    },
+    {
+      "id": "ringmod",
+      "file": "ringmod.txt",
+      "en": "Ring Modulator",
+      "tr": "Ring Modulator",
+      "topic": "diodes",
+      "level": 2,
+      "categories": [
+        "Diodes"
+      ],
+      "categoriesTR": [
+        "Diyotlar"
+      ],
+      "status": "pending",
+      "reason": "device",
+      "detail": "unsupported: 169"
+    },
+    {
+      "id": "rmsconverter",
+      "file": "rmsconverter.txt",
+      "en": "True RMS Converter",
+      "tr": "True RMS Converter",
+      "topic": "bjt",
+      "level": 3,
+      "categories": [
+        "Transistors"
+      ],
+      "categoriesTR": [
+        "BJT transistörler"
+      ],
+      "status": "pending",
+      "reason": "model",
+      "detail": "custom diode model"
+    },
+    {
+      "id": "rossler",
+      "file": "rossler.txt",
+      "en": "Rossler",
+      "tr": "Rössler devresi",
+      "topic": "opamp",
+      "level": 3,
+      "categories": [
+        "Op-Amps",
+        "Chaotic Circuits"
+      ],
+      "categoriesTR": [
+        "İşlemsel yükselteçler",
+        "Kaotik devreler"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 89
+    },
+    {
+      "id": "rtlinverter",
+      "file": "rtlinverter.txt",
+      "en": "RTL Inverter",
+      "tr": "RTL evirici",
+      "topic": "logic",
+      "level": 3,
+      "categories": [
+        "Logic Families",
+        "RTL"
+      ],
+      "categoriesTR": [
+        "Lojik aileleri",
+        "RTL"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 8
+    },
+    {
+      "id": "rtlnand",
+      "file": "rtlnand.txt",
+      "en": "RTL NAND",
+      "tr": "RTL NAND",
+      "topic": "logic",
+      "level": 3,
+      "categories": [
+        "Logic Families",
+        "RTL"
+      ],
+      "categoriesTR": [
+        "Lojik aileleri",
+        "RTL"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 14
+    },
+    {
+      "id": "rtlnor",
+      "file": "rtlnor.txt",
+      "en": "RTL NOR",
+      "tr": "RTL NOR",
+      "topic": "logic",
+      "level": 3,
+      "categories": [
+        "Logic Families",
+        "RTL"
+      ],
+      "categoriesTR": [
+        "Lojik aileleri",
+        "RTL"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 14
+    },
+    {
+      "id": "samplenhold",
+      "file": "samplenhold.txt",
+      "en": "Sample-and-Hold",
+      "tr": "Sample-and-Hold",
+      "topic": "mosfet",
+      "level": 2,
+      "categories": [
+        "MOSFETs"
+      ],
+      "categoriesTR": [
+        "MOSFET"
+      ],
+      "status": "pending",
+      "reason": "model",
+      "detail": "MOSFET body/custom model"
+    },
+    {
+      "id": "satcore-comparison",
+      "file": "satcore-comparison.txt",
+      "en": "Low vs High Drive (AC Saturation)",
+      "tr": "Düşük ve yüksek uyartım · AC doyum",
+      "topic": "transformers",
+      "level": 2,
+      "categories": [
+        "Other Passive Circuits",
+        "Transformers",
+        "Saturable Core"
+      ],
+      "categoriesTR": [
+        "Diğer pasif devreler",
+        "Transformatörler",
+        "Doyumlu nüve"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 8
+    },
+    {
+      "id": "satcore-inductor",
+      "file": "satcore-inductor.txt",
+      "en": "Saturable vs Linear Inductor (DC)",
+      "tr": "Doyumlu ve lineer endüktans · DC",
+      "topic": "transformers",
+      "level": 2,
+      "categories": [
+        "Other Passive Circuits",
+        "Transformers",
+        "Saturable Core"
+      ],
+      "categoriesTR": [
+        "Diğer pasif devreler",
+        "Transformatörler",
+        "Doyumlu nüve"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 5
+    },
+    {
+      "id": "satcore-transformer",
+      "file": "satcore-transformer.txt",
+      "en": "Transformer with Saturable Core",
+      "tr": "Doyumlu nüve transformatörü",
+      "topic": "transformers",
+      "level": 2,
+      "categories": [
+        "Other Passive Circuits",
+        "Transformers",
+        "Saturable Core"
+      ],
+      "categoriesTR": [
+        "Diğer pasif devreler",
+        "Transformatörler",
+        "Doyumlu nüve"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 6
+    },
+    {
+      "id": "sawtooth",
+      "file": "sawtooth.txt",
+      "en": "Sawtooth Wave Generator",
+      "tr": "Sawtooth Wave Generator",
+      "topic": "opamp",
+      "level": 3,
+      "categories": [
+        "Op-Amps",
+        "Oscillators"
+      ],
+      "categoriesTR": [
+        "İşlemsel yükselteçler",
+        "Osilatörler"
+      ],
+      "status": "pending",
+      "reason": "simulation",
+      "detail": "oscillation startup not validated"
+    },
+    {
+      "id": "schmitt",
+      "file": "schmitt.txt",
+      "en": "Schmitt Trigger",
+      "tr": "Schmitt tetikleyici",
+      "topic": "bjt",
+      "level": 2,
+      "categories": [
+        "Transistors"
+      ],
+      "categoriesTR": [
+        "BJT transistörler"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 13
+    },
+    {
+      "id": "scr",
+      "file": "scr.txt",
+      "en": "SCR",
+      "tr": "SCR",
+      "topic": "misc",
+      "level": 2,
+      "categories": [
+        "Misc Devices",
+        "Silicon-Controlled Rectifiers"
+      ],
+      "categoriesTR": [
+        "Diğer elemanlar",
+        "Tristörler"
+      ],
+      "status": "pending",
+      "reason": "device",
+      "detail": "unsupported: 177"
+    },
+    {
+      "id": "scractrig",
+      "file": "scractrig.txt",
+      "en": "AC Trigger",
+      "tr": "AC Trigger",
+      "topic": "misc",
+      "level": 2,
+      "categories": [
+        "Misc Devices",
+        "Silicon-Controlled Rectifiers"
+      ],
+      "categoriesTR": [
+        "Diğer elemanlar",
+        "Tristörler"
+      ],
+      "status": "pending",
+      "reason": "device",
+      "detail": "unsupported: 177"
+    },
+    {
+      "id": "sine",
+      "file": "sine.txt",
+      "en": "Sine Wave Generator",
+      "tr": "Sine Wave Generator",
+      "topic": "opamp",
+      "level": 3,
+      "categories": [
+        "Op-Amps",
+        "Oscillators"
+      ],
+      "categoriesTR": [
+        "İşlemsel yükselteçler",
+        "Osilatörler"
+      ],
+      "status": "pending",
+      "reason": "simulation",
+      "detail": "oscillation startup not validated"
+    },
+    {
+      "id": "sinediode",
+      "file": "sinediode.txt",
+      "en": "Triangle-to-Sine Converter",
+      "tr": "Üçgen dalgadan sinüs dalgasına dönüştürücü",
+      "topic": "diodes",
+      "level": 3,
+      "categories": [
+        "Diodes"
+      ],
+      "categoriesTR": [
+        "Diyotlar"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 105
+    },
+    {
+      "id": "sipo-sr",
+      "file": "sipo-sr.txt",
+      "en": "Serial-In Parallel-Out",
+      "tr": "Seri giriş, paralel çıkış",
+      "topic": "logic",
+      "level": 3,
+      "categories": [
+        "Sequential Logic",
+        "Shift Registers"
+      ],
+      "categoriesTR": [
+        "Ardışıl lojik",
+        "Kaydırmalı yazmaçlar"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 11
+    },
+    {
+      "id": "spark-marx",
+      "file": "spark-marx.txt",
+      "en": "Marx Generator",
+      "tr": "Marx Generator",
+      "topic": "misc",
+      "level": 3,
+      "categories": [
+        "Misc Devices",
+        "Spark Gap"
+      ],
+      "categoriesTR": [
+        "Diğer elemanlar",
+        "Kıvılcım aralığı"
+      ],
+      "status": "pending",
+      "reason": "bandwidth",
+      "detail": "waveform/rate outside native solver"
+    },
+    {
+      "id": "spark-sawtooth",
+      "file": "spark-sawtooth.txt",
+      "en": "Sawtooth Generator",
+      "tr": "Sawtooth Generator",
+      "topic": "misc",
+      "level": 2,
+      "categories": [
+        "Misc Devices",
+        "Spark Gap"
+      ],
+      "categoriesTR": [
+        "Diğer elemanlar",
+        "Kıvılcım aralığı"
+      ],
+      "status": "pending",
+      "reason": "bandwidth",
+      "detail": "waveform/rate outside native solver"
+    },
+    {
+      "id": "spikegen",
+      "file": "spikegen.txt",
+      "en": "Spike Generator",
+      "tr": "Darbe üreteci",
+      "topic": "diodes",
+      "level": 1,
+      "categories": [
+        "Diodes"
+      ],
+      "categoriesTR": [
+        "Diyotlar"
+      ],
+      "status": "pending",
+      "reason": "simulation",
+      "detail": "simulation electronicConvergence"
+    },
+    {
+      "id": "sram",
+      "file": "sram.txt",
+      "en": "Static RAM",
+      "tr": "Statik RAM hücresi",
+      "topic": "logic",
+      "level": 3,
+      "categories": [
+        "Sequential Logic"
+      ],
+      "categoriesTR": [
+        "Ardışıl lojik"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 84
+    },
+    {
+      "id": "switchedcap",
+      "file": "switchedcap.txt",
+      "en": "Switched-Capacitor Filter",
+      "tr": "Anahtarlamalı kondansatör filtresi",
+      "topic": "filters",
+      "level": 2,
+      "categories": [
+        "Active Filters"
+      ],
+      "categoriesTR": [
+        "Aktif filtreler"
+      ],
+      "status": "converted",
+      "reason": "fixedSweep",
+      "count": 13
+    },
+    {
+      "id": "switchfilter",
+      "file": "switchfilter.txt",
+      "en": "Switchable Filter",
+      "tr": "Switchable Filter",
+      "topic": "mosfet",
+      "level": 3,
+      "categories": [
+        "MOSFETs"
+      ],
+      "categoriesTR": [
+        "MOSFET"
+      ],
+      "status": "pending",
+      "reason": "model",
+      "detail": "MOSFET body/custom model"
+    },
+    {
+      "id": "swtreedac",
+      "file": "swtreedac.txt",
+      "en": "Switch-Tree DAC",
+      "tr": "Switch-Tree DAC",
+      "topic": "mixed",
+      "level": 3,
+      "categories": [
+        "Analog/Digital"
+      ],
+      "categoriesTR": [
+        "Analog / sayısal"
+      ],
+      "status": "pending",
+      "reason": "device",
+      "detail": "unsupported: 160, 82"
+    },
+    {
+      "id": "synccounter",
+      "file": "synccounter.txt",
+      "en": "Synchronous Counter",
+      "tr": "Senkron sayaç",
+      "topic": "logic",
+      "level": 3,
+      "categories": [
+        "Sequential Logic",
+        "Counters"
+      ],
+      "categoriesTR": [
+        "Ardışıl lojik",
+        "Sayıcılar"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 44
+    },
+    {
+      "id": "td4-add2",
+      "file": "td4-add2.txt",
+      "en": "TD4 Add 2",
+      "tr": "TD4 Add 2",
+      "topic": "logic",
+      "level": 3,
+      "categories": [
+        "Sequential Logic",
+        "TD4 CPU"
+      ],
+      "categoriesTR": [
+        "Ardışıl lojik",
+        "TD4 işlemci"
+      ],
+      "status": "pending",
+      "reason": "xml",
+      "detail": "XML unsupported: ctr2"
+    },
+    {
+      "id": "td4-ctr-dn",
+      "file": "td4-ctr-dn.txt",
+      "en": "TD4 Down Counter",
+      "tr": "TD4 Down Counter",
+      "topic": "logic",
+      "level": 3,
+      "categories": [
+        "Sequential Logic",
+        "TD4 CPU"
+      ],
+      "categoriesTR": [
+        "Ardışıl lojik",
+        "TD4 işlemci"
+      ],
+      "status": "pending",
+      "reason": "xml",
+      "detail": "XML unsupported: ctr2"
+    },
+    {
+      "id": "td4-ctr-up-dn",
+      "file": "td4-ctr-up-dn.txt",
+      "en": "TD4 Up-Down Counter",
+      "tr": "TD4 Up-Down Counter",
+      "topic": "logic",
+      "level": 3,
+      "categories": [
+        "Sequential Logic",
+        "TD4 CPU"
+      ],
+      "categoriesTR": [
+        "Ardışıl lojik",
+        "TD4 işlemci"
+      ],
+      "status": "pending",
+      "reason": "xml",
+      "detail": "XML unsupported: ctr2"
+    },
+    {
+      "id": "td4-ctr",
+      "file": "td4-ctr.txt",
+      "en": "TD4 Counter",
+      "tr": "TD4 Counter",
+      "topic": "logic",
+      "level": 3,
+      "categories": [
+        "Sequential Logic",
+        "TD4 CPU"
+      ],
+      "categoriesTR": [
+        "Ardışıl lojik",
+        "TD4 işlemci"
+      ],
+      "status": "pending",
+      "reason": "xml",
+      "detail": "XML unsupported: ctr2"
+    },
+    {
+      "id": "td4",
+      "file": "td4.txt",
+      "en": "TD4 LED Strobe",
+      "tr": "TD4 LED Strobe",
+      "topic": "logic",
+      "level": 3,
+      "categories": [
+        "Sequential Logic",
+        "TD4 CPU"
+      ],
+      "categoriesTR": [
+        "Ardışıl lojik",
+        "TD4 işlemci"
+      ],
+      "status": "pending",
+      "reason": "xml",
+      "detail": "XML unsupported: ctr2"
+    },
+    {
+      "id": "tdiode",
+      "file": "tdiode.txt",
+      "en": "I/V Curve",
+      "tr": "I/V Curve",
+      "topic": "misc",
+      "level": 2,
+      "categories": [
+        "Misc Devices",
+        "Tunnel Diodes"
+      ],
+      "categoriesTR": [
+        "Diğer elemanlar",
+        "Tünel diyotlar"
+      ],
+      "status": "pending",
+      "reason": "device",
+      "detail": "unsupported: 175"
+    },
+    {
+      "id": "tdosc",
+      "file": "tdosc.txt",
+      "en": "LC Oscillator",
+      "tr": "LC Oscillator",
+      "topic": "misc",
+      "level": 2,
+      "categories": [
+        "Misc Devices",
+        "Tunnel Diodes"
+      ],
+      "categoriesTR": [
+        "Diğer elemanlar",
+        "Tünel diyotlar"
+      ],
+      "status": "pending",
+      "reason": "simulation",
+      "detail": "oscillation startup not validated"
+    },
+    {
+      "id": "tdrelax",
+      "file": "tdrelax.txt",
+      "en": "Relaxation Oscillator",
+      "tr": "Relaxation Oscillator",
+      "topic": "misc",
+      "level": 2,
+      "categories": [
+        "Misc Devices",
+        "Tunnel Diodes"
+      ],
+      "categoriesTR": [
+        "Diğer elemanlar",
+        "Tünel diyotlar"
+      ],
+      "status": "pending",
+      "reason": "simulation",
+      "detail": "oscillation startup not validated"
+    },
+    {
+      "id": "tesla",
+      "file": "tesla.txt",
+      "en": "Tesla Coil",
+      "tr": "Tesla Coil",
+      "topic": "misc",
+      "level": 2,
+      "categories": [
+        "Misc Devices",
+        "Spark Gap"
+      ],
+      "categoriesTR": [
+        "Diğer elemanlar",
+        "Kıvılcım aralığı"
+      ],
+      "status": "pending",
+      "reason": "device",
+      "detail": "unsupported: 187"
+    },
+    {
+      "id": "thevenin",
+      "file": "thevenin.txt",
+      "en": "Thevenin's Theorem",
+      "tr": "Thevenin teoremi",
+      "topic": "dc",
+      "level": 3,
+      "categories": [
+        "Basics"
+      ],
+      "categoriesTR": [
+        "Temel elektrik"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 79
+    },
+    {
+      "id": "tl",
+      "file": "tl.txt",
+      "en": "Simple TL",
+      "tr": "Simple TL",
+      "topic": "transmission",
+      "level": 3,
+      "categories": [
+        "Transmission Lines"
+      ],
+      "categoriesTR": [
+        "İletim hatları"
+      ],
+      "status": "pending",
+      "reason": "bandwidth",
+      "detail": "waveform/rate outside native solver"
+    },
+    {
+      "id": "tlfreq",
+      "file": "tlfreq.txt",
+      "en": "Stub Frequency Response",
+      "tr": "Stub Frequency Response",
+      "topic": "transmission",
+      "level": 3,
+      "categories": [
+        "Transmission Lines"
+      ],
+      "categoriesTR": [
+        "İletim hatları"
+      ],
+      "status": "pending",
+      "reason": "bandwidth",
+      "detail": "sweep starts outside native bandwidth"
+    },
+    {
+      "id": "tllight",
+      "file": "tllight.txt",
+      "en": "Light Switch",
+      "tr": "Light Switch",
+      "topic": "transmission",
+      "level": 3,
+      "categories": [
+        "Transmission Lines"
+      ],
+      "categoriesTR": [
+        "İletim hatları"
+      ],
+      "status": "pending",
+      "reason": "device",
+      "detail": "unsupported: 171"
+    },
+    {
+      "id": "tllopass",
+      "file": "tllopass.txt",
+      "en": "Low-Pass Filter",
+      "tr": "Low-Pass Filter",
+      "topic": "transmission",
+      "level": 3,
+      "categories": [
+        "Transmission Lines"
+      ],
+      "categoriesTR": [
+        "İletim hatları"
+      ],
+      "status": "pending",
+      "reason": "bandwidth",
+      "detail": "sweep starts outside native bandwidth"
+    },
+    {
+      "id": "tlmatch1",
+      "file": "tlmatch1.txt",
+      "en": "Impedance Matching (L-Section)",
+      "tr": "Impedance Matching (L-Section)",
+      "topic": "transmission",
+      "level": 3,
+      "categories": [
+        "Transmission Lines"
+      ],
+      "categoriesTR": [
+        "İletim hatları"
+      ],
+      "status": "pending",
+      "reason": "bandwidth",
+      "detail": "waveform/rate outside native solver"
+    },
+    {
+      "id": "tlmatch2",
+      "file": "tlmatch2.txt",
+      "en": "Impedance Matching (Shunt Stub)",
+      "tr": "Impedance Matching (Shunt Stub)",
+      "topic": "transmission",
+      "level": 3,
+      "categories": [
+        "Transmission Lines"
+      ],
+      "categoriesTR": [
+        "İletim hatları"
+      ],
+      "status": "pending",
+      "reason": "bandwidth",
+      "detail": "waveform/rate outside native solver"
+    },
+    {
+      "id": "tlmis1",
+      "file": "tlmis1.txt",
+      "en": "Mismatched lines (Standing Wave)",
+      "tr": "Mismatched lines (Standing Wave)",
+      "topic": "transmission",
+      "level": 3,
+      "categories": [
+        "Transmission Lines"
+      ],
+      "categoriesTR": [
+        "İletim hatları"
+      ],
+      "status": "pending",
+      "reason": "bandwidth",
+      "detail": "waveform/rate outside native solver"
+    },
+    {
+      "id": "tlmismatch",
+      "file": "tlmismatch.txt",
+      "en": "Mismatched lines (Pulse)",
+      "tr": "Mismatched lines (Pulse)",
+      "topic": "transmission",
+      "level": 3,
+      "categories": [
+        "Transmission Lines"
+      ],
+      "categoriesTR": [
+        "İletim hatları"
+      ],
+      "status": "pending",
+      "reason": "bandwidth",
+      "detail": "waveform/rate outside native solver"
+    },
+    {
+      "id": "tlstand",
+      "file": "tlstand.txt",
+      "en": "Standing Wave",
+      "tr": "Standing Wave",
+      "topic": "transmission",
+      "level": 3,
+      "categories": [
+        "Transmission Lines"
+      ],
+      "categoriesTR": [
+        "İletim hatları"
+      ],
+      "status": "pending",
+      "reason": "bandwidth",
+      "detail": "waveform/rate outside native solver"
+    },
+    {
+      "id": "tlterm",
+      "file": "tlterm.txt",
+      "en": "Termination",
+      "tr": "Termination",
+      "topic": "transmission",
+      "level": 3,
+      "categories": [
+        "Transmission Lines"
+      ],
+      "categoriesTR": [
+        "İletim hatları"
+      ],
+      "status": "pending",
+      "reason": "bandwidth",
+      "detail": "waveform/rate outside native solver"
+    },
+    {
+      "id": "traffic",
+      "file": "traffic.txt",
+      "en": "Traffic Light",
+      "tr": "Traffic Light",
+      "topic": "logic",
+      "level": 3,
+      "categories": [
+        "Sequential Logic"
+      ],
+      "categoriesTR": [
+        "Ardışıl lojik"
+      ],
+      "status": "pending",
+      "reason": "model",
+      "detail": "custom LED model"
+    },
+    {
+      "id": "trans-diffamp-common",
+      "file": "trans-diffamp-common.txt",
+      "en": "Common-Mode Input",
+      "tr": "Diferansiyel yükselteç · ortak mod",
+      "topic": "bjt",
+      "level": 2,
+      "categories": [
+        "Transistors",
+        "Differential Amplifiers"
+      ],
+      "categoriesTR": [
+        "BJT transistörler",
+        "Diferansiyel yükselteçler"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 15
+    },
+    {
+      "id": "trans-diffamp-cursrc",
+      "file": "trans-diffamp-cursrc.txt",
+      "en": "Common-Mode w/Current Source",
+      "tr": "Akım kaynaklı ortak mod",
+      "topic": "bjt",
+      "level": 2,
+      "categories": [
+        "Transistors",
+        "Differential Amplifiers"
+      ],
+      "categoriesTR": [
+        "BJT transistörler",
+        "Diferansiyel yükselteçler"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 18
+    },
+    {
+      "id": "trans-diffamp",
+      "file": "trans-diffamp.txt",
+      "en": "Differential Input",
+      "tr": "Diferansiyel yükselteç",
+      "topic": "bjt",
+      "level": 2,
+      "categories": [
+        "Transistors",
+        "Differential Amplifiers"
+      ],
+      "categoriesTR": [
+        "BJT transistörler",
+        "Diferansiyel yükselteçler"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 16
+    },
+    {
+      "id": "transformer",
+      "file": "transformer.txt",
+      "en": "Transformer",
+      "tr": "Transformatör",
+      "topic": "transformers",
+      "level": 2,
+      "categories": [
+        "Other Passive Circuits",
+        "Transformers"
+      ],
+      "categoriesTR": [
+        "Diğer pasif devreler",
+        "Transformatörler"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 6
+    },
+    {
+      "id": "transformerdc",
+      "file": "transformerdc.txt",
+      "en": "Transformer w/ DC",
+      "tr": "DC ile transformatör",
+      "topic": "transformers",
+      "level": 2,
+      "categories": [
+        "Other Passive Circuits",
+        "Transformers"
+      ],
+      "categoriesTR": [
+        "Diğer pasif devreler",
+        "Transformatörler"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 6
+    },
+    {
+      "id": "transformerdown",
+      "file": "transformerdown.txt",
+      "en": "Step-Down Transformer",
+      "tr": "Gerilim düşürücü transformatör",
+      "topic": "transformers",
+      "level": 2,
+      "categories": [
+        "Other Passive Circuits",
+        "Transformers"
+      ],
+      "categoriesTR": [
+        "Diğer pasif devreler",
+        "Transformatörler"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 6
+    },
+    {
+      "id": "transformerup",
+      "file": "transformerup.txt",
+      "en": "Step-Up Transformer",
+      "tr": "Yükseltici transformatör",
+      "topic": "transformers",
+      "level": 2,
+      "categories": [
+        "Other Passive Circuits",
+        "Transformers"
+      ],
+      "categoriesTR": [
+        "Diğer pasif devreler",
+        "Transformatörler"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 6
+    },
+    {
+      "id": "transrectifier",
+      "file": "transrectifier.txt",
+      "en": "Full-Wave Rectifier",
+      "tr": "Transistörlü doğrultucu",
+      "topic": "bjt",
+      "level": 2,
+      "categories": [
+        "Transistors"
+      ],
+      "categoriesTR": [
+        "BJT transistörler"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 9
+    },
+    {
+      "id": "transswitch",
+      "file": "transswitch.txt",
+      "en": "Switch",
+      "tr": "Switch",
+      "topic": "bjt",
+      "level": 1,
+      "categories": [
+        "Transistors"
+      ],
+      "categoriesTR": [
+        "BJT transistörler"
+      ],
+      "status": "pending",
+      "reason": "simulation",
+      "detail": "simulation electronicConvergence"
+    },
+    {
+      "id": "triacdimmer",
+      "file": "triacdimmer.txt",
+      "en": "DIAC/TRIAC Dimmer",
+      "tr": "DIAC/TRIAC Dimmer",
+      "topic": "misc",
+      "level": 2,
+      "categories": [
+        "Misc Devices"
+      ],
+      "categoriesTR": [
+        "Diğer elemanlar"
+      ],
+      "status": "pending",
+      "reason": "device",
+      "detail": "unsupported: 181, 203, 206"
+    },
+    {
+      "id": "triangle",
+      "file": "triangle.txt",
+      "en": "Triangle Wave Generator",
+      "tr": "Triangle Wave Generator",
+      "topic": "opamp",
+      "level": 3,
+      "categories": [
+        "Op-Amps",
+        "Oscillators"
+      ],
+      "categoriesTR": [
+        "İşlemsel yükselteçler",
+        "Osilatörler"
+      ],
+      "status": "pending",
+      "reason": "simulation",
+      "detail": "oscillation startup not validated"
+    },
+    {
+      "id": "trianglevco",
+      "file": "trianglevco.txt",
+      "en": "Triangle VCO",
+      "tr": "Triangle VCO",
+      "topic": "opamp",
+      "level": 3,
+      "categories": [
+        "Op-Amps",
+        "Oscillators"
+      ],
+      "categoriesTR": [
+        "İşlemsel yükselteçler",
+        "Osilatörler"
+      ],
+      "status": "pending",
+      "reason": "simulation",
+      "detail": "oscillation startup not validated"
+    },
+    {
+      "id": "triode",
+      "file": "triode.txt",
+      "en": "Triode",
+      "tr": "Triode",
+      "topic": "misc",
+      "level": 2,
+      "categories": [
+        "Misc Devices",
+        "Triodes"
+      ],
+      "categoriesTR": [
+        "Diğer elemanlar",
+        "Triyotlar"
+      ],
+      "status": "pending",
+      "reason": "bandwidth",
+      "detail": "source range"
+    },
+    {
+      "id": "triodeamp",
+      "file": "triodeamp.txt",
+      "en": "Amplifier",
+      "tr": "Amplifier",
+      "topic": "misc",
+      "level": 2,
+      "categories": [
+        "Misc Devices",
+        "Triodes"
+      ],
+      "categoriesTR": [
+        "Diğer elemanlar",
+        "Triyotlar"
+      ],
+      "status": "pending",
+      "reason": "device",
+      "detail": "unsupported: 173"
+    },
+    {
+      "id": "ttlinverter",
+      "file": "ttlinverter.txt",
+      "en": "TTL Inverter",
+      "tr": "TTL evirici",
+      "topic": "logic",
+      "level": 3,
+      "categories": [
+        "Logic Families",
+        "TTL"
+      ],
+      "categoriesTR": [
+        "Lojik aileleri",
+        "TTL"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 9
+    },
+    {
+      "id": "ttlnand",
+      "file": "ttlnand.txt",
+      "en": "TTL NAND",
+      "tr": "TTL NAND",
+      "topic": "logic",
+      "level": 3,
+      "categories": [
+        "Logic Families",
+        "TTL"
+      ],
+      "categoriesTR": [
+        "Lojik aileleri",
+        "TTL"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 11
+    },
+    {
+      "id": "ttlnor",
+      "file": "ttlnor.txt",
+      "en": "TTL NOR",
+      "tr": "TTL NOR",
+      "topic": "logic",
+      "level": 3,
+      "categories": [
+        "Logic Families",
+        "TTL"
+      ],
+      "categoriesTR": [
+        "Lojik aileleri",
+        "TTL"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 15
+    },
+    {
+      "id": "twint",
+      "file": "twint.txt",
+      "en": "Twin-T Filter",
+      "tr": "İkiz T filtre",
+      "topic": "filters",
+      "level": 2,
+      "categories": [
+        "Passive Filters"
+      ],
+      "categoriesTR": [
+        "Pasif filtreler"
+      ],
+      "status": "converted",
+      "reason": "fixedSweep",
+      "count": 10
+    },
+    {
+      "id": "ujtosc",
+      "file": "ujtosc.txt",
+      "en": "Unijunction Oscillator",
+      "tr": "Unijunction Oscillator",
+      "topic": "misc",
+      "level": 2,
+      "categories": [
+        "Misc Devices"
+      ],
+      "categoriesTR": [
+        "Diğer elemanlar"
+      ],
+      "status": "pending",
+      "reason": "simulation",
+      "detail": "oscillation startup not validated"
+    },
+    {
+      "id": "unishiftreg",
+      "file": "unishiftreg.txt",
+      "en": "Universal",
+      "tr": "Universal",
+      "topic": "logic",
+      "level": 3,
+      "categories": [
+        "Sequential Logic",
+        "Shift Registers"
+      ],
+      "categoriesTR": [
+        "Ardışıl lojik",
+        "Kaydırmalı yazmaçlar"
+      ],
+      "status": "pending",
+      "reason": "device",
+      "detail": "unsupported: 423"
+    },
+    {
+      "id": "updownctr",
+      "file": "updownctr.txt",
+      "en": "Up/Down Counter",
+      "tr": "İleri-geri sayaç",
+      "topic": "logic",
+      "level": 3,
+      "categories": [
+        "Sequential Logic",
+        "Counters"
+      ],
+      "categoriesTR": [
+        "Ardışıl lojik",
+        "Sayıcılar"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 79
+    },
+    {
+      "id": "varactor",
+      "file": "varactor.txt",
+      "en": "Varactor",
+      "tr": "Varactor",
+      "topic": "misc",
+      "level": 2,
+      "categories": [
+        "Misc Devices",
+        "Varactor"
+      ],
+      "categoriesTR": [
+        "Diğer elemanlar",
+        "Varaktör"
+      ],
+      "status": "pending",
+      "reason": "bandwidth",
+      "detail": "waveform/rate outside native solver"
+    },
+    {
+      "id": "varactorvco",
+      "file": "varactorvco.txt",
+      "en": "VCO",
+      "tr": "VCO",
+      "topic": "misc",
+      "level": 3,
+      "categories": [
+        "Misc Devices",
+        "Varactor"
+      ],
+      "categoriesTR": [
+        "Diğer elemanlar",
+        "Varaktör"
+      ],
+      "status": "pending",
+      "reason": "device",
+      "detail": "unsupported: 176"
+    },
+    {
+      "id": "vco",
+      "file": "vco.txt",
+      "en": "Voltage-Controlled Oscillator",
+      "tr": "Voltage-Controlled Oscillator",
+      "topic": "opamp",
+      "level": 3,
+      "categories": [
+        "Op-Amps",
+        "Oscillators"
+      ],
+      "categoriesTR": [
+        "İşlemsel yükselteçler",
+        "Osilatörler"
+      ],
+      "status": "pending",
+      "reason": "simulation",
+      "detail": "oscillation startup not validated"
+    },
+    {
+      "id": "vilnius",
+      "file": "vilnius.txt",
+      "en": "Vilnius",
+      "tr": "Vilnius",
+      "topic": "opamp",
+      "level": 3,
+      "categories": [
+        "Op-Amps",
+        "Chaotic Circuits"
+      ],
+      "categoriesTR": [
+        "İşlemsel yükselteçler",
+        "Kaotik devreler"
+      ],
+      "status": "pending",
+      "reason": "model",
+      "detail": "custom diode model"
+    },
+    {
+      "id": "voltdivide",
+      "file": "voltdivide.txt",
+      "en": "Voltage Divider",
+      "tr": "Voltage Divider",
+      "topic": "dc",
+      "level": 2,
+      "categories": [
+        "Basics"
+      ],
+      "categoriesTR": [
+        "Temel elektrik"
+      ],
+      "status": "adapted",
+      "reason": "previous"
+    },
+    {
+      "id": "voltdouble",
+      "file": "voltdouble.txt",
+      "en": "Voltage Doubler",
+      "tr": "Gerilim iki katlayıcı",
+      "topic": "diodes",
+      "level": 2,
+      "categories": [
+        "Diodes",
+        "Voltage Multipliers"
+      ],
+      "categoriesTR": [
+        "Diyotlar",
+        "Gerilim katlayıcılar"
+      ],
+      "status": "pending",
+      "reason": "simulation",
+      "detail": "simulation electronicConvergence"
+    },
+    {
+      "id": "voltdouble2",
+      "file": "voltdouble2.txt",
+      "en": "Voltage Doubler 2",
+      "tr": "Gerilim iki katlayıcı (2)",
+      "topic": "diodes",
+      "level": 2,
+      "categories": [
+        "Diodes",
+        "Voltage Multipliers"
+      ],
+      "categoriesTR": [
+        "Diyotlar",
+        "Gerilim katlayıcılar"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 10
+    },
+    {
+      "id": "voltinvert",
+      "file": "voltinvert.txt",
+      "en": "Voltage Inverter",
+      "tr": "Anahtarlamalı kondansatör ile gerilim evirici",
+      "topic": "mosfet",
+      "level": 2,
+      "categories": [
+        "MOSFETs"
+      ],
+      "categoriesTR": [
+        "MOSFET"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 16
+    },
+    {
+      "id": "voltquad",
+      "file": "voltquad.txt",
+      "en": "Voltage Quadrupler",
+      "tr": "Gerilim dört katlayıcı",
+      "topic": "diodes",
+      "level": 2,
+      "categories": [
+        "Diodes",
+        "Voltage Multipliers"
+      ],
+      "categoriesTR": [
+        "Diyotlar",
+        "Gerilim katlayıcılar"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 15
+    },
+    {
+      "id": "volttriple",
+      "file": "volttriple.txt",
+      "en": "Voltage Tripler",
+      "tr": "Gerilim üç katlayıcı",
+      "topic": "diodes",
+      "level": 2,
+      "categories": [
+        "Diodes",
+        "Voltage Multipliers"
+      ],
+      "categoriesTR": [
+        "Diyotlar",
+        "Gerilim katlayıcılar"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 12
+    },
+    {
+      "id": "volume",
+      "file": "volume.txt",
+      "en": "Volume Control",
+      "tr": "Ses seviyesi kontrolü",
+      "topic": "misc",
+      "level": 2,
+      "categories": [
+        "Misc Devices",
+        "JFETs"
+      ],
+      "categoriesTR": [
+        "Diğer elemanlar",
+        "JFET"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 9
+    },
+    {
+      "id": "wheatstone",
+      "file": "wheatstone.txt",
+      "en": "Wheatstone Bridge",
+      "tr": "Wheatstone köprüsü",
+      "topic": "passive",
+      "level": 2,
+      "categories": [
+        "Other Passive Circuits"
+      ],
+      "categoriesTR": [
+        "Diğer pasif devreler"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 6
+    },
+    {
+      "id": "wienbridge",
+      "file": "wienbridge.txt",
+      "en": "Wien Bridge Oscillator",
+      "tr": "Wien Bridge Oscillator",
+      "topic": "misc",
+      "level": 2,
+      "categories": [
+        "Misc Devices",
+        "Light Bulb"
+      ],
+      "categoriesTR": [
+        "Diğer elemanlar",
+        "Ampul"
+      ],
+      "status": "pending",
+      "reason": "simulation",
+      "detail": "oscillation startup not validated"
+    },
+    {
+      "id": "xor",
+      "file": "xor.txt",
+      "en": "Exclusive OR",
+      "tr": "XOR mantığı",
+      "topic": "logic",
+      "level": 3,
+      "categories": [
+        "Combinational Logic"
+      ],
+      "categoriesTR": [
+        "Kombinasyonel lojik"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 7
+    },
+    {
+      "id": "xorphasedet",
+      "file": "xorphasedet.txt",
+      "en": "XOR Phase Detector",
+      "tr": "XOR faz algılayıcı",
+      "topic": "timing",
+      "level": 3,
+      "categories": [
+        "Phase-Locked Loops"
+      ],
+      "categoriesTR": [
+        "Faz kilitlemeli döngüler"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 5
+    },
+    {
+      "id": "zeneriv",
+      "file": "zeneriv.txt",
+      "en": "I/V Curve",
+      "tr": "Zener akım-gerilim eğrisi",
+      "topic": "diodes",
+      "level": 1,
+      "categories": [
+        "Diodes",
+        "Zener Diodes"
+      ],
+      "categoriesTR": [
+        "Diyotlar",
+        "Zener diyotlar"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 4
+    },
+    {
+      "id": "zenerref",
+      "file": "zenerref.txt",
+      "en": "Voltage Reference",
+      "tr": "Zener gerilim referansı",
+      "topic": "diodes",
+      "level": 2,
+      "categories": [
+        "Diodes",
+        "Zener Diodes"
+      ],
+      "categoriesTR": [
+        "Diyotlar",
+        "Zener diyotlar"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 7
+    },
+    {
+      "id": "zenerreffollow",
+      "file": "zenerreffollow.txt",
+      "en": "Voltage Reference w/ Follower",
+      "tr": "Zener referansı ve izleyici",
+      "topic": "diodes",
+      "level": 2,
+      "categories": [
+        "Diodes",
+        "Zener Diodes"
+      ],
+      "categoriesTR": [
+        "Diyotlar",
+        "Zener diyotlar"
+      ],
+      "status": "converted",
+      "reason": "modelled",
+      "count": 9
+    }
+  ]
+}

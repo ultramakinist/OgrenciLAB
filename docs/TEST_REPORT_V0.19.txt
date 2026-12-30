@@ -1,0 +1,322 @@
+✔ Single-phase 230 V source and real RMS power, both profiles (71.584179ms)
+✔ R-L and R-C phasor current, signed reactive power and power factor (8.403475ms)
+✔ Frequency and phase sequence change actual electrical phasors (56.360925ms)
+✔ Three phase probe uses vector difference, reads 400 V across L1–L2 (11.99769ms)
+✔ Balanced star and delta phase/line current relationship and neutral current (31.612107ms)
+✔ Floating unbalanced star: neutral shift and source-line current imbalance (1.114452ms)
+✔ Open conductor phase loss changes currents without hiding other loads (11.488011ms)
+✔ Source off clears reference and invalidates AC voltage measurement (0.705225ms)
+✔ Direct phase-phase fault is recognized even when RMS magnitudes match (7.397457ms)
+✔ Ideal AC fuse trips, protecting downstream resistance branch (6.855778ms)
+✔ AC coil contact synchronizes; unsupported DC coil/supply is explicitly blocked (25.70373ms)
+✔ Mismatched frequency is blocked, invalid AC params fail validation (1.082945ms)
+✔ AC scope instantaneous peak is √2×RMS with correct 90-degree reactance (2.038116ms)
+✔ Portable power rail template is live AC and preserves phase mapping (2.51774ms)
+✔ Pristine AC examples reflow across profile but modified ones do not (214.186089ms)
+✔ Viewport and frame fill wide/tall aspect ratios without changing coordinate scale (9.97661ms)
+✔ AC RMS measurement records retain mode and frequency (0.279743ms)
+✔ DC TON counter waits, counts from true input edge, completes and resets (15.894422ms)
+✔ AC TON and TOF counters control associated contacts at exact delay edges (23.009722ms)
+PASS Every non-sensor variant is visible once via a standalone or shared tool
+PASS All grouping options resolve to real catalog models and maintain category
+PASS NO to NC button edit preserves attached wires and device identity
+PASS Unwired pole count changes produce correct new terminals, reject collision
+PASS TON/TOF mode edit preserves delay, tag and terminal positions
+PASS Custom lamp color round-trips, changes the lit symbol only and leaves solving unchanged
+Component configuration tests: 6
+✔ tests/component-config.test.mjs (443.961228ms)
+✔ Adjustable shared-reference DC source: 5 / 12 / 24 V, load current and power (40.038973ms)
+✔ Potentiometer is 3 terminal with conserved resistance, divider and load in both profiles (63.761506ms)
+✔ LED forward / reverse, nominal current, voltage and overcurrent warning (13.720851ms)
+✔ RC transient follows backward-Euler charging and DC steady capacitor open (118.995421ms)
+✔ RL transient current rises, winding resistance retained at steady DC (70.024014ms)
+✔ Relay coil with open winding has terminal voltage but cannot activate linked contacts (4.008ms)
+✔ Wire break overlay keeps schematic, zero current, endpoint probe detects potential difference (1.323788ms)
+✔ Stuck contact and high wire resistance affect electrical solution (7.425009ms)
+✔ Shorted load clears ideal fuse, unfused short trips source conflict detector (5.345398ms)
+✔ Resistance, continuity and diode modes use the disconnected-source passive circuit (1.681789ms)
+✔ Different wire IDs at a crossing measure separately; interior contact interpolates resistance (0.419513ms)
+✔ Fault lesson strict validation, passcode, report excludes fault answers (44.055832ms)
+✔ Inline placement removes bypass on horizontal AND vertical wire; preserves width/color (14.853856ms)
+✔ Inline insertion refuses branch in cut, voltmeter never cuts, manual placement orientation retained (0.262296ms)
+✔ Upstream GPL-or-later dense LU factors and solves a known matrix (1.921169ms)
+✔ iec diode rectification and capacitor smoothing; authentic PN solver (546.473232ms)
+✔ iec nonlinear BJT / MOSFET switch and analog current (22.247763ms)
+✔ iec SCR and TRIAC holding (DC) and reset by interrupting current (16.196648ms)
+✔ iec TRIAC conducts both AC polarities then commutates after gate release (124.885487ms)
+✔ ansi diode rectification and capacitor smoothing; authentic PN solver (533.528072ms)
+✔ ansi nonlinear BJT / MOSFET switch and analog current (38.56239ms)
+✔ ansi SCR and TRIAC holding (DC) and reset by interrupting current (8.308321ms)
+✔ ansi TRIAC conducts both AC polarities then commutates after gate release (54.2109ms)
+✔ R-C and R-L match backward Euler analytical charging; linear LU reused (112.34998ms)
+✔ Separate floating DC voltage source maintains differential voltage (1.441666ms)
+✔ Opt-in flag preserves industrial DC and star-delta and blocks unsupported mixed mode (62.768538ms)
+✔ Ready circuits all validate across both profiles, including electronic examples (65.415673ms)
+✔ Toolbar moved outside sheet, canvas/status rows explicitly fixed even in focus mode (3.204081ms)
+{
+  "passed": 13,
+  "tests": [
+    "Default project schema and reviewable circuit",
+    "Initially unenergized",
+    "START energizes coil and lamp",
+    "Release START: self-holding remains active",
+    "STOP opens NC and de-energizes relay",
+    "Release STOP does not restart motor control",
+    "Direct source short detected before solving",
+    "Resistive load: Ohm law within wire tolerance",
+    "Unconnected lamp remains off",
+    "Crossing lines do not implicitly connect",
+    "Rotation transforms ports",
+    "Malformed project rejected",
+    "JSON project round trip"
+  ]
+}
+✔ tests/engine.test.mjs (529.959221ms)
+✔ Manual multi-selection finds between devices, excludes external dangling branches (17.841551ms)
+✔ Downward box encloses full components and wires only; upward includes touch (0.921992ms)
+✔ Strict box selection does not infer extra external wires (6.740495ms)
+✔ Copy preserves internal cable style, isolates route and changes associated tags (16.227385ms)
+✔ Copied contact alone retains link to an unselected coil (4.437133ms)
+✔ Moving group keeps external branch connected while translating internal wires (13.566098ms)
+✔ Full demo copied independently: original START energizes only original relay (76.444632ms)
+✔ New accidental contact of moved or copied wire with a different net is blocked (0.598504ms)
+✔ Plain X intersection of interiors remains allowed on copy (0.349107ms)
+✔ Moving entire group retains original circuit operation (13.26287ms)
+✔ Sequence circuit: torque changes sign with phase sequence; star reduces torque and line current (2.721889ms)
+✔ Synchronous speed respects frequency and pole count (0.308566ms)
+✔ DOL in both profiles: phase current, seal-in, load/slip and coast (1879.69365ms)
+✔ Reverse: simultaneous commands inhibit, cross auxiliary contact and group prevent overlap, phase sequence reverses (1492.553098ms)
+✔ Star-delta: all three physical winding ends connected, dead time, then delta; power never overlaps (3461.9271ms)
+✔ Open phase fault creates opposing sequence; open motor coasts without current (78.703643ms)
+✔ Thermal overload delays startup, trips sustained locked rotor and opens feedback (1089.526749ms)
+✔ AC motor without an AC supply blocked; invalid parameters rejected (1.236937ms)
+{
+  "passed": 14,
+  "tests": [
+    "150 entries / 142 simulated models and 8 drawing only",
+    "Two languages, port/terminal count and grid alignment for every type",
+    "All 150 symbols render as standalone SVG fragments in both profiles",
+    "IEC/ANSI coil, resistor and auxiliary contact variants visibly differ",
+    "Profile change leaves ports, circuit topology and simulation unchanged",
+    "Legacy V0.2 drawing with no profile remains valid",
+    "Graphic-only AC component blocks simulation explicitly",
+    "TON on-delay 2 seconds, hold circuit starts only after delay",
+    "TOF maintains output after input removal, then drops at exact delay",
+    "Three-pole contact operates all pole states together",
+    "NO+NC contacts have opposed states",
+    "Changeover has exactly one closed branch in each state",
+    "Ideal fuse trips on overload and feedback NC opens",
+    "Three-phase induction motor is simulated; single-phase still drawing"
+  ]
+}
+✔ tests/library.test.mjs (697.556273ms)
+✔ DC red-black signed differential and wire current match solver; no circuit edits (20.834349ms)
+✔ Wire interior potential follows the selected line, floating/invalid points do not report zero falsely (0.914731ms)
+✔ Scope bounded time window and capacity; both traces in one SVG (33.922215ms)
+✔ Scope does not connect gaps in unavailable measurement (0.320394ms)
+✔ Reference-reviewed core symbols show IEC NC fixed hook and ANSI NC slash; unreviewed sensors still draft (5.295313ms)
+✔ Series ammeter reads modeled current; parallel voltmeter reads voltage (0.84811ms)
+✔ Brushed motor accelerates, develops back EMF, and draws less current at speed (259.45815ms)
+✔ Brushed motor load increases current and reduces speed; open switch lets shaft coast (662.298978ms)
+✔ Brushed winding can be measured de-energized; reversed terminals reverse shaft (109.027205ms)
+✔ Pulse generator obeys frequency, duty and adjustable amplitude (0.268855ms)
+✔ STEP/DIR motor: one rising edge per pulse, exact requested full steps, real tracking (220.534031ms)
+✔ STEP DIR reversal, disable and holding behavior with pulse source off (326.965265ms)
+✔ Stepper excessive mechanical load produces physical lag and tracking warning (89.631908ms)
+✔ Servo follows physical 0–10 V pot command, reverses and respects end stops (712.720697ms)
+✔ Servo needs real enable and supply; no motion with source-off fault on initially stationary drive (41.392141ms)
+✔ ANSI and IEC motion examples give equivalent electrical and motion results (113.922399ms)
+✔ Pot tapers keep total track resistance; wiper contact adds resistance and load affects output (2.380002ms)
+✔ Automation rails follow both norms, use real 24 V / 0 V, preserve geometry of edited drawings (1.07979ms)
+✔ Default toolbar restores rails but custom lists remain unchanged (0.495057ms)
+✔ DC model configuration rejects malformed taper and out of range speed/frequency (1.403249ms)
+Series lamp DC: 8.00 V across coil; pickup 18.00 V
+Series lamp AC: 115.00 V across coil; pickup 184.00 V
+✔ Original START–STOP with its own delayed hold cannot seal on a short START pulse; sustained input times correctly (23.418309ms)
+✔ iec DC START–STOP TON separate seal-in and lamp (30.51701ms)
+✔ iec DC START–STOP TOF separate seal-in and lamp (39.438882ms)
+✔ iec AC START–STOP TON separate seal-in and lamp (44.939575ms)
+✔ iec AC START–STOP TOF separate seal-in and lamp (28.093186ms)
+✔ ansi DC START–STOP TON separate seal-in and lamp (8.796488ms)
+✔ ansi DC START–STOP TOF separate seal-in and lamp (15.211111ms)
+✔ ansi AC START–STOP TON separate seal-in and lamp (14.934062ms)
+✔ ansi AC START–STOP TOF separate seal-in and lamp (22.249415ms)
+✔ DC timer rated voltage is configurable, coil diagnostics indicate actual voltage and pickup (3.992487ms)
+✔ Supply conversion preserves geometry, tag and delay, resets incompatible winding resistance (2.286262ms)
+✔ Three phase tool from source bank to breaker to motor gives independent L1/L2/L3 phase currents (218.697113ms)
+✔ Three phase cable corner, staggered offset, free endpoints and collision rejection (0.618293ms)
+✔ Old default toolbars migrate and keep custom layouts unchanged (4.713906ms)
+✔ Timed START–STOP examples rebuild on IEC/ANSI profile change (28.285015ms)
+✔ Tap three supply rails into a breaker, then drive a motor without joining phases (11.829646ms)
+✔ DC series lamp undervoltage correctly prevents TON; removing series lamp restores timing (2.595137ms)
+✔ AC series lamp undervoltage correctly prevents TON; removing series lamp restores timing (2.578142ms)
+✔ Mechanical switch and terminal conduct in either terminal direction; open contact does not pass current (0.955462ms)
+✔ DC open lamp terminal maintains source potential but no current or lamp voltage drop (0.710131ms)
+✔ AC open lamp terminal maintains source potential but no current or lamp voltage drop (5.049713ms)
+✔ iec star/delta annotations avoid other symbols and one another (90.318142ms)
+✔ iec bjt gate switching and holding / interruption (45.222072ms)
+✔ iec mosfet gate switching and holding / interruption (23.67737ms)
+✔ iec scr gate switching and holding / interruption (4.958435ms)
+✔ iec triac gate switching and holding / interruption (13.915905ms)
+✔ ansi star/delta annotations avoid other symbols and one another (18.010646ms)
+✔ ansi bjt gate switching and holding / interruption (4.701256ms)
+✔ ansi mosfet gate switching and holding / interruption (3.289115ms)
+✔ ansi scr gate switching and holding / interruption (3.408996ms)
+✔ ansi triac gate switching and holding / interruption (9.716798ms)
+✔ bjtPNP reversed main voltage and negative control relative to source (3.371349ms)
+✔ mosP reversed main voltage and negative control relative to source (4.317998ms)
+✔ triac reversed main voltage and negative control relative to source (4.65092ms)
+✔ N channel reverse body diode conducts without turning on the channel (4.870432ms)
+✔ Reverse biased SCR does not switch on (0.720327ms)
+✔ AC RMS solver explicitly blocks semiconductor circuits instead of inventing switching results (2.308705ms)
+✔ Motor shaft animation is visible, reversible and speed limited without moving terminals (4.494334ms)
+PASS iec native sample: start, seal-in, stop and lamp
+PASS ansi native sample: start, seal-in, stop and lamp
+PASS Native sample geometry and reference designations differ
+PASS Default 3-pole power paths: ordered left to right, vertical both conventions
+PASS Pushbuttons, coils, contacts, fuse, breaker, overload and indicators use separate geometry
+PASS Both profiles produce valid symbol and upright terminal text for every new default placement
+PASS All sensor families have unique sensing marks and separate NO / NC types
+PASS inductivePNPNO switches and loses output if either supply is missing
+PASS inductivePNPNC switches and loses output if either supply is missing
+PASS inductiveNPNNO switches and loses output if either supply is missing
+PASS inductiveNPNNC switches and loses output if either supply is missing
+PASS capacitivePNPNO switches and loses output if either supply is missing
+PASS capacitivePNPNC switches and loses output if either supply is missing
+PASS capacitiveNPNNO switches and loses output if either supply is missing
+PASS capacitiveNPNNC switches and loses output if either supply is missing
+PASS magneticPNPNO switches and loses output if either supply is missing
+PASS magneticPNPNC switches and loses output if either supply is missing
+PASS magneticNPNNO switches and loses output if either supply is missing
+PASS magneticNPNNC switches and loses output if either supply is missing
+PASS photoDiffusePNPNO switches and loses output if either supply is missing
+PASS photoDiffusePNPNC switches and loses output if either supply is missing
+PASS photoDiffuseNPNNO switches and loses output if either supply is missing
+PASS photoDiffuseNPNNC switches and loses output if either supply is missing
+PASS photoRetroPNPNO switches and loses output if either supply is missing
+PASS photoRetroPNPNC switches and loses output if either supply is missing
+PASS photoRetroNPNNO switches and loses output if either supply is missing
+PASS photoRetroNPNNC switches and loses output if either supply is missing
+PASS photoBeamPNPNO switches and loses output if either supply is missing
+PASS photoBeamPNPNC switches and loses output if either supply is missing
+PASS photoBeamNPNNO switches and loses output if either supply is missing
+PASS photoBeamNPNNC switches and loses output if either supply is missing
+PASS laserDiffusePNPNO switches and loses output if either supply is missing
+PASS laserDiffusePNPNC switches and loses output if either supply is missing
+PASS laserDiffuseNPNNO switches and loses output if either supply is missing
+PASS laserDiffuseNPNNC switches and loses output if either supply is missing
+PASS laserRetroPNPNO switches and loses output if either supply is missing
+PASS laserRetroPNPNC switches and loses output if either supply is missing
+PASS laserRetroNPNNO switches and loses output if either supply is missing
+PASS laserRetroNPNNC switches and loses output if either supply is missing
+PASS laserBeamPNPNO switches and loses output if either supply is missing
+PASS laserBeamPNPNC switches and loses output if either supply is missing
+PASS laserBeamNPNNO switches and loses output if either supply is missing
+PASS laserBeamNPNNC switches and loses output if either supply is missing
+PASS ultrasonicPNPNO switches and loses output if either supply is missing
+PASS ultrasonicPNPNC switches and loses output if either supply is missing
+PASS ultrasonicNPNNO switches and loses output if either supply is missing
+PASS ultrasonicNPNNC switches and loses output if either supply is missing
+PASS iec sensor example: each of six switches independently operates its lamp
+PASS ansi sensor example: each of six switches independently operates its lamp
+Additional tests: 49
+✔ tests/profiles-sensors.test.mjs (590.447255ms)
+✔ B/C/D curve thresholds, inverse thermal time and 10/20/30 educational class scaling (4.613764ms)
+✔ Thermal memory is per pole, cools exponentially and blocks a hot reset (5.671952ms)
+✔ Protected AC/DC hard short opens breaker magnetically before final short evaluation (38.658464ms)
+✔ Phase quality from voltage detects sag, reverse sequence and supply loss (4.360722ms)
+✔ DOL phase loss: missing line current is zero, higher remaining currents and delayed thermal relay trip (731.768977ms)
+✔ Phase monitor opens physical contact on phase loss despite motor backfeed, recovery does not restart motor (754.005996ms)
+✔ Actual motor locked rotor fault holds speed at zero, sustained current opens motor protection (1933.421347ms)
+✔ Single open pole device fault leaves two actual closed poles; malformed fault rejected (4.546794ms)
+✔ Timer maintained-switch examples count 0.5, 5, 10 and 25 seconds, both AC/DC, both profiles and modes (43.919496ms)
+✔ IEC TON cross and TOF box are red as soon as triggered, black at rest (2.082224ms)
+✔ Control template follows profile, keeps IDs and appearance (41.601967ms)
+✔ Three-phase power rails independently meet every port in both conventions (21.085958ms)
+✔ Legacy control rail auto-detection and edited project preservation (0.273813ms)
+✔ Wire roles are valid metadata and change no electrical result (45.921798ms)
+✔ Every one of 300 variants has independent reference status and source record (16.723483ms)
+✔ Both profiles, all rotational and mirrored orientations without invalid SVG (113.296287ms)
+✔ All 3-pole protection and power devices draw each of their actual terminal leads (5.761406ms)
+✔ Rectifier four diode symbols and separate no generic fallback (0.38478ms)
+✔ Scope two traces remain blue and orange at resized plot height (0.870905ms)
+PASS Three library sensor tools replace 72 individual sensor entries
+PASS Every stable V0.4 legacy or new sensor type round-trips via configuration
+PASS Every supported kind, optical mode, output, NO/NC combination resolves
+PASS Reed and mechanical/process switches cannot receive fictitious PNP/NPN outputs
+PASS Connected two-terminal family/contact changes preserve coordinates, IDs and every wire
+PASS Connected three-terminal PNP/NPN/NO/NC changes use identical logical port geometry
+PASS Connected 2 to 3 or 3 to 2 topology changes refuse without modifying design
+PASS Unwired terminal topology can change and new port collisions are rejected
+PASS New process NO/NC complements change ideal contact output
+PASS Wire color and route metadata round-trip without changing the solver
+Sensor configuration tests: 10
+✔ tests/sensor-config.test.mjs (276.060637ms)
+UI state smoke test passed (DOM shim; not rendered browser).
+V0.8 rail, scope, splitter, and About handler tests passed.
+V0.9 navigation pointer/wheel, view history, workspace, toolbar, theme, license & splash passed (DOM shim).
+V0.10 placement ghost, horizontal series insertion, synchronized tag rename, meter, and teacher/student fault UI handlers passed (DOM shim).
+V0.11 rail template, motor examples, live pot/load, pulse settings, semantic stop CSS smoke passed.
+V0.12 microstep/PWM controls, templates, title block, print preparation, teacher question, student drawing/submission/review and fault task badge smoke passed.
+V0.12 actual template and assignment file import handlers passed (DOM shim).
+V0.13 AC/RMS scope, source properties, profile reflow, live power template, responsive frame, AC relay and DC regression passed (DOM shim).
+V0.13 live DC/AC TON/TOF schematic and panel counters passed (DOM shim).
+V0.14 motor experiments, parameters, control, readout, trend UI passed (DOM shim).
+V0.17 actual wall-clock timer ticks, persistent strip and live fault switches passed (DOM shim).
+V0.17 real clock START–STOP timed lamp, decimal comma, 3-phase wire preview, and actual Y/Delta transition controls passed (DOM shim).
+V0.17 open lamp terminal marks live potential independently of branch current (DOM shim).
+V0.17 focus toggle, new semiconductor experiment and live switch state (DOM shim).
+V0.19 no automatic focus, manual focus, ready-circuit filters and independent electronic simulation tick passed (DOM shim).
+V0.19 1/3 phase tool + ghost, locked in-progress wiring, wheel timer family, new filtered lessons and focus passed (DOM shim).
+✔ tests/ui-smoke.test.mjs (8551.966017ms)
+✔ PWM source contains exact 1, 1.5 and 2 ms transitions at 20 ms frame (1.769321ms)
+✔ Edge-aware solver catches narrow high-frequency STEP pulses (361.779217ms)
+✔ Full step and all subdivisions scale command; actual phase currents remain bounded (239.229105ms)
+✔ Microstep motor follows fine command and reverses by wired DIR (335.431102ms)
+✔ PWM servo decodes actual pulse, follows center and endpoints in both standards (674.77661ms)
+✔ PWM servo loses command after signal timeout, and refuses overvoltage (39.657913ms)
+✔ PWM servo requires recurring valid widths, not a DC voltage (19.661859ms)
+✔ Fault overlays and input ranges reject malformed PWM / microstep settings (1.068493ms)
+✔ Template snapshots all drawing components, wires, norm, parameters and title block without aliasing (4.10731ms)
+✔ Built-in rails remain independent and compatible with IEC / ANSI (2.361094ms)
+✔ Template persistence and unavailable storage handled without false success (3.291889ms)
+✔ Title block optional for legacy projects; data validated and copied (0.330789ms)
+✔ Assignment and student answer portable; student drawing and answer independent of teacher starter (1.657412ms)
+✔ Toolbar migration restores new template and exam buttons without overwriting custom lists (1.047832ms)
+✔ 26 adapted and 34 native lessons, unique IDs (1.348316ms)
+✔ iec all 26 adapted projects solve for 120 time steps; visible native pins and wires (809.123436ms)
+✔ iec Ohm law: 5 V across 100 and 1000 ohm (1.365942ms)
+✔ iec floating sine source, bridge and filtering (742.570926ms)
+✔ ansi all 26 adapted projects solve for 120 time steps; visible native pins and wires (541.031222ms)
+✔ ansi Ohm law: 5 V across 100 and 1000 ohm (1.016234ms)
+✔ ansi floating sine source, bridge and filtering (496.026138ms)
+✔ Sine source persists with validated parameters and is isolated from industrial solver (1.47051ms)
+✔ Wheel variant loops within each family, does not modify unrelated components (0.751264ms)
+✔ Fit respects actual portrait/wide aspect and leaves all drawing extents visible (0.461186ms)
+✔ Grouped buttons, lamps and sensors support wheel variants (0.551232ms)
+✔ T branch normalizes in either insertion order, preserving metadata (2.938937ms)
+✔ Unconnected X, no junction, vertical path gap (0.997957ms)
+✔ Explicit four-way junction splits both axes (0.454787ms)
+✔ Elbow and duplicate overlapping rays have no junction (0.251209ms)
+✔ Terminal on wire interior becomes a real node (0.210508ms)
+✔ Electrical solver connects T ends and keeps plain X separate (2.995853ms)
+✔ Drawing widths round-trip, never change current and reject out-of-range (2.401415ms)
+✔ IEC timer has distinct crossed TON and filled TOF coil compartments; ANSI distinct circle (1.551111ms)
+✔ Free cable moves in parallel, retains width color and ID (0.605845ms)
+✔ Fixed terminals and T branch remain connected with two new legs (0.474586ms)
+✔ Same route simple elbow slides without adding a redundant stub (0.244989ms)
+✔ Moving a connected wire retains simulated load continuity (2.030765ms)
+✔ Zoom 10% to 5000%, anchor remains fixed in normalized drawing coordinates (2.467665ms)
+✔ Extents include negative coordinates, components, and distant wires (0.468517ms)
+✔ Grid is based on the existing 20 unit snap and becomes sparser far away (0.259272ms)
+✔ Workspace settings validate user-storage data and allow an empty customized toolbar (0.86165ms)
+✔ Persistence round-trips and fails safely without storage (0.836342ms)
+✔ Toolbar can reorder independently, cannot move beyond first/last (0.280454ms)
+ℹ tests 191
+ℹ suites 0
+ℹ pass 191
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 10052.661038

@@ -1,0 +1,7183 @@
+{
+  "groups": [
+    "supply",
+    "control",
+    "sensor",
+    "contact",
+    "relay",
+    "protection",
+    "signal",
+    "passive",
+    "motor",
+    "instrument",
+    "connection"
+  ],
+  "sensorFamilies": [
+    [
+      "inductive",
+      "Endüktif",
+      "Inductive",
+      "I"
+    ],
+    [
+      "capacitive",
+      "Kapasitif",
+      "Capacitive",
+      "C"
+    ],
+    [
+      "magnetic",
+      "Manyetik (elektronik)",
+      "Magnetic (solid state)",
+      "M"
+    ],
+    [
+      "reed",
+      "Manyetik reed",
+      "Magnetic reed",
+      "M"
+    ],
+    [
+      "photoDiffuse",
+      "Optik cisimden yansımalı",
+      "Photoelectric diffuse",
+      "D"
+    ],
+    [
+      "photoRetro",
+      "Optik reflektörlü",
+      "Photoelectric retro-reflective",
+      "R"
+    ],
+    [
+      "photoBeam",
+      "Optik karşılıklı",
+      "Photoelectric through-beam",
+      "T"
+    ],
+    [
+      "laserDiffuse",
+      "Lazer cisimden yansımalı",
+      "Laser diffuse",
+      "D"
+    ],
+    [
+      "laserRetro",
+      "Lazer reflektörlü",
+      "Laser retro-reflective",
+      "R"
+    ],
+    [
+      "laserBeam",
+      "Lazer karşılıklı",
+      "Laser through-beam",
+      "T"
+    ],
+    [
+      "ultrasonic",
+      "Ultrasonik",
+      "Ultrasonic",
+      "U"
+    ]
+  ],
+  "drawingProfiles": {
+    "iec": {
+      "flow": "vertical",
+      "tr": "IEC / DIN",
+      "en": "IEC / DIN",
+      "control": "current-path"
+    },
+    "ansi": {
+      "flow": "horizontal",
+      "tr": "ANSI / NEMA",
+      "en": "ANSI / NEMA",
+      "control": "ladder"
+    }
+  },
+  "catalog": {
+    "pos": {
+      "category": "supply",
+      "tr": "DC besleme +24 V",
+      "en": "DC supply +24 V",
+      "tag": "V",
+      "ports": [
+        [
+          0,
+          20
+        ]
+      ],
+      "kind": "source",
+      "shape": "positive",
+      "model": "sim",
+      "v": 24,
+      "terminals": [
+        "+"
+      ]
+    },
+    "neg": {
+      "category": "supply",
+      "tr": "DC dönüş 0 V",
+      "en": "DC return 0 V",
+      "tag": "0V",
+      "ports": [
+        [
+          0,
+          -20
+        ]
+      ],
+      "kind": "source",
+      "shape": "negative",
+      "model": "sim",
+      "v": 0,
+      "terminals": [
+        "−"
+      ]
+    },
+    "battery": {
+      "category": "supply",
+      "tr": "24 V DC kaynak",
+      "en": "24 V DC source",
+      "tag": "G",
+      "ports": [
+        [
+          -40,
+          0
+        ],
+        [
+          40,
+          0
+        ]
+      ],
+      "kind": "source",
+      "shape": "battery",
+      "model": "sim",
+      "sourceValues": [
+        24,
+        0
+      ],
+      "terminals": [
+        "+",
+        "−"
+      ]
+    },
+    "earth": {
+      "category": "supply",
+      "tr": "Toprak referansı",
+      "en": "Ground reference",
+      "tag": "E",
+      "ports": [
+        [
+          0,
+          -20
+        ]
+      ],
+      "kind": "source",
+      "shape": "earth",
+      "model": "sim",
+      "v": 0,
+      "terminals": [
+        "E"
+      ],
+      "note": "0 V eğitim referansı; gerçek PE bağlantısı değildir."
+    },
+    "ac1": {
+      "category": "supply",
+      "tr": "Tek faz AC besleme",
+      "en": "Single-phase AC supply",
+      "tag": "X",
+      "ports": [
+        [
+          0,
+          20
+        ],
+        [
+          20,
+          20
+        ]
+      ],
+      "kind": "drawing",
+      "shape": "ac1",
+      "model": "drawing",
+      "terminals": [
+        "L",
+        "N"
+      ]
+    },
+    "ac3": {
+      "category": "supply",
+      "tr": "Üç faz AC besleme",
+      "en": "Three-phase AC supply",
+      "tag": "X",
+      "ports": [
+        [
+          -40,
+          20
+        ],
+        [
+          -20,
+          20
+        ],
+        [
+          0,
+          20
+        ],
+        [
+          20,
+          20
+        ],
+        [
+          40,
+          20
+        ]
+      ],
+      "kind": "drawing",
+      "shape": "ac3",
+      "model": "drawing",
+      "terminals": [
+        "L1",
+        "L2",
+        "L3",
+        "N",
+        "PE"
+      ]
+    },
+    "pe": {
+      "category": "supply",
+      "tr": "Koruyucu toprak PE",
+      "en": "Protective earth PE",
+      "tag": "PE",
+      "ports": [
+        [
+          0,
+          -20
+        ]
+      ],
+      "kind": "drawing",
+      "shape": "pe",
+      "model": "drawing",
+      "terminals": [
+        "PE"
+      ]
+    },
+    "transformer": {
+      "category": "supply",
+      "tr": "Tek faz transformatör",
+      "en": "Single-phase transformer",
+      "tag": "T",
+      "ports": [
+        [
+          -40,
+          -20
+        ],
+        [
+          -40,
+          20
+        ],
+        [
+          40,
+          -20
+        ],
+        [
+          40,
+          20
+        ]
+      ],
+      "kind": "drawing",
+      "shape": "transformer",
+      "model": "drawing",
+      "terminals": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    },
+    "rectifier": {
+      "category": "supply",
+      "tr": "Köprü doğrultucu",
+      "en": "Bridge rectifier",
+      "tag": "V",
+      "ports": [
+        [
+          0,
+          -40
+        ],
+        [
+          0,
+          40
+        ],
+        [
+          -40,
+          0
+        ],
+        [
+          40,
+          0
+        ]
+      ],
+      "kind": "drawing",
+      "shape": "rectifier",
+      "model": "drawing",
+      "terminals": [
+        "+",
+        "−",
+        "~",
+        "~"
+      ]
+    },
+    "psu": {
+      "category": "supply",
+      "tr": "AC/DC güç kaynağı",
+      "en": "AC/DC power supply",
+      "tag": "G",
+      "ports": [
+        [
+          -40,
+          -20
+        ],
+        [
+          -40,
+          20
+        ],
+        [
+          40,
+          -20
+        ],
+        [
+          40,
+          20
+        ]
+      ],
+      "kind": "drawing",
+      "shape": "psu",
+      "model": "drawing",
+      "terminals": [
+        "L",
+        "N",
+        "+",
+        "−"
+      ]
+    },
+    "no": {
+      "category": "control",
+      "tr": "NO buton",
+      "en": "NO pushbutton",
+      "tag": "S",
+      "ports": [
+        [
+          -40,
+          0
+        ],
+        [
+          40,
+          0
+        ]
+      ],
+      "kind": "switch",
+      "shape": "contact",
+      "model": "sim",
+      "terminals": [
+        "13",
+        "14"
+      ],
+      "actuator": "push",
+      "normal": false
+    },
+    "nc": {
+      "category": "control",
+      "tr": "NC buton",
+      "en": "NC pushbutton",
+      "tag": "S",
+      "ports": [
+        [
+          -40,
+          0
+        ],
+        [
+          40,
+          0
+        ]
+      ],
+      "kind": "switch",
+      "shape": "contact",
+      "model": "sim",
+      "terminals": [
+        "11",
+        "12"
+      ],
+      "actuator": "push",
+      "normal": true
+    },
+    "comboButton": {
+      "category": "control",
+      "tr": "NO + NC buton",
+      "en": "NO + NC pushbutton",
+      "tag": "S",
+      "ports": [
+        [
+          -40,
+          -20
+        ],
+        [
+          -40,
+          20
+        ],
+        [
+          40,
+          -20
+        ],
+        [
+          40,
+          20
+        ]
+      ],
+      "kind": "switch",
+      "shape": "contact",
+      "model": "sim",
+      "terminals": [
+        "13",
+        "11",
+        "14",
+        "12"
+      ],
+      "pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "normals": [
+        false,
+        true
+      ],
+      "actuator": "push"
+    },
+    "estop": {
+      "category": "control",
+      "tr": "Acil stop (NC)",
+      "en": "Emergency stop (NC)",
+      "tag": "S",
+      "ports": [
+        [
+          -40,
+          0
+        ],
+        [
+          40,
+          0
+        ]
+      ],
+      "kind": "switch",
+      "shape": "contact",
+      "model": "sim",
+      "terminals": [
+        "11",
+        "12"
+      ],
+      "actuator": "mushroom",
+      "normal": true,
+      "latched": true
+    },
+    "switch": {
+      "category": "control",
+      "tr": "Kalıcı şalter",
+      "en": "Maintained switch",
+      "tag": "Q",
+      "ports": [
+        [
+          -40,
+          0
+        ],
+        [
+          40,
+          0
+        ]
+      ],
+      "kind": "switch",
+      "shape": "contact",
+      "model": "sim",
+      "terminals": [
+        "1",
+        "2"
+      ],
+      "actuator": "selector",
+      "normal": false,
+      "latched": true
+    },
+    "switch2": {
+      "category": "control",
+      "tr": "Çift kutuplu şalter",
+      "en": "Double-pole switch",
+      "tag": "Q",
+      "ports": [
+        [
+          -40,
+          -20
+        ],
+        [
+          -40,
+          20
+        ],
+        [
+          40,
+          -20
+        ],
+        [
+          40,
+          20
+        ]
+      ],
+      "kind": "switch",
+      "shape": "contact",
+      "model": "sim",
+      "terminals": [
+        "1",
+        "3",
+        "2",
+        "4"
+      ],
+      "pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "actuator": "selector",
+      "normal": false,
+      "latched": true
+    },
+    "switch3": {
+      "category": "control",
+      "tr": "Üç kutuplu şalter",
+      "en": "Three-pole switch",
+      "tag": "Q",
+      "ports": [
+        [
+          -40,
+          -20
+        ],
+        [
+          -40,
+          0
+        ],
+        [
+          -40,
+          20
+        ],
+        [
+          40,
+          -20
+        ],
+        [
+          40,
+          0
+        ],
+        [
+          40,
+          20
+        ]
+      ],
+      "kind": "switch",
+      "shape": "contact",
+      "model": "sim",
+      "terminals": [
+        "1",
+        "3",
+        "5",
+        "2",
+        "4",
+        "6"
+      ],
+      "pairs": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "actuator": "selector",
+      "normal": false,
+      "latched": true
+    },
+    "changeover": {
+      "category": "control",
+      "tr": "Değiştirici şalter",
+      "en": "Changeover switch",
+      "tag": "S",
+      "ports": [
+        [
+          -40,
+          0
+        ],
+        [
+          40,
+          -20
+        ],
+        [
+          40,
+          20
+        ]
+      ],
+      "kind": "switch",
+      "shape": "changeover",
+      "model": "sim",
+      "terminals": [
+        "11",
+        "12",
+        "14"
+      ],
+      "pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "normals": [
+        true,
+        false
+      ],
+      "latched": true
+    },
+    "limitNO": {
+      "category": "sensor",
+      "tr": "Sınır anahtarı NO",
+      "en": "Limit switch NO",
+      "tag": "B",
+      "ports": [
+        [
+          -40,
+          0
+        ],
+        [
+          40,
+          0
+        ]
+      ],
+      "kind": "switch",
+      "shape": "contact",
+      "model": "sim",
+      "terminals": [
+        "13",
+        "14"
+      ],
+      "normal": false,
+      "actuator": "limit"
+    },
+    "limitNC": {
+      "category": "sensor",
+      "tr": "Sınır anahtarı NC",
+      "en": "Limit switch NC",
+      "tag": "B",
+      "ports": [
+        [
+          -40,
+          0
+        ],
+        [
+          40,
+          0
+        ]
+      ],
+      "kind": "switch",
+      "shape": "contact",
+      "model": "sim",
+      "terminals": [
+        "11",
+        "12"
+      ],
+      "normal": true,
+      "actuator": "limit"
+    },
+    "proxNO": {
+      "category": "sensor",
+      "tr": "Yaklaşım sensörü NO",
+      "en": "Proximity switch NO",
+      "tag": "B",
+      "ports": [
+        [
+          -40,
+          0
+        ],
+        [
+          40,
+          0
+        ]
+      ],
+      "kind": "switch",
+      "shape": "sensor",
+      "model": "sim",
+      "terminals": [
+        "1",
+        "2"
+      ],
+      "normal": false,
+      "actuator": "sensor"
+    },
+    "proxNC": {
+      "category": "sensor",
+      "tr": "Yaklaşım sensörü NC",
+      "en": "Proximity switch NC",
+      "tag": "B",
+      "ports": [
+        [
+          -40,
+          0
+        ],
+        [
+          40,
+          0
+        ]
+      ],
+      "kind": "switch",
+      "shape": "sensor",
+      "model": "sim",
+      "terminals": [
+        "1",
+        "2"
+      ],
+      "normal": true,
+      "actuator": "sensor"
+    },
+    "pressure": {
+      "category": "sensor",
+      "tr": "Basınç şalteri NO",
+      "en": "Pressure switch NO",
+      "tag": "B",
+      "ports": [
+        [
+          -40,
+          0
+        ],
+        [
+          40,
+          0
+        ]
+      ],
+      "kind": "switch",
+      "shape": "sensor",
+      "model": "sim",
+      "terminals": [
+        "1",
+        "2"
+      ],
+      "normal": false,
+      "mark": "P",
+      "actuator": "sensor"
+    },
+    "temp": {
+      "category": "sensor",
+      "tr": "Sıcaklık şalteri NC",
+      "en": "Temperature switch NC",
+      "tag": "B",
+      "ports": [
+        [
+          -40,
+          0
+        ],
+        [
+          40,
+          0
+        ]
+      ],
+      "kind": "switch",
+      "shape": "sensor",
+      "model": "sim",
+      "terminals": [
+        "1",
+        "2"
+      ],
+      "normal": true,
+      "mark": "T",
+      "actuator": "sensor"
+    },
+    "level": {
+      "category": "sensor",
+      "tr": "Seviye şalteri NO",
+      "en": "Level switch NO",
+      "tag": "B",
+      "ports": [
+        [
+          -40,
+          0
+        ],
+        [
+          40,
+          0
+        ]
+      ],
+      "kind": "switch",
+      "shape": "sensor",
+      "model": "sim",
+      "terminals": [
+        "1",
+        "2"
+      ],
+      "normal": false,
+      "mark": "L",
+      "actuator": "sensor"
+    },
+    "contact": {
+      "category": "contact",
+      "tr": "NO yardımcı kontak",
+      "en": "NO auxiliary contact",
+      "tag": "K",
+      "ports": [
+        [
+          -40,
+          0
+        ],
+        [
+          40,
+          0
+        ]
+      ],
+      "kind": "relay",
+      "shape": "contact",
+      "model": "sim",
+      "terminals": [
+        "13",
+        "14"
+      ],
+      "normal": false
+    },
+    "contactNC": {
+      "category": "contact",
+      "tr": "NC yardımcı kontak",
+      "en": "NC auxiliary contact",
+      "tag": "K",
+      "ports": [
+        [
+          -40,
+          0
+        ],
+        [
+          40,
+          0
+        ]
+      ],
+      "kind": "relay",
+      "shape": "contact",
+      "model": "sim",
+      "terminals": [
+        "11",
+        "12"
+      ],
+      "normal": true
+    },
+    "contactCombo": {
+      "category": "contact",
+      "tr": "NO + NC yardımcı kontak",
+      "en": "NO + NC auxiliary contact",
+      "tag": "K",
+      "ports": [
+        [
+          -40,
+          -20
+        ],
+        [
+          -40,
+          20
+        ],
+        [
+          40,
+          -20
+        ],
+        [
+          40,
+          20
+        ]
+      ],
+      "kind": "relay",
+      "shape": "contact",
+      "model": "sim",
+      "terminals": [
+        "13",
+        "11",
+        "14",
+        "12"
+      ],
+      "pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "normals": [
+        false,
+        true
+      ]
+    },
+    "contactCO": {
+      "category": "contact",
+      "tr": "Değiştirici yardımcı kontak",
+      "en": "Changeover auxiliary contact",
+      "tag": "K",
+      "ports": [
+        [
+          -40,
+          0
+        ],
+        [
+          40,
+          -20
+        ],
+        [
+          40,
+          20
+        ]
+      ],
+      "kind": "relay",
+      "shape": "changeover",
+      "model": "sim",
+      "terminals": [
+        "11",
+        "12",
+        "14"
+      ],
+      "pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "normals": [
+        true,
+        false
+      ]
+    },
+    "contact2": {
+      "category": "contact",
+      "tr": "Kontaktör 2 kutup",
+      "en": "Contactor 2 poles",
+      "tag": "K",
+      "ports": [
+        [
+          -40,
+          -20
+        ],
+        [
+          -40,
+          20
+        ],
+        [
+          40,
+          -20
+        ],
+        [
+          40,
+          20
+        ]
+      ],
+      "kind": "relay",
+      "shape": "contact",
+      "model": "sim",
+      "terminals": [
+        "1",
+        "3",
+        "2",
+        "4"
+      ],
+      "pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "normal": false,
+      "power": true
+    },
+    "contact3": {
+      "category": "contact",
+      "tr": "Kontaktör 3 kutup",
+      "en": "Contactor 3 poles",
+      "tag": "K",
+      "ports": [
+        [
+          -40,
+          -20
+        ],
+        [
+          -40,
+          0
+        ],
+        [
+          -40,
+          20
+        ],
+        [
+          40,
+          -20
+        ],
+        [
+          40,
+          0
+        ],
+        [
+          40,
+          20
+        ]
+      ],
+      "kind": "relay",
+      "shape": "contact",
+      "model": "sim",
+      "terminals": [
+        "1",
+        "3",
+        "5",
+        "2",
+        "4",
+        "6"
+      ],
+      "pairs": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "normal": false,
+      "power": true
+    },
+    "contact4": {
+      "category": "contact",
+      "tr": "Kontaktör 4 kutup",
+      "en": "Contactor 4 poles",
+      "tag": "K",
+      "ports": [
+        [
+          -40,
+          -40
+        ],
+        [
+          -40,
+          -20
+        ],
+        [
+          -40,
+          20
+        ],
+        [
+          -40,
+          40
+        ],
+        [
+          40,
+          -40
+        ],
+        [
+          40,
+          -20
+        ],
+        [
+          40,
+          20
+        ],
+        [
+          40,
+          40
+        ]
+      ],
+      "kind": "relay",
+      "shape": "contact",
+      "model": "sim",
+      "terminals": [
+        "1",
+        "3",
+        "5",
+        "7",
+        "2",
+        "4",
+        "6",
+        "8"
+      ],
+      "pairs": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          7
+        ]
+      ],
+      "normal": false,
+      "power": true
+    },
+    "timerNO": {
+      "category": "contact",
+      "tr": "Zaman rölesi NO kontağı",
+      "en": "Timer relay NO contact",
+      "tag": "KT",
+      "ports": [
+        [
+          -40,
+          0
+        ],
+        [
+          40,
+          0
+        ]
+      ],
+      "kind": "relay",
+      "shape": "contact",
+      "model": "sim",
+      "terminals": [
+        "15",
+        "18"
+      ],
+      "normal": false,
+      "timing": true
+    },
+    "timerNC": {
+      "category": "contact",
+      "tr": "Zaman rölesi NC kontağı",
+      "en": "Timer relay NC contact",
+      "tag": "KT",
+      "ports": [
+        [
+          -40,
+          0
+        ],
+        [
+          40,
+          0
+        ]
+      ],
+      "kind": "relay",
+      "shape": "contact",
+      "model": "sim",
+      "terminals": [
+        "15",
+        "16"
+      ],
+      "normal": true,
+      "timing": true
+    },
+    "coil": {
+      "category": "relay",
+      "tr": "Röle bobini",
+      "en": "Relay coil",
+      "tag": "K",
+      "ports": [
+        [
+          -40,
+          0
+        ],
+        [
+          40,
+          0
+        ]
+      ],
+      "kind": "load",
+      "shape": "coil",
+      "model": "sim",
+      "terminals": [
+        "A1",
+        "A2"
+      ],
+      "r": 120,
+      "coil": true
+    },
+    "solenoid": {
+      "category": "relay",
+      "tr": "Solenoid bobini 24 V",
+      "en": "Solenoid coil 24 V",
+      "tag": "Y",
+      "ports": [
+        [
+          -40,
+          0
+        ],
+        [
+          40,
+          0
+        ]
+      ],
+      "kind": "load",
+      "shape": "solenoid",
+      "model": "sim",
+      "terminals": [
+        "A1",
+        "A2"
+      ],
+      "r": 96,
+      "coil": true
+    },
+    "timerOn": {
+      "category": "relay",
+      "tr": "Çekmede gecikmeli (TON)",
+      "en": "On-delay timer (TON)",
+      "tag": "KT",
+      "ports": [
+        [
+          -40,
+          0
+        ],
+        [
+          40,
+          0
+        ]
+      ],
+      "kind": "load",
+      "shape": "timer",
+      "model": "sim",
+      "terminals": [
+        "A1",
+        "A2"
+      ],
+      "r": 120,
+      "coil": true,
+      "timer": "TON",
+      "delay": 2
+    },
+    "timerOff": {
+      "category": "relay",
+      "tr": "Bırakmada gecikmeli (TOF)",
+      "en": "Off-delay timer (TOF)",
+      "tag": "KT",
+      "ports": [
+        [
+          -40,
+          0
+        ],
+        [
+          40,
+          0
+        ]
+      ],
+      "kind": "load",
+      "shape": "timer",
+      "model": "sim",
+      "terminals": [
+        "A1",
+        "A2"
+      ],
+      "r": 120,
+      "coil": true,
+      "timer": "TOF",
+      "delay": 2
+    },
+    "fuse": {
+      "category": "protection",
+      "tr": "Sigorta 1P",
+      "en": "Fuse 1P",
+      "tag": "F",
+      "ports": [
+        [
+          -40,
+          0
+        ],
+        [
+          40,
+          0
+        ]
+      ],
+      "kind": "protection",
+      "shape": "fuse",
+      "model": "sim",
+      "terminals": [
+        "1",
+        "2"
+      ],
+      "rating": 1,
+      "pairs": [
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    "fuse3": {
+      "category": "protection",
+      "tr": "Sigorta 3P",
+      "en": "Fuse 3P",
+      "tag": "F",
+      "ports": [
+        [
+          -40,
+          -20
+        ],
+        [
+          -40,
+          0
+        ],
+        [
+          -40,
+          20
+        ],
+        [
+          40,
+          -20
+        ],
+        [
+          40,
+          0
+        ],
+        [
+          40,
+          20
+        ]
+      ],
+      "kind": "protection",
+      "shape": "fuse",
+      "model": "sim",
+      "terminals": [
+        "1",
+        "3",
+        "5",
+        "2",
+        "4",
+        "6"
+      ],
+      "rating": 1,
+      "pairs": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          5
+        ]
+      ]
+    },
+    "breaker": {
+      "category": "protection",
+      "tr": "Otomatik sigorta 1P",
+      "en": "Circuit breaker 1P",
+      "tag": "Q",
+      "ports": [
+        [
+          -40,
+          0
+        ],
+        [
+          40,
+          0
+        ]
+      ],
+      "kind": "protection",
+      "shape": "breaker",
+      "model": "sim",
+      "terminals": [
+        "1",
+        "2"
+      ],
+      "rating": 1,
+      "pairs": [
+        [
+          0,
+          1
+        ]
+      ],
+      "latched": true
+    },
+    "breaker2": {
+      "category": "protection",
+      "tr": "Otomatik sigorta 2P",
+      "en": "Circuit breaker 2P",
+      "tag": "Q",
+      "ports": [
+        [
+          -40,
+          -20
+        ],
+        [
+          -40,
+          20
+        ],
+        [
+          40,
+          -20
+        ],
+        [
+          40,
+          20
+        ]
+      ],
+      "kind": "protection",
+      "shape": "breaker",
+      "model": "sim",
+      "terminals": [
+        "1",
+        "3",
+        "2",
+        "4"
+      ],
+      "rating": 1,
+      "pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "latched": true
+    },
+    "breaker3": {
+      "category": "protection",
+      "tr": "Otomatik sigorta 3P",
+      "en": "Circuit breaker 3P",
+      "tag": "Q",
+      "ports": [
+        [
+          -40,
+          -20
+        ],
+        [
+          -40,
+          0
+        ],
+        [
+          -40,
+          20
+        ],
+        [
+          40,
+          -20
+        ],
+        [
+          40,
+          0
+        ],
+        [
+          40,
+          20
+        ]
+      ],
+      "kind": "protection",
+      "shape": "breaker",
+      "model": "sim",
+      "terminals": [
+        "1",
+        "3",
+        "5",
+        "2",
+        "4",
+        "6"
+      ],
+      "rating": 1,
+      "pairs": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "latched": true
+    },
+    "overload": {
+      "category": "protection",
+      "tr": "Termik röle (3P)",
+      "en": "Overload relay (3P)",
+      "tag": "F",
+      "ports": [
+        [
+          -40,
+          -20
+        ],
+        [
+          -40,
+          0
+        ],
+        [
+          -40,
+          20
+        ],
+        [
+          40,
+          -20
+        ],
+        [
+          40,
+          0
+        ],
+        [
+          40,
+          20
+        ]
+      ],
+      "kind": "protection",
+      "shape": "overload",
+      "model": "sim",
+      "terminals": [
+        "1",
+        "3",
+        "5",
+        "2",
+        "4",
+        "6"
+      ],
+      "rating": 1,
+      "pairs": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          5
+        ]
+      ]
+    },
+    "overloadNC": {
+      "category": "protection",
+      "tr": "Termik NC 95–96",
+      "en": "Overload NC 95–96",
+      "tag": "F",
+      "ports": [
+        [
+          -40,
+          0
+        ],
+        [
+          40,
+          0
+        ]
+      ],
+      "kind": "relay",
+      "shape": "contact",
+      "model": "sim",
+      "terminals": [
+        "95",
+        "96"
+      ],
+      "normal": true,
+      "protectionFeedback": true
+    },
+    "overloadNO": {
+      "category": "protection",
+      "tr": "Termik NO 97–98",
+      "en": "Overload NO 97–98",
+      "tag": "F",
+      "ports": [
+        [
+          -40,
+          0
+        ],
+        [
+          40,
+          0
+        ]
+      ],
+      "kind": "relay",
+      "shape": "contact",
+      "model": "sim",
+      "terminals": [
+        "97",
+        "98"
+      ],
+      "normal": false,
+      "protectionFeedback": true
+    },
+    "rcd": {
+      "category": "protection",
+      "tr": "Kaçak akım rölesi 2P",
+      "en": "RCD 2P",
+      "tag": "Q",
+      "ports": [
+        [
+          -40,
+          -20
+        ],
+        [
+          -40,
+          20
+        ],
+        [
+          40,
+          -20
+        ],
+        [
+          40,
+          20
+        ]
+      ],
+      "kind": "drawing",
+      "shape": "rcd",
+      "model": "drawing",
+      "terminals": [
+        "1",
+        "3",
+        "2",
+        "4"
+      ]
+    },
+    "motorProt": {
+      "category": "protection",
+      "tr": "Motor koruma şalteri 3P",
+      "en": "Motor protection switch 3P",
+      "tag": "Q",
+      "ports": [
+        [
+          -40,
+          -20
+        ],
+        [
+          -40,
+          0
+        ],
+        [
+          -40,
+          20
+        ],
+        [
+          40,
+          -20
+        ],
+        [
+          40,
+          0
+        ],
+        [
+          40,
+          20
+        ]
+      ],
+      "kind": "drawing",
+      "shape": "motorProt",
+      "model": "drawing",
+      "terminals": [
+        "1",
+        "3",
+        "5",
+        "2",
+        "4",
+        "6"
+      ]
+    },
+    "surge": {
+      "category": "protection",
+      "tr": "Parafudr",
+      "en": "Surge protective device",
+      "tag": "F",
+      "ports": [
+        [
+          -40,
+          -20
+        ],
+        [
+          -40,
+          20
+        ],
+        [
+          40,
+          -20
+        ],
+        [
+          40,
+          20
+        ]
+      ],
+      "kind": "drawing",
+      "shape": "surge",
+      "model": "drawing",
+      "terminals": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    },
+    "lamp": {
+      "category": "signal",
+      "tr": "Sinyal lambası",
+      "en": "Pilot lamp",
+      "tag": "H",
+      "ports": [
+        [
+          -40,
+          0
+        ],
+        [
+          40,
+          0
+        ]
+      ],
+      "kind": "load",
+      "shape": "lamp",
+      "model": "sim",
+      "terminals": [
+        "X1",
+        "X2"
+      ],
+      "r": 240,
+      "color": "#ffdd68"
+    },
+    "lampGreen": {
+      "category": "signal",
+      "tr": "Yeşil sinyal lambası",
+      "en": "Green pilot lamp",
+      "tag": "H",
+      "ports": [
+        [
+          -40,
+          0
+        ],
+        [
+          40,
+          0
+        ]
+      ],
+      "kind": "load",
+      "shape": "lamp",
+      "model": "sim",
+      "terminals": [
+        "X1",
+        "X2"
+      ],
+      "r": 240,
+      "color": "#86d9a3"
+    },
+    "lampRed": {
+      "category": "signal",
+      "tr": "Kırmızı sinyal lambası",
+      "en": "Red pilot lamp",
+      "tag": "H",
+      "ports": [
+        [
+          -40,
+          0
+        ],
+        [
+          40,
+          0
+        ]
+      ],
+      "kind": "load",
+      "shape": "lamp",
+      "model": "sim",
+      "terminals": [
+        "X1",
+        "X2"
+      ],
+      "r": 240,
+      "color": "#ff9c9a"
+    },
+    "buzzer": {
+      "category": "signal",
+      "tr": "Buzzer (görsel durum)",
+      "en": "Buzzer (visual status)",
+      "tag": "H",
+      "ports": [
+        [
+          -40,
+          0
+        ],
+        [
+          40,
+          0
+        ]
+      ],
+      "kind": "load",
+      "shape": "buzzer",
+      "model": "sim",
+      "terminals": [
+        "X1",
+        "X2"
+      ],
+      "r": 240
+    },
+    "resistor": {
+      "category": "passive",
+      "tr": "Direnç",
+      "en": "Resistor",
+      "tag": "R",
+      "ports": [
+        [
+          -40,
+          0
+        ],
+        [
+          40,
+          0
+        ]
+      ],
+      "kind": "load",
+      "shape": "resistor",
+      "model": "sim",
+      "terminals": [
+        "1",
+        "2"
+      ],
+      "r": 100
+    },
+    "heater": {
+      "category": "passive",
+      "tr": "Isıtıcı (direnç modeli)",
+      "en": "Heater (resistive model)",
+      "tag": "R",
+      "ports": [
+        [
+          -40,
+          0
+        ],
+        [
+          40,
+          0
+        ]
+      ],
+      "kind": "load",
+      "shape": "heater",
+      "model": "sim",
+      "terminals": [
+        "1",
+        "2"
+      ],
+      "r": 48
+    },
+    "capacitor": {
+      "category": "passive",
+      "tr": "Kondansatör",
+      "en": "Capacitor",
+      "tag": "C",
+      "ports": [
+        [
+          -40,
+          0
+        ],
+        [
+          40,
+          0
+        ]
+      ],
+      "kind": "drawing",
+      "shape": "capacitor",
+      "model": "drawing",
+      "terminals": [
+        "1",
+        "2"
+      ]
+    },
+    "inductor": {
+      "category": "passive",
+      "tr": "Endüktans",
+      "en": "Inductor",
+      "tag": "L",
+      "ports": [
+        [
+          -40,
+          0
+        ],
+        [
+          40,
+          0
+        ]
+      ],
+      "kind": "drawing",
+      "shape": "inductor",
+      "model": "drawing",
+      "terminals": [
+        "1",
+        "2"
+      ]
+    },
+    "diode": {
+      "category": "passive",
+      "tr": "Diyot",
+      "en": "Diode",
+      "tag": "D",
+      "ports": [
+        [
+          -40,
+          0
+        ],
+        [
+          40,
+          0
+        ]
+      ],
+      "kind": "drawing",
+      "shape": "diode",
+      "model": "drawing",
+      "terminals": [
+        "A",
+        "K"
+      ]
+    },
+    "led": {
+      "category": "passive",
+      "tr": "LED",
+      "en": "LED",
+      "tag": "D",
+      "ports": [
+        [
+          -40,
+          0
+        ],
+        [
+          40,
+          0
+        ]
+      ],
+      "kind": "drawing",
+      "shape": "led",
+      "model": "drawing",
+      "terminals": [
+        "A",
+        "K"
+      ]
+    },
+    "motorDC": {
+      "category": "motor",
+      "tr": "DC motor (eşdeğer direnç)",
+      "en": "DC motor (resistive equivalent)",
+      "tag": "M",
+      "ports": [
+        [
+          -40,
+          0
+        ],
+        [
+          40,
+          0
+        ]
+      ],
+      "kind": "load",
+      "shape": "motor",
+      "model": "sim",
+      "terminals": [
+        "A1",
+        "A2"
+      ],
+      "r": 48,
+      "mark": "DC"
+    },
+    "motor1": {
+      "category": "motor",
+      "tr": "Tek faz AC motor",
+      "en": "Single-phase AC motor",
+      "tag": "M",
+      "ports": [
+        [
+          -40,
+          -20
+        ],
+        [
+          -40,
+          20
+        ],
+        [
+          0,
+          40
+        ]
+      ],
+      "kind": "drawing",
+      "shape": "motorAC",
+      "model": "drawing",
+      "terminals": [
+        "U1",
+        "V1",
+        "PE"
+      ],
+      "mark": "1~"
+    },
+    "motor3": {
+      "category": "motor",
+      "tr": "Üç faz asenkron motor",
+      "en": "Three-phase induction motor",
+      "tag": "M",
+      "ports": [
+        [
+          -40,
+          -20
+        ],
+        [
+          -40,
+          0
+        ],
+        [
+          -40,
+          20
+        ],
+        [
+          0,
+          40
+        ]
+      ],
+      "kind": "drawing",
+      "shape": "motorAC",
+      "model": "drawing",
+      "terminals": [
+        "U1",
+        "V1",
+        "W1",
+        "PE"
+      ],
+      "mark": "3~"
+    },
+    "motor6": {
+      "category": "motor",
+      "tr": "Altı uçlu üç faz motor",
+      "en": "Six-terminal three-phase motor",
+      "tag": "M",
+      "ports": [
+        [
+          -40,
+          -20
+        ],
+        [
+          -40,
+          0
+        ],
+        [
+          -40,
+          20
+        ],
+        [
+          40,
+          -20
+        ],
+        [
+          40,
+          0
+        ],
+        [
+          40,
+          20
+        ]
+      ],
+      "kind": "drawing",
+      "shape": "motorAC",
+      "model": "drawing",
+      "terminals": [
+        "U1",
+        "V1",
+        "W1",
+        "U2",
+        "V2",
+        "W2"
+      ],
+      "mark": "3~"
+    },
+    "vfd": {
+      "category": "motor",
+      "tr": "Frekans konvertörü",
+      "en": "Variable frequency drive",
+      "tag": "G",
+      "ports": [
+        [
+          -40,
+          -20
+        ],
+        [
+          -40,
+          0
+        ],
+        [
+          -40,
+          20
+        ],
+        [
+          40,
+          -20
+        ],
+        [
+          40,
+          0
+        ],
+        [
+          40,
+          20
+        ]
+      ],
+      "kind": "drawing",
+      "shape": "vfd",
+      "model": "drawing",
+      "terminals": [
+        "L1",
+        "L2",
+        "L3",
+        "U",
+        "V",
+        "W"
+      ]
+    },
+    "voltmeter": {
+      "category": "instrument",
+      "tr": "Voltmetre (DC)",
+      "en": "Voltmeter (DC)",
+      "tag": "V",
+      "ports": [
+        [
+          -40,
+          0
+        ],
+        [
+          40,
+          0
+        ]
+      ],
+      "kind": "load",
+      "shape": "meter",
+      "model": "sim",
+      "terminals": [
+        "+",
+        "−"
+      ],
+      "r": 10000000,
+      "mark": "V"
+    },
+    "ammeter": {
+      "category": "instrument",
+      "tr": "Ampermetre (DC)",
+      "en": "Ammeter (DC)",
+      "tag": "A",
+      "ports": [
+        [
+          -40,
+          0
+        ],
+        [
+          40,
+          0
+        ]
+      ],
+      "kind": "ammeter",
+      "shape": "meter",
+      "model": "sim",
+      "terminals": [
+        "+",
+        "−"
+      ],
+      "r": 0.03,
+      "mark": "A"
+    },
+    "terminal": {
+      "category": "connection",
+      "tr": "Klemens",
+      "en": "Terminal",
+      "tag": "X",
+      "ports": [
+        [
+          -40,
+          0
+        ],
+        [
+          40,
+          0
+        ]
+      ],
+      "kind": "conductor",
+      "shape": "terminal",
+      "model": "sim",
+      "terminals": [
+        "1",
+        "2"
+      ]
+    },
+    "terminal2": {
+      "category": "connection",
+      "tr": "İki kutuplu klemens",
+      "en": "Two-pole terminal",
+      "tag": "X",
+      "ports": [
+        [
+          -40,
+          -20
+        ],
+        [
+          -40,
+          20
+        ],
+        [
+          40,
+          -20
+        ],
+        [
+          40,
+          20
+        ]
+      ],
+      "kind": "conductor",
+      "shape": "terminal",
+      "model": "sim",
+      "terminals": [
+        "1",
+        "3",
+        "2",
+        "4"
+      ],
+      "pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ]
+    },
+    "junction": {
+      "category": "connection",
+      "tr": "Bağlantı noktası",
+      "en": "Junction",
+      "tag": "",
+      "ports": [
+        [
+          0,
+          0
+        ]
+      ],
+      "kind": "junction",
+      "shape": "junction",
+      "model": "sim",
+      "terminals": [
+        "•"
+      ]
+    },
+    "inductiveNO": {
+      "category": "sensor",
+      "tr": "Endüktif NO (2 uç)",
+      "en": "Inductive NO (2 terminals)",
+      "tag": "B",
+      "ports": [
+        [
+          -40,
+          0
+        ],
+        [
+          40,
+          0
+        ]
+      ],
+      "kind": "switch",
+      "shape": "sensor",
+      "model": "sim",
+      "terminals": [
+        "1",
+        "2"
+      ],
+      "normal": false,
+      "actuator": "sensor",
+      "sense": "inductive",
+      "sensorCode": "I",
+      "output": "ideal2",
+      "laser": false,
+      "note": "Ideal manually actuated switch; no sensing-field or leakage model."
+    },
+    "inductivePNPNO": {
+      "category": "sensor",
+      "tr": "Endüktif PNP NO",
+      "en": "Inductive PNP NO",
+      "tag": "B",
+      "ports": [
+        [
+          -40,
+          -20
+        ],
+        [
+          -40,
+          20
+        ],
+        [
+          40,
+          0
+        ]
+      ],
+      "kind": "sensor3",
+      "shape": "sensor3",
+      "model": "sim",
+      "terminals": [
+        "1 / L+",
+        "3 / L−",
+        "4 / Q"
+      ],
+      "normal": false,
+      "actuator": "sensor",
+      "sense": "inductive",
+      "sensorCode": "I",
+      "output": "PNP",
+      "laser": false,
+      "note": "Ideal 24 V switching output; no leakage, voltage drop or sensor field model. Verify actual connector pinout."
+    },
+    "inductiveNPNNO": {
+      "category": "sensor",
+      "tr": "Endüktif NPN NO",
+      "en": "Inductive NPN NO",
+      "tag": "B",
+      "ports": [
+        [
+          -40,
+          -20
+        ],
+        [
+          -40,
+          20
+        ],
+        [
+          40,
+          0
+        ]
+      ],
+      "kind": "sensor3",
+      "shape": "sensor3",
+      "model": "sim",
+      "terminals": [
+        "1 / L+",
+        "3 / L−",
+        "4 / Q"
+      ],
+      "normal": false,
+      "actuator": "sensor",
+      "sense": "inductive",
+      "sensorCode": "I",
+      "output": "NPN",
+      "laser": false,
+      "note": "Ideal 24 V switching output; no leakage, voltage drop or sensor field model. Verify actual connector pinout."
+    },
+    "inductiveNC": {
+      "category": "sensor",
+      "tr": "Endüktif NC (2 uç)",
+      "en": "Inductive NC (2 terminals)",
+      "tag": "B",
+      "ports": [
+        [
+          -40,
+          0
+        ],
+        [
+          40,
+          0
+        ]
+      ],
+      "kind": "switch",
+      "shape": "sensor",
+      "model": "sim",
+      "terminals": [
+        "1",
+        "2"
+      ],
+      "normal": true,
+      "actuator": "sensor",
+      "sense": "inductive",
+      "sensorCode": "I",
+      "output": "ideal2",
+      "laser": false,
+      "note": "Ideal manually actuated switch; no sensing-field or leakage model."
+    },
+    "inductivePNPNC": {
+      "category": "sensor",
+      "tr": "Endüktif PNP NC",
+      "en": "Inductive PNP NC",
+      "tag": "B",
+      "ports": [
+        [
+          -40,
+          -20
+        ],
+        [
+          -40,
+          20
+        ],
+        [
+          40,
+          0
+        ]
+      ],
+      "kind": "sensor3",
+      "shape": "sensor3",
+      "model": "sim",
+      "terminals": [
+        "1 / L+",
+        "3 / L−",
+        "2 / Q"
+      ],
+      "normal": true,
+      "actuator": "sensor",
+      "sense": "inductive",
+      "sensorCode": "I",
+      "output": "PNP",
+      "laser": false,
+      "note": "Ideal 24 V switching output; no leakage, voltage drop or sensor field model. Verify actual connector pinout."
+    },
+    "inductiveNPNNC": {
+      "category": "sensor",
+      "tr": "Endüktif NPN NC",
+      "en": "Inductive NPN NC",
+      "tag": "B",
+      "ports": [
+        [
+          -40,
+          -20
+        ],
+        [
+          -40,
+          20
+        ],
+        [
+          40,
+          0
+        ]
+      ],
+      "kind": "sensor3",
+      "shape": "sensor3",
+      "model": "sim",
+      "terminals": [
+        "1 / L+",
+        "3 / L−",
+        "2 / Q"
+      ],
+      "normal": true,
+      "actuator": "sensor",
+      "sense": "inductive",
+      "sensorCode": "I",
+      "output": "NPN",
+      "laser": false,
+      "note": "Ideal 24 V switching output; no leakage, voltage drop or sensor field model. Verify actual connector pinout."
+    },
+    "capacitiveNO": {
+      "category": "sensor",
+      "tr": "Kapasitif NO (2 uç)",
+      "en": "Capacitive NO (2 terminals)",
+      "tag": "B",
+      "ports": [
+        [
+          -40,
+          0
+        ],
+        [
+          40,
+          0
+        ]
+      ],
+      "kind": "switch",
+      "shape": "sensor",
+      "model": "sim",
+      "terminals": [
+        "1",
+        "2"
+      ],
+      "normal": false,
+      "actuator": "sensor",
+      "sense": "capacitive",
+      "sensorCode": "C",
+      "output": "ideal2",
+      "laser": false,
+      "note": "Ideal manually actuated switch; no sensing-field or leakage model."
+    },
+    "capacitivePNPNO": {
+      "category": "sensor",
+      "tr": "Kapasitif PNP NO",
+      "en": "Capacitive PNP NO",
+      "tag": "B",
+      "ports": [
+        [
+          -40,
+          -20
+        ],
+        [
+          -40,
+          20
+        ],
+        [
+          40,
+          0
+        ]
+      ],
+      "kind": "sensor3",
+      "shape": "sensor3",
+      "model": "sim",
+      "terminals": [
+        "1 / L+",
+        "3 / L−",
+        "4 / Q"
+      ],
+      "normal": false,
+      "actuator": "sensor",
+      "sense": "capacitive",
+      "sensorCode": "C",
+      "output": "PNP",
+      "laser": false,
+      "note": "Ideal 24 V switching output; no leakage, voltage drop or sensor field model. Verify actual connector pinout."
+    },
+    "capacitiveNPNNO": {
+      "category": "sensor",
+      "tr": "Kapasitif NPN NO",
+      "en": "Capacitive NPN NO",
+      "tag": "B",
+      "ports": [
+        [
+          -40,
+          -20
+        ],
+        [
+          -40,
+          20
+        ],
+        [
+          40,
+          0
+        ]
+      ],
+      "kind": "sensor3",
+      "shape": "sensor3",
+      "model": "sim",
+      "terminals": [
+        "1 / L+",
+        "3 / L−",
+        "4 / Q"
+      ],
+      "normal": false,
+      "actuator": "sensor",
+      "sense": "capacitive",
+      "sensorCode": "C",
+      "output": "NPN",
+      "laser": false,
+      "note": "Ideal 24 V switching output; no leakage, voltage drop or sensor field model. Verify actual connector pinout."
+    },
+    "capacitiveNC": {
+      "category": "sensor",
+      "tr": "Kapasitif NC (2 uç)",
+      "en": "Capacitive NC (2 terminals)",
+      "tag": "B",
+      "ports": [
+        [
+          -40,
+          0
+        ],
+        [
+          40,
+          0
+        ]
+      ],
+      "kind": "switch",
+      "shape": "sensor",
+      "model": "sim",
+      "terminals": [
+        "1",
+        "2"
+      ],
+      "normal": true,
+      "actuator": "sensor",
+      "sense": "capacitive",
+      "sensorCode": "C",
+      "output": "ideal2",
+      "laser": false,
+      "note": "Ideal manually actuated switch; no sensing-field or leakage model."
+    },
+    "capacitivePNPNC": {
+      "category": "sensor",
+      "tr": "Kapasitif PNP NC",
+      "en": "Capacitive PNP NC",
+      "tag": "B",
+      "ports": [
+        [
+          -40,
+          -20
+        ],
+        [
+          -40,
+          20
+        ],
+        [
+          40,
+          0
+        ]
+      ],
+      "kind": "sensor3",
+      "shape": "sensor3",
+      "model": "sim",
+      "terminals": [
+        "1 / L+",
+        "3 / L−",
+        "2 / Q"
+      ],
+      "normal": true,
+      "actuator": "sensor",
+      "sense": "capacitive",
+      "sensorCode": "C",
+      "output": "PNP",
+      "laser": false,
+      "note": "Ideal 24 V switching output; no leakage, voltage drop or sensor field model. Verify actual connector pinout."
+    },
+    "capacitiveNPNNC": {
+      "category": "sensor",
+      "tr": "Kapasitif NPN NC",
+      "en": "Capacitive NPN NC",
+      "tag": "B",
+      "ports": [
+        [
+          -40,
+          -20
+        ],
+        [
+          -40,
+          20
+        ],
+        [
+          40,
+          0
+        ]
+      ],
+      "kind": "sensor3",
+      "shape": "sensor3",
+      "model": "sim",
+      "terminals": [
+        "1 / L+",
+        "3 / L−",
+        "2 / Q"
+      ],
+      "normal": true,
+      "actuator": "sensor",
+      "sense": "capacitive",
+      "sensorCode": "C",
+      "output": "NPN",
+      "laser": false,
+      "note": "Ideal 24 V switching output; no leakage, voltage drop or sensor field model. Verify actual connector pinout."
+    },
+    "magneticNO": {
+      "category": "sensor",
+      "tr": "Manyetik (elektronik) NO (2 uç)",
+      "en": "Magnetic (solid state) NO (2 terminals)",
+      "tag": "B",
+      "ports": [
+        [
+          -40,
+          0
+        ],
+        [
+          40,
+          0
+        ]
+      ],
+      "kind": "switch",
+      "shape": "sensor",
+      "model": "sim",
+      "terminals": [
+        "1",
+        "2"
+      ],
+      "normal": false,
+      "actuator": "sensor",
+      "sense": "magnetic",
+      "sensorCode": "M",
+      "output": "ideal2",
+      "laser": false,
+      "note": "Ideal manually actuated switch; no sensing-field or leakage model."
+    },
+    "magneticPNPNO": {
+      "category": "sensor",
+      "tr": "Manyetik (elektronik) PNP NO",
+      "en": "Magnetic (solid state) PNP NO",
+      "tag": "B",
+      "ports": [
+        [
+          -40,
+          -20
+        ],
+        [
+          -40,
+          20
+        ],
+        [
+          40,
+          0
+        ]
+      ],
+      "kind": "sensor3",
+      "shape": "sensor3",
+      "model": "sim",
+      "terminals": [
+        "1 / L+",
+        "3 / L−",
+        "4 / Q"
+      ],
+      "normal": false,
+      "actuator": "sensor",
+      "sense": "magnetic",
+      "sensorCode": "M",
+      "output": "PNP",
+      "laser": false,
+      "note": "Ideal 24 V switching output; no leakage, voltage drop or sensor field model. Verify actual connector pinout."
+    },
+    "magneticNPNNO": {
+      "category": "sensor",
+      "tr": "Manyetik (elektronik) NPN NO",
+      "en": "Magnetic (solid state) NPN NO",
+      "tag": "B",
+      "ports": [
+        [
+          -40,
+          -20
+        ],
+        [
+          -40,
+          20
+        ],
+        [
+          40,
+          0
+        ]
+      ],
+      "kind": "sensor3",
+      "shape": "sensor3",
+      "model": "sim",
+      "terminals": [
+        "1 / L+",
+        "3 / L−",
+        "4 / Q"
+      ],
+      "normal": false,
+      "actuator": "sensor",
+      "sense": "magnetic",
+      "sensorCode": "M",
+      "output": "NPN",
+      "laser": false,
+      "note": "Ideal 24 V switching output; no leakage, voltage drop or sensor field model. Verify actual connector pinout."
+    },
+    "magneticNC": {
+      "category": "sensor",
+      "tr": "Manyetik (elektronik) NC (2 uç)",
+      "en": "Magnetic (solid state) NC (2 terminals)",
+      "tag": "B",
+      "ports": [
+        [
+          -40,
+          0
+        ],
+        [
+          40,
+          0
+        ]
+      ],
+      "kind": "switch",
+      "shape": "sensor",
+      "model": "sim",
+      "terminals": [
+        "1",
+        "2"
+      ],
+      "normal": true,
+      "actuator": "sensor",
+      "sense": "magnetic",
+      "sensorCode": "M",
+      "output": "ideal2",
+      "laser": false,
+      "note": "Ideal manually actuated switch; no sensing-field or leakage model."
+    },
+    "magneticPNPNC": {
+      "category": "sensor",
+      "tr": "Manyetik (elektronik) PNP NC",
+      "en": "Magnetic (solid state) PNP NC",
+      "tag": "B",
+      "ports": [
+        [
+          -40,
+          -20
+        ],
+        [
+          -40,
+          20
+        ],
+        [
+          40,
+          0
+        ]
+      ],
+      "kind": "sensor3",
+      "shape": "sensor3",
+      "model": "sim",
+      "terminals": [
+        "1 / L+",
+        "3 / L−",
+        "2 / Q"
+      ],
+      "normal": true,
+      "actuator": "sensor",
+      "sense": "magnetic",
+      "sensorCode": "M",
+      "output": "PNP",
+      "laser": false,
+      "note": "Ideal 24 V switching output; no leakage, voltage drop or sensor field model. Verify actual connector pinout."
+    },
+    "magneticNPNNC": {
+      "category": "sensor",
+      "tr": "Manyetik (elektronik) NPN NC",
+      "en": "Magnetic (solid state) NPN NC",
+      "tag": "B",
+      "ports": [
+        [
+          -40,
+          -20
+        ],
+        [
+          -40,
+          20
+        ],
+        [
+          40,
+          0
+        ]
+      ],
+      "kind": "sensor3",
+      "shape": "sensor3",
+      "model": "sim",
+      "terminals": [
+        "1 / L+",
+        "3 / L−",
+        "2 / Q"
+      ],
+      "normal": true,
+      "actuator": "sensor",
+      "sense": "magnetic",
+      "sensorCode": "M",
+      "output": "NPN",
+      "laser": false,
+      "note": "Ideal 24 V switching output; no leakage, voltage drop or sensor field model. Verify actual connector pinout."
+    },
+    "reedNO": {
+      "category": "sensor",
+      "tr": "Manyetik reed NO (2 uç)",
+      "en": "Magnetic reed NO (2 terminals)",
+      "tag": "B",
+      "ports": [
+        [
+          -40,
+          0
+        ],
+        [
+          40,
+          0
+        ]
+      ],
+      "kind": "switch",
+      "shape": "sensor",
+      "model": "sim",
+      "terminals": [
+        "1",
+        "2"
+      ],
+      "normal": false,
+      "actuator": "sensor",
+      "sense": "reed",
+      "sensorCode": "M",
+      "output": "ideal2",
+      "laser": false,
+      "note": "Ideal manually actuated switch; no sensing-field or leakage model."
+    },
+    "reedNC": {
+      "category": "sensor",
+      "tr": "Manyetik reed NC (2 uç)",
+      "en": "Magnetic reed NC (2 terminals)",
+      "tag": "B",
+      "ports": [
+        [
+          -40,
+          0
+        ],
+        [
+          40,
+          0
+        ]
+      ],
+      "kind": "switch",
+      "shape": "sensor",
+      "model": "sim",
+      "terminals": [
+        "1",
+        "2"
+      ],
+      "normal": true,
+      "actuator": "sensor",
+      "sense": "reed",
+      "sensorCode": "M",
+      "output": "ideal2",
+      "laser": false,
+      "note": "Ideal manually actuated switch; no sensing-field or leakage model."
+    },
+    "photoDiffuseNO": {
+      "category": "sensor",
+      "tr": "Optik cisimden yansımalı NO (2 uç)",
+      "en": "Photoelectric diffuse NO (2 terminals)",
+      "tag": "B",
+      "ports": [
+        [
+          -40,
+          0
+        ],
+        [
+          40,
+          0
+        ]
+      ],
+      "kind": "switch",
+      "shape": "sensor",
+      "model": "sim",
+      "terminals": [
+        "1",
+        "2"
+      ],
+      "normal": false,
+      "actuator": "sensor",
+      "sense": "photoDiffuse",
+      "sensorCode": "D",
+      "output": "ideal2",
+      "laser": false,
+      "note": "Ideal manually actuated switch; no sensing-field or leakage model."
+    },
+    "photoDiffusePNPNO": {
+      "category": "sensor",
+      "tr": "Optik cisimden yansımalı PNP NO",
+      "en": "Photoelectric diffuse PNP NO",
+      "tag": "B",
+      "ports": [
+        [
+          -40,
+          -20
+        ],
+        [
+          -40,
+          20
+        ],
+        [
+          40,
+          0
+        ]
+      ],
+      "kind": "sensor3",
+      "shape": "sensor3",
+      "model": "sim",
+      "terminals": [
+        "1 / L+",
+        "3 / L−",
+        "4 / Q"
+      ],
+      "normal": false,
+      "actuator": "sensor",
+      "sense": "photoDiffuse",
+      "sensorCode": "D",
+      "output": "PNP",
+      "laser": false,
+      "note": "Ideal 24 V switching output; no leakage, voltage drop or sensor field model. Verify actual connector pinout."
+    },
+    "photoDiffuseNPNNO": {
+      "category": "sensor",
+      "tr": "Optik cisimden yansımalı NPN NO",
+      "en": "Photoelectric diffuse NPN NO",
+      "tag": "B",
+      "ports": [
+        [
+          -40,
+          -20
+        ],
+        [
+          -40,
+          20
+        ],
+        [
+          40,
+          0
+        ]
+      ],
+      "kind": "sensor3",
+      "shape": "sensor3",
+      "model": "sim",
+      "terminals": [
+        "1 / L+",
+        "3 / L−",
+        "4 / Q"
+      ],
+      "normal": false,
+      "actuator": "sensor",
+      "sense": "photoDiffuse",
+      "sensorCode": "D",
+      "output": "NPN",
+      "laser": false,
+      "note": "Ideal 24 V switching output; no leakage, voltage drop or sensor field model. Verify actual connector pinout."
+    },
+    "photoDiffuseNC": {
+      "category": "sensor",
+      "tr": "Optik cisimden yansımalı NC (2 uç)",
+      "en": "Photoelectric diffuse NC (2 terminals)",
+      "tag": "B",
+      "ports": [
+        [
+          -40,
+          0
+        ],
+        [
+          40,
+          0
+        ]
+      ],
+      "kind": "switch",
+      "shape": "sensor",
+      "model": "sim",
+      "terminals": [
+        "1",
+        "2"
+      ],
+      "normal": true,
+      "actuator": "sensor",
+      "sense": "photoDiffuse",
+      "sensorCode": "D",
+      "output": "ideal2",
+      "laser": false,
+      "note": "Ideal manually actuated switch; no sensing-field or leakage model."
+    },
+    "photoDiffusePNPNC": {
+      "category": "sensor",
+      "tr": "Optik cisimden yansımalı PNP NC",
+      "en": "Photoelectric diffuse PNP NC",
+      "tag": "B",
+      "ports": [
+        [
+          -40,
+          -20
+        ],
+        [
+          -40,
+          20
+        ],
+        [
+          40,
+          0
+        ]
+      ],
+      "kind": "sensor3",
+      "shape": "sensor3",
+      "model": "sim",
+      "terminals": [
+        "1 / L+",
+        "3 / L−",
+        "2 / Q"
+      ],
+      "normal": true,
+      "actuator": "sensor",
+      "sense": "photoDiffuse",
+      "sensorCode": "D",
+      "output": "PNP",
+      "laser": false,
+      "note": "Ideal 24 V switching output; no leakage, voltage drop or sensor field model. Verify actual connector pinout."
+    },
+    "photoDiffuseNPNNC": {
+      "category": "sensor",
+      "tr": "Optik cisimden yansımalı NPN NC",
+      "en": "Photoelectric diffuse NPN NC",
+      "tag": "B",
+      "ports": [
+        [
+          -40,
+          -20
+        ],
+        [
+          -40,
+          20
+        ],
+        [
+          40,
+          0
+        ]
+      ],
+      "kind": "sensor3",
+      "shape": "sensor3",
+      "model": "sim",
+      "terminals": [
+        "1 / L+",
+        "3 / L−",
+        "2 / Q"
+      ],
+      "normal": true,
+      "actuator": "sensor",
+      "sense": "photoDiffuse",
+      "sensorCode": "D",
+      "output": "NPN",
+      "laser": false,
+      "note": "Ideal 24 V switching output; no leakage, voltage drop or sensor field model. Verify actual connector pinout."
+    },
+    "photoRetroNO": {
+      "category": "sensor",
+      "tr": "Optik reflektörlü NO (2 uç)",
+      "en": "Photoelectric retro-reflective NO (2 terminals)",
+      "tag": "B",
+      "ports": [
+        [
+          -40,
+          0
+        ],
+        [
+          40,
+          0
+        ]
+      ],
+      "kind": "switch",
+      "shape": "sensor",
+      "model": "sim",
+      "terminals": [
+        "1",
+        "2"
+      ],
+      "normal": false,
+      "actuator": "sensor",
+      "sense": "photoRetro",
+      "sensorCode": "R",
+      "output": "ideal2",
+      "laser": false,
+      "note": "Ideal manually actuated switch; no sensing-field or leakage model."
+    },
+    "photoRetroPNPNO": {
+      "category": "sensor",
+      "tr": "Optik reflektörlü PNP NO",
+      "en": "Photoelectric retro-reflective PNP NO",
+      "tag": "B",
+      "ports": [
+        [
+          -40,
+          -20
+        ],
+        [
+          -40,
+          20
+        ],
+        [
+          40,
+          0
+        ]
+      ],
+      "kind": "sensor3",
+      "shape": "sensor3",
+      "model": "sim",
+      "terminals": [
+        "1 / L+",
+        "3 / L−",
+        "4 / Q"
+      ],
+      "normal": false,
+      "actuator": "sensor",
+      "sense": "photoRetro",
+      "sensorCode": "R",
+      "output": "PNP",
+      "laser": false,
+      "note": "Ideal 24 V switching output; no leakage, voltage drop or sensor field model. Verify actual connector pinout."
+    },
+    "photoRetroNPNNO": {
+      "category": "sensor",
+      "tr": "Optik reflektörlü NPN NO",
+      "en": "Photoelectric retro-reflective NPN NO",
+      "tag": "B",
+      "ports": [
+        [
+          -40,
+          -20
+        ],
+        [
+          -40,
+          20
+        ],
+        [
+          40,
+          0
+        ]
+      ],
+      "kind": "sensor3",
+      "shape": "sensor3",
+      "model": "sim",
+      "terminals": [
+        "1 / L+",
+        "3 / L−",
+        "4 / Q"
+      ],
+      "normal": false,
+      "actuator": "sensor",
+      "sense": "photoRetro",
+      "sensorCode": "R",
+      "output": "NPN",
+      "laser": false,
+      "note": "Ideal 24 V switching output; no leakage, voltage drop or sensor field model. Verify actual connector pinout."
+    },
+    "photoRetroNC": {
+      "category": "sensor",
+      "tr": "Optik reflektörlü NC (2 uç)",
+      "en": "Photoelectric retro-reflective NC (2 terminals)",
+      "tag": "B",
+      "ports": [
+        [
+          -40,
+          0
+        ],
+        [
+          40,
+          0
+        ]
+      ],
+      "kind": "switch",
+      "shape": "sensor",
+      "model": "sim",
+      "terminals": [
+        "1",
+        "2"
+      ],
+      "normal": true,
+      "actuator": "sensor",
+      "sense": "photoRetro",
+      "sensorCode": "R",
+      "output": "ideal2",
+      "laser": false,
+      "note": "Ideal manually actuated switch; no sensing-field or leakage model."
+    },
+    "photoRetroPNPNC": {
+      "category": "sensor",
+      "tr": "Optik reflektörlü PNP NC",
+      "en": "Photoelectric retro-reflective PNP NC",
+      "tag": "B",
+      "ports": [
+        [
+          -40,
+          -20
+        ],
+        [
+          -40,
+          20
+        ],
+        [
+          40,
+          0
+        ]
+      ],
+      "kind": "sensor3",
+      "shape": "sensor3",
+      "model": "sim",
+      "terminals": [
+        "1 / L+",
+        "3 / L−",
+        "2 / Q"
+      ],
+      "normal": true,
+      "actuator": "sensor",
+      "sense": "photoRetro",
+      "sensorCode": "R",
+      "output": "PNP",
+      "laser": false,
+      "note": "Ideal 24 V switching output; no leakage, voltage drop or sensor field model. Verify actual connector pinout."
+    },
+    "photoRetroNPNNC": {
+      "category": "sensor",
+      "tr": "Optik reflektörlü NPN NC",
+      "en": "Photoelectric retro-reflective NPN NC",
+      "tag": "B",
+      "ports": [
+        [
+          -40,
+          -20
+        ],
+        [
+          -40,
+          20
+        ],
+        [
+          40,
+          0
+        ]
+      ],
+      "kind": "sensor3",
+      "shape": "sensor3",
+      "model": "sim",
+      "terminals": [
+        "1 / L+",
+        "3 / L−",
+        "2 / Q"
+      ],
+      "normal": true,
+      "actuator": "sensor",
+      "sense": "photoRetro",
+      "sensorCode": "R",
+      "output": "NPN",
+      "laser": false,
+      "note": "Ideal 24 V switching output; no leakage, voltage drop or sensor field model. Verify actual connector pinout."
+    },
+    "photoBeamNO": {
+      "category": "sensor",
+      "tr": "Optik karşılıklı NO (2 uç)",
+      "en": "Photoelectric through-beam NO (2 terminals)",
+      "tag": "B",
+      "ports": [
+        [
+          -40,
+          0
+        ],
+        [
+          40,
+          0
+        ]
+      ],
+      "kind": "switch",
+      "shape": "sensor",
+      "model": "sim",
+      "terminals": [
+        "1",
+        "2"
+      ],
+      "normal": false,
+      "actuator": "sensor",
+      "sense": "photoBeam",
+      "sensorCode": "T",
+      "output": "ideal2",
+      "laser": false,
+      "note": "Ideal manually actuated switch; no sensing-field or leakage model."
+    },
+    "photoBeamPNPNO": {
+      "category": "sensor",
+      "tr": "Optik karşılıklı PNP NO",
+      "en": "Photoelectric through-beam PNP NO",
+      "tag": "B",
+      "ports": [
+        [
+          -40,
+          -20
+        ],
+        [
+          -40,
+          20
+        ],
+        [
+          40,
+          0
+        ]
+      ],
+      "kind": "sensor3",
+      "shape": "sensor3",
+      "model": "sim",
+      "terminals": [
+        "1 / L+",
+        "3 / L−",
+        "4 / Q"
+      ],
+      "normal": false,
+      "actuator": "sensor",
+      "sense": "photoBeam",
+      "sensorCode": "T",
+      "output": "PNP",
+      "laser": false,
+      "note": "Ideal 24 V switching output; no leakage, voltage drop or sensor field model. Verify actual connector pinout."
+    },
+    "photoBeamNPNNO": {
+      "category": "sensor",
+      "tr": "Optik karşılıklı NPN NO",
+      "en": "Photoelectric through-beam NPN NO",
+      "tag": "B",
+      "ports": [
+        [
+          -40,
+          -20
+        ],
+        [
+          -40,
+          20
+        ],
+        [
+          40,
+          0
+        ]
+      ],
+      "kind": "sensor3",
+      "shape": "sensor3",
+      "model": "sim",
+      "terminals": [
+        "1 / L+",
+        "3 / L−",
+        "4 / Q"
+      ],
+      "normal": false,
+      "actuator": "sensor",
+      "sense": "photoBeam",
+      "sensorCode": "T",
+      "output": "NPN",
+      "laser": false,
+      "note": "Ideal 24 V switching output; no leakage, voltage drop or sensor field model. Verify actual connector pinout."
+    },
+    "photoBeamNC": {
+      "category": "sensor",
+      "tr": "Optik karşılıklı NC (2 uç)",
+      "en": "Photoelectric through-beam NC (2 terminals)",
+      "tag": "B",
+      "ports": [
+        [
+          -40,
+          0
+        ],
+        [
+          40,
+          0
+        ]
+      ],
+      "kind": "switch",
+      "shape": "sensor",
+      "model": "sim",
+      "terminals": [
+        "1",
+        "2"
+      ],
+      "normal": true,
+      "actuator": "sensor",
+      "sense": "photoBeam",
+      "sensorCode": "T",
+      "output": "ideal2",
+      "laser": false,
+      "note": "Ideal manually actuated switch; no sensing-field or leakage model."
+    },
+    "photoBeamPNPNC": {
+      "category": "sensor",
+      "tr": "Optik karşılıklı PNP NC",
+      "en": "Photoelectric through-beam PNP NC",
+      "tag": "B",
+      "ports": [
+        [
+          -40,
+          -20
+        ],
+        [
+          -40,
+          20
+        ],
+        [
+          40,
+          0
+        ]
+      ],
+      "kind": "sensor3",
+      "shape": "sensor3",
+      "model": "sim",
+      "terminals": [
+        "1 / L+",
+        "3 / L−",
+        "2 / Q"
+      ],
+      "normal": true,
+      "actuator": "sensor",
+      "sense": "photoBeam",
+      "sensorCode": "T",
+      "output": "PNP",
+      "laser": false,
+      "note": "Ideal 24 V switching output; no leakage, voltage drop or sensor field model. Verify actual connector pinout."
+    },
+    "photoBeamNPNNC": {
+      "category": "sensor",
+      "tr": "Optik karşılıklı NPN NC",
+      "en": "Photoelectric through-beam NPN NC",
+      "tag": "B",
+      "ports": [
+        [
+          -40,
+          -20
+        ],
+        [
+          -40,
+          20
+        ],
+        [
+          40,
+          0
+        ]
+      ],
+      "kind": "sensor3",
+      "shape": "sensor3",
+      "model": "sim",
+      "terminals": [
+        "1 / L+",
+        "3 / L−",
+        "2 / Q"
+      ],
+      "normal": true,
+      "actuator": "sensor",
+      "sense": "photoBeam",
+      "sensorCode": "T",
+      "output": "NPN",
+      "laser": false,
+      "note": "Ideal 24 V switching output; no leakage, voltage drop or sensor field model. Verify actual connector pinout."
+    },
+    "laserDiffuseNO": {
+      "category": "sensor",
+      "tr": "Lazer cisimden yansımalı NO (2 uç)",
+      "en": "Laser diffuse NO (2 terminals)",
+      "tag": "B",
+      "ports": [
+        [
+          -40,
+          0
+        ],
+        [
+          40,
+          0
+        ]
+      ],
+      "kind": "switch",
+      "shape": "sensor",
+      "model": "sim",
+      "terminals": [
+        "1",
+        "2"
+      ],
+      "normal": false,
+      "actuator": "sensor",
+      "sense": "laserDiffuse",
+      "sensorCode": "D",
+      "output": "ideal2",
+      "laser": true,
+      "note": "Ideal manually actuated switch; no sensing-field or leakage model."
+    },
+    "laserDiffusePNPNO": {
+      "category": "sensor",
+      "tr": "Lazer cisimden yansımalı PNP NO",
+      "en": "Laser diffuse PNP NO",
+      "tag": "B",
+      "ports": [
+        [
+          -40,
+          -20
+        ],
+        [
+          -40,
+          20
+        ],
+        [
+          40,
+          0
+        ]
+      ],
+      "kind": "sensor3",
+      "shape": "sensor3",
+      "model": "sim",
+      "terminals": [
+        "1 / L+",
+        "3 / L−",
+        "4 / Q"
+      ],
+      "normal": false,
+      "actuator": "sensor",
+      "sense": "laserDiffuse",
+      "sensorCode": "D",
+      "output": "PNP",
+      "laser": true,
+      "note": "Ideal 24 V switching output; no leakage, voltage drop or sensor field model. Verify actual connector pinout."
+    },
+    "laserDiffuseNPNNO": {
+      "category": "sensor",
+      "tr": "Lazer cisimden yansımalı NPN NO",
+      "en": "Laser diffuse NPN NO",
+      "tag": "B",
+      "ports": [
+        [
+          -40,
+          -20
+        ],
+        [
+          -40,
+          20
+        ],
+        [
+          40,
+          0
+        ]
+      ],
+      "kind": "sensor3",
+      "shape": "sensor3",
+      "model": "sim",
+      "terminals": [
+        "1 / L+",
+        "3 / L−",
+        "4 / Q"
+      ],
+      "normal": false,
+      "actuator": "sensor",
+      "sense": "laserDiffuse",
+      "sensorCode": "D",
+      "output": "NPN",
+      "laser": true,
+      "note": "Ideal 24 V switching output; no leakage, voltage drop or sensor field model. Verify actual connector pinout."
+    },
+    "laserDiffuseNC": {
+      "category": "sensor",
+      "tr": "Lazer cisimden yansımalı NC (2 uç)",
+      "en": "Laser diffuse NC (2 terminals)",
+      "tag": "B",
+      "ports": [
+        [
+          -40,
+          0
+        ],
+        [
+          40,
+          0
+        ]
+      ],
+      "kind": "switch",
+      "shape": "sensor",
+      "model": "sim",
+      "terminals": [
+        "1",
+        "2"
+      ],
+      "normal": true,
+      "actuator": "sensor",
+      "sense": "laserDiffuse",
+      "sensorCode": "D",
+      "output": "ideal2",
+      "laser": true,
+      "note": "Ideal manually actuated switch; no sensing-field or leakage model."
+    },
+    "laserDiffusePNPNC": {
+      "category": "sensor",
+      "tr": "Lazer cisimden yansımalı PNP NC",
+      "en": "Laser diffuse PNP NC",
+      "tag": "B",
+      "ports": [
+        [
+          -40,
+          -20
+        ],
+        [
+          -40,
+          20
+        ],
+        [
+          40,
+          0
+        ]
+      ],
+      "kind": "sensor3",
+      "shape": "sensor3",
+      "model": "sim",
+      "terminals": [
+        "1 / L+",
+        "3 / L−",
+        "2 / Q"
+      ],
+      "normal": true,
+      "actuator": "sensor",
+      "sense": "laserDiffuse",
+      "sensorCode": "D",
+      "output": "PNP",
+      "laser": true,
+      "note": "Ideal 24 V switching output; no leakage, voltage drop or sensor field model. Verify actual connector pinout."
+    },
+    "laserDiffuseNPNNC": {
+      "category": "sensor",
+      "tr": "Lazer cisimden yansımalı NPN NC",
+      "en": "Laser diffuse NPN NC",
+      "tag": "B",
+      "ports": [
+        [
+          -40,
+          -20
+        ],
+        [
+          -40,
+          20
+        ],
+        [
+          40,
+          0
+        ]
+      ],
+      "kind": "sensor3",
+      "shape": "sensor3",
+      "model": "sim",
+      "terminals": [
+        "1 / L+",
+        "3 / L−",
+        "2 / Q"
+      ],
+      "normal": true,
+      "actuator": "sensor",
+      "sense": "laserDiffuse",
+      "sensorCode": "D",
+      "output": "NPN",
+      "laser": true,
+      "note": "Ideal 24 V switching output; no leakage, voltage drop or sensor field model. Verify actual connector pinout."
+    },
+    "laserRetroNO": {
+      "category": "sensor",
+      "tr": "Lazer reflektörlü NO (2 uç)",
+      "en": "Laser retro-reflective NO (2 terminals)",
+      "tag": "B",
+      "ports": [
+        [
+          -40,
+          0
+        ],
+        [
+          40,
+          0
+        ]
+      ],
+      "kind": "switch",
+      "shape": "sensor",
+      "model": "sim",
+      "terminals": [
+        "1",
+        "2"
+      ],
+      "normal": false,
+      "actuator": "sensor",
+      "sense": "laserRetro",
+      "sensorCode": "R",
+      "output": "ideal2",
+      "laser": true,
+      "note": "Ideal manually actuated switch; no sensing-field or leakage model."
+    },
+    "laserRetroPNPNO": {
+      "category": "sensor",
+      "tr": "Lazer reflektörlü PNP NO",
+      "en": "Laser retro-reflective PNP NO",
+      "tag": "B",
+      "ports": [
+        [
+          -40,
+          -20
+        ],
+        [
+          -40,
+          20
+        ],
+        [
+          40,
+          0
+        ]
+      ],
+      "kind": "sensor3",
+      "shape": "sensor3",
+      "model": "sim",
+      "terminals": [
+        "1 / L+",
+        "3 / L−",
+        "4 / Q"
+      ],
+      "normal": false,
+      "actuator": "sensor",
+      "sense": "laserRetro",
+      "sensorCode": "R",
+      "output": "PNP",
+      "laser": true,
+      "note": "Ideal 24 V switching output; no leakage, voltage drop or sensor field model. Verify actual connector pinout."
+    },
+    "laserRetroNPNNO": {
+      "category": "sensor",
+      "tr": "Lazer reflektörlü NPN NO",
+      "en": "Laser retro-reflective NPN NO",
+      "tag": "B",
+      "ports": [
+        [
+          -40,
+          -20
+        ],
+        [
+          -40,
+          20
+        ],
+        [
+          40,
+          0
+        ]
+      ],
+      "kind": "sensor3",
+      "shape": "sensor3",
+      "model": "sim",
+      "terminals": [
+        "1 / L+",
+        "3 / L−",
+        "4 / Q"
+      ],
+      "normal": false,
+      "actuator": "sensor",
+      "sense": "laserRetro",
+      "sensorCode": "R",
+      "output": "NPN",
+      "laser": true,
+      "note": "Ideal 24 V switching output; no leakage, voltage drop or sensor field model. Verify actual connector pinout."
+    },
+    "laserRetroNC": {
+      "category": "sensor",
+      "tr": "Lazer reflektörlü NC (2 uç)",
+      "en": "Laser retro-reflective NC (2 terminals)",
+      "tag": "B",
+      "ports": [
+        [
+          -40,
+          0
+        ],
+        [
+          40,
+          0
+        ]
+      ],
+      "kind": "switch",
+      "shape": "sensor",
+      "model": "sim",
+      "terminals": [
+        "1",
+        "2"
+      ],
+      "normal": true,
+      "actuator": "sensor",
+      "sense": "laserRetro",
+      "sensorCode": "R",
+      "output": "ideal2",
+      "laser": true,
+      "note": "Ideal manually actuated switch; no sensing-field or leakage model."
+    },
+    "laserRetroPNPNC": {
+      "category": "sensor",
+      "tr": "Lazer reflektörlü PNP NC",
+      "en": "Laser retro-reflective PNP NC",
+      "tag": "B",
+      "ports": [
+        [
+          -40,
+          -20
+        ],
+        [
+          -40,
+          20
+        ],
+        [
+          40,
+          0
+        ]
+      ],
+      "kind": "sensor3",
+      "shape": "sensor3",
+      "model": "sim",
+      "terminals": [
+        "1 / L+",
+        "3 / L−",
+        "2 / Q"
+      ],
+      "normal": true,
+      "actuator": "sensor",
+      "sense": "laserRetro",
+      "sensorCode": "R",
+      "output": "PNP",
+      "laser": true,
+      "note": "Ideal 24 V switching output; no leakage, voltage drop or sensor field model. Verify actual connector pinout."
+    },
+    "laserRetroNPNNC": {
+      "category": "sensor",
+      "tr": "Lazer reflektörlü NPN NC",
+      "en": "Laser retro-reflective NPN NC",
+      "tag": "B",
+      "ports": [
+        [
+          -40,
+          -20
+        ],
+        [
+          -40,
+          20
+        ],
+        [
+          40,
+          0
+        ]
+      ],
+      "kind": "sensor3",
+      "shape": "sensor3",
+      "model": "sim",
+      "terminals": [
+        "1 / L+",
+        "3 / L−",
+        "2 / Q"
+      ],
+      "normal": true,
+      "actuator": "sensor",
+      "sense": "laserRetro",
+      "sensorCode": "R",
+      "output": "NPN",
+      "laser": true,
+      "note": "Ideal 24 V switching output; no leakage, voltage drop or sensor field model. Verify actual connector pinout."
+    },
+    "laserBeamNO": {
+      "category": "sensor",
+      "tr": "Lazer karşılıklı NO (2 uç)",
+      "en": "Laser through-beam NO (2 terminals)",
+      "tag": "B",
+      "ports": [
+        [
+          -40,
+          0
+        ],
+        [
+          40,
+          0
+        ]
+      ],
+      "kind": "switch",
+      "shape": "sensor",
+      "model": "sim",
+      "terminals": [
+        "1",
+        "2"
+      ],
+      "normal": false,
+      "actuator": "sensor",
+      "sense": "laserBeam",
+      "sensorCode": "T",
+      "output": "ideal2",
+      "laser": true,
+      "note": "Ideal manually actuated switch; no sensing-field or leakage model."
+    },
+    "laserBeamPNPNO": {
+      "category": "sensor",
+      "tr": "Lazer karşılıklı PNP NO",
+      "en": "Laser through-beam PNP NO",
+      "tag": "B",
+      "ports": [
+        [
+          -40,
+          -20
+        ],
+        [
+          -40,
+          20
+        ],
+        [
+          40,
+          0
+        ]
+      ],
+      "kind": "sensor3",
+      "shape": "sensor3",
+      "model": "sim",
+      "terminals": [
+        "1 / L+",
+        "3 / L−",
+        "4 / Q"
+      ],
+      "normal": false,
+      "actuator": "sensor",
+      "sense": "laserBeam",
+      "sensorCode": "T",
+      "output": "PNP",
+      "laser": true,
+      "note": "Ideal 24 V switching output; no leakage, voltage drop or sensor field model. Verify actual connector pinout."
+    },
+    "laserBeamNPNNO": {
+      "category": "sensor",
+      "tr": "Lazer karşılıklı NPN NO",
+      "en": "Laser through-beam NPN NO",
+      "tag": "B",
+      "ports": [
+        [
+          -40,
+          -20
+        ],
+        [
+          -40,
+          20
+        ],
+        [
+          40,
+          0
+        ]
+      ],
+      "kind": "sensor3",
+      "shape": "sensor3",
+      "model": "sim",
+      "terminals": [
+        "1 / L+",
+        "3 / L−",
+        "4 / Q"
+      ],
+      "normal": false,
+      "actuator": "sensor",
+      "sense": "laserBeam",
+      "sensorCode": "T",
+      "output": "NPN",
+      "laser": true,
+      "note": "Ideal 24 V switching output; no leakage, voltage drop or sensor field model. Verify actual connector pinout."
+    },
+    "laserBeamNC": {
+      "category": "sensor",
+      "tr": "Lazer karşılıklı NC (2 uç)",
+      "en": "Laser through-beam NC (2 terminals)",
+      "tag": "B",
+      "ports": [
+        [
+          -40,
+          0
+        ],
+        [
+          40,
+          0
+        ]
+      ],
+      "kind": "switch",
+      "shape": "sensor",
+      "model": "sim",
+      "terminals": [
+        "1",
+        "2"
+      ],
+      "normal": true,
+      "actuator": "sensor",
+      "sense": "laserBeam",
+      "sensorCode": "T",
+      "output": "ideal2",
+      "laser": true,
+      "note": "Ideal manually actuated switch; no sensing-field or leakage model."
+    },
+    "laserBeamPNPNC": {
+      "category": "sensor",
+      "tr": "Lazer karşılıklı PNP NC",
+      "en": "Laser through-beam PNP NC",
+      "tag": "B",
+      "ports": [
+        [
+          -40,
+          -20
+        ],
+        [
+          -40,
+          20
+        ],
+        [
+          40,
+          0
+        ]
+      ],
+      "kind": "sensor3",
+      "shape": "sensor3",
+      "model": "sim",
+      "terminals": [
+        "1 / L+",
+        "3 / L−",
+        "2 / Q"
+      ],
+      "normal": true,
+      "actuator": "sensor",
+      "sense": "laserBeam",
+      "sensorCode": "T",
+      "output": "PNP",
+      "laser": true,
+      "note": "Ideal 24 V switching output; no leakage, voltage drop or sensor field model. Verify actual connector pinout."
+    },
+    "laserBeamNPNNC": {
+      "category": "sensor",
+      "tr": "Lazer karşılıklı NPN NC",
+      "en": "Laser through-beam NPN NC",
+      "tag": "B",
+      "ports": [
+        [
+          -40,
+          -20
+        ],
+        [
+          -40,
+          20
+        ],
+        [
+          40,
+          0
+        ]
+      ],
+      "kind": "sensor3",
+      "shape": "sensor3",
+      "model": "sim",
+      "terminals": [
+        "1 / L+",
+        "3 / L−",
+        "2 / Q"
+      ],
+      "normal": true,
+      "actuator": "sensor",
+      "sense": "laserBeam",
+      "sensorCode": "T",
+      "output": "NPN",
+      "laser": true,
+      "note": "Ideal 24 V switching output; no leakage, voltage drop or sensor field model. Verify actual connector pinout."
+    },
+    "ultrasonicNO": {
+      "category": "sensor",
+      "tr": "Ultrasonik NO (2 uç)",
+      "en": "Ultrasonic NO (2 terminals)",
+      "tag": "B",
+      "ports": [
+        [
+          -40,
+          0
+        ],
+        [
+          40,
+          0
+        ]
+      ],
+      "kind": "switch",
+      "shape": "sensor",
+      "model": "sim",
+      "terminals": [
+        "1",
+        "2"
+      ],
+      "normal": false,
+      "actuator": "sensor",
+      "sense": "ultrasonic",
+      "sensorCode": "U",
+      "output": "ideal2",
+      "laser": false,
+      "note": "Ideal manually actuated switch; no sensing-field or leakage model."
+    },
+    "ultrasonicPNPNO": {
+      "category": "sensor",
+      "tr": "Ultrasonik PNP NO",
+      "en": "Ultrasonic PNP NO",
+      "tag": "B",
+      "ports": [
+        [
+          -40,
+          -20
+        ],
+        [
+          -40,
+          20
+        ],
+        [
+          40,
+          0
+        ]
+      ],
+      "kind": "sensor3",
+      "shape": "sensor3",
+      "model": "sim",
+      "terminals": [
+        "1 / L+",
+        "3 / L−",
+        "4 / Q"
+      ],
+      "normal": false,
+      "actuator": "sensor",
+      "sense": "ultrasonic",
+      "sensorCode": "U",
+      "output": "PNP",
+      "laser": false,
+      "note": "Ideal 24 V switching output; no leakage, voltage drop or sensor field model. Verify actual connector pinout."
+    },
+    "ultrasonicNPNNO": {
+      "category": "sensor",
+      "tr": "Ultrasonik NPN NO",
+      "en": "Ultrasonic NPN NO",
+      "tag": "B",
+      "ports": [
+        [
+          -40,
+          -20
+        ],
+        [
+          -40,
+          20
+        ],
+        [
+          40,
+          0
+        ]
+      ],
+      "kind": "sensor3",
+      "shape": "sensor3",
+      "model": "sim",
+      "terminals": [
+        "1 / L+",
+        "3 / L−",
+        "4 / Q"
+      ],
+      "normal": false,
+      "actuator": "sensor",
+      "sense": "ultrasonic",
+      "sensorCode": "U",
+      "output": "NPN",
+      "laser": false,
+      "note": "Ideal 24 V switching output; no leakage, voltage drop or sensor field model. Verify actual connector pinout."
+    },
+    "ultrasonicNC": {
+      "category": "sensor",
+      "tr": "Ultrasonik NC (2 uç)",
+      "en": "Ultrasonic NC (2 terminals)",
+      "tag": "B",
+      "ports": [
+        [
+          -40,
+          0
+        ],
+        [
+          40,
+          0
+        ]
+      ],
+      "kind": "switch",
+      "shape": "sensor",
+      "model": "sim",
+      "terminals": [
+        "1",
+        "2"
+      ],
+      "normal": true,
+      "actuator": "sensor",
+      "sense": "ultrasonic",
+      "sensorCode": "U",
+      "output": "ideal2",
+      "laser": false,
+      "note": "Ideal manually actuated switch; no sensing-field or leakage model."
+    },
+    "ultrasonicPNPNC": {
+      "category": "sensor",
+      "tr": "Ultrasonik PNP NC",
+      "en": "Ultrasonic PNP NC",
+      "tag": "B",
+      "ports": [
+        [
+          -40,
+          -20
+        ],
+        [
+          -40,
+          20
+        ],
+        [
+          40,
+          0
+        ]
+      ],
+      "kind": "sensor3",
+      "shape": "sensor3",
+      "model": "sim",
+      "terminals": [
+        "1 / L+",
+        "3 / L−",
+        "2 / Q"
+      ],
+      "normal": true,
+      "actuator": "sensor",
+      "sense": "ultrasonic",
+      "sensorCode": "U",
+      "output": "PNP",
+      "laser": false,
+      "note": "Ideal 24 V switching output; no leakage, voltage drop or sensor field model. Verify actual connector pinout."
+    },
+    "ultrasonicNPNNC": {
+      "category": "sensor",
+      "tr": "Ultrasonik NPN NC",
+      "en": "Ultrasonic NPN NC",
+      "tag": "B",
+      "ports": [
+        [
+          -40,
+          -20
+        ],
+        [
+          -40,
+          20
+        ],
+        [
+          40,
+          0
+        ]
+      ],
+      "kind": "sensor3",
+      "shape": "sensor3",
+      "model": "sim",
+      "terminals": [
+        "1 / L+",
+        "3 / L−",
+        "2 / Q"
+      ],
+      "normal": true,
+      "actuator": "sensor",
+      "sense": "ultrasonic",
+      "sensorCode": "U",
+      "output": "NPN",
+      "laser": false,
+      "note": "Ideal 24 V switching output; no leakage, voltage drop or sensor field model. Verify actual connector pinout."
+    }
+  },
+  "layouts": {
+    "pos": {
+      "iec": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "+"
+        ],
+        "tag": "V"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "+"
+        ],
+        "tag": "V"
+      }
+    },
+    "neg": {
+      "iec": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "−"
+        ],
+        "tag": "0V"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "−"
+        ],
+        "tag": "0V"
+      }
+    },
+    "battery": {
+      "iec": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "+",
+          "−"
+        ],
+        "tag": "G"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "+",
+          "−"
+        ],
+        "tag": "G"
+      }
+    },
+    "earth": {
+      "iec": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "E"
+        ],
+        "tag": "E"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "E"
+        ],
+        "tag": "E"
+      }
+    },
+    "ac1": {
+      "iec": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "L",
+          "N"
+        ],
+        "tag": "X"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "L",
+          "N"
+        ],
+        "tag": "X"
+      }
+    },
+    "ac3": {
+      "iec": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "L1",
+          "L2",
+          "L3",
+          "N",
+          "PE"
+        ],
+        "tag": "X"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "L1",
+          "L2",
+          "L3",
+          "N",
+          "PE"
+        ],
+        "tag": "X"
+      }
+    },
+    "pe": {
+      "iec": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "PE"
+        ],
+        "tag": "PE"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "PE"
+        ],
+        "tag": "PE"
+      }
+    },
+    "transformer": {
+      "iec": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "tag": "T"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "tag": "T"
+      }
+    },
+    "rectifier": {
+      "iec": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "+",
+          "−",
+          "~",
+          "~"
+        ],
+        "tag": "V"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "+",
+          "−",
+          "~",
+          "~"
+        ],
+        "tag": "V"
+      }
+    },
+    "psu": {
+      "iec": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "L",
+          "N",
+          "+",
+          "−"
+        ],
+        "tag": "G"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "L",
+          "N",
+          "+",
+          "−"
+        ],
+        "tag": "G"
+      }
+    },
+    "no": {
+      "iec": {
+        "rot": 1,
+        "mirrorY": false,
+        "terminals": [
+          "13",
+          "14"
+        ],
+        "tag": "S"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "",
+          ""
+        ],
+        "tag": "PB"
+      }
+    },
+    "nc": {
+      "iec": {
+        "rot": 1,
+        "mirrorY": false,
+        "terminals": [
+          "11",
+          "12"
+        ],
+        "tag": "S"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "",
+          ""
+        ],
+        "tag": "PB"
+      }
+    },
+    "comboButton": {
+      "iec": {
+        "rot": 1,
+        "mirrorY": true,
+        "terminals": [
+          "13",
+          "11",
+          "14",
+          "12"
+        ],
+        "tag": "S"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "",
+          "",
+          "",
+          ""
+        ],
+        "tag": "PB"
+      }
+    },
+    "estop": {
+      "iec": {
+        "rot": 1,
+        "mirrorY": false,
+        "terminals": [
+          "11",
+          "12"
+        ],
+        "tag": "S"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "",
+          ""
+        ],
+        "tag": "PB"
+      }
+    },
+    "switch": {
+      "iec": {
+        "rot": 1,
+        "mirrorY": false,
+        "terminals": [
+          "1",
+          "2"
+        ],
+        "tag": "Q"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "",
+          ""
+        ],
+        "tag": "SS"
+      }
+    },
+    "switch2": {
+      "iec": {
+        "rot": 1,
+        "mirrorY": true,
+        "terminals": [
+          "1",
+          "3",
+          "2",
+          "4"
+        ],
+        "tag": "Q"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "",
+          "",
+          "",
+          ""
+        ],
+        "tag": "SS"
+      }
+    },
+    "switch3": {
+      "iec": {
+        "rot": 1,
+        "mirrorY": true,
+        "terminals": [
+          "1",
+          "3",
+          "5",
+          "2",
+          "4",
+          "6"
+        ],
+        "tag": "Q"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "tag": "SS"
+      }
+    },
+    "changeover": {
+      "iec": {
+        "rot": 1,
+        "mirrorY": true,
+        "terminals": [
+          "11",
+          "12",
+          "14"
+        ],
+        "tag": "S"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "",
+          "",
+          ""
+        ],
+        "tag": "SS"
+      }
+    },
+    "limitNO": {
+      "iec": {
+        "rot": 1,
+        "mirrorY": false,
+        "terminals": [
+          "13",
+          "14"
+        ],
+        "tag": "B"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "13",
+          "14"
+        ],
+        "tag": "B"
+      }
+    },
+    "limitNC": {
+      "iec": {
+        "rot": 1,
+        "mirrorY": false,
+        "terminals": [
+          "11",
+          "12"
+        ],
+        "tag": "B"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "11",
+          "12"
+        ],
+        "tag": "B"
+      }
+    },
+    "proxNO": {
+      "iec": {
+        "rot": 1,
+        "mirrorY": false,
+        "terminals": [
+          "1",
+          "2"
+        ],
+        "tag": "B"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1",
+          "2"
+        ],
+        "tag": "B"
+      }
+    },
+    "proxNC": {
+      "iec": {
+        "rot": 1,
+        "mirrorY": false,
+        "terminals": [
+          "1",
+          "2"
+        ],
+        "tag": "B"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1",
+          "2"
+        ],
+        "tag": "B"
+      }
+    },
+    "pressure": {
+      "iec": {
+        "rot": 1,
+        "mirrorY": false,
+        "terminals": [
+          "1",
+          "2"
+        ],
+        "tag": "B"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1",
+          "2"
+        ],
+        "tag": "B"
+      }
+    },
+    "temp": {
+      "iec": {
+        "rot": 1,
+        "mirrorY": false,
+        "terminals": [
+          "1",
+          "2"
+        ],
+        "tag": "B"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1",
+          "2"
+        ],
+        "tag": "B"
+      }
+    },
+    "level": {
+      "iec": {
+        "rot": 1,
+        "mirrorY": false,
+        "terminals": [
+          "1",
+          "2"
+        ],
+        "tag": "B"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1",
+          "2"
+        ],
+        "tag": "B"
+      }
+    },
+    "contact": {
+      "iec": {
+        "rot": 1,
+        "mirrorY": false,
+        "terminals": [
+          "13",
+          "14"
+        ],
+        "tag": "K"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "",
+          ""
+        ],
+        "tag": "CR"
+      }
+    },
+    "contactNC": {
+      "iec": {
+        "rot": 1,
+        "mirrorY": false,
+        "terminals": [
+          "11",
+          "12"
+        ],
+        "tag": "K"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "",
+          ""
+        ],
+        "tag": "CR"
+      }
+    },
+    "contactCombo": {
+      "iec": {
+        "rot": 1,
+        "mirrorY": true,
+        "terminals": [
+          "13",
+          "11",
+          "14",
+          "12"
+        ],
+        "tag": "K"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "",
+          "",
+          "",
+          ""
+        ],
+        "tag": "CR"
+      }
+    },
+    "contactCO": {
+      "iec": {
+        "rot": 1,
+        "mirrorY": true,
+        "terminals": [
+          "11",
+          "12",
+          "14"
+        ],
+        "tag": "K"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "",
+          "",
+          ""
+        ],
+        "tag": "CR"
+      }
+    },
+    "contact2": {
+      "iec": {
+        "rot": 1,
+        "mirrorY": true,
+        "terminals": [
+          "1",
+          "3",
+          "2",
+          "4"
+        ],
+        "tag": "K"
+      },
+      "ansi": {
+        "rot": 1,
+        "mirrorY": true,
+        "terminals": [
+          "L1",
+          "L2",
+          "T1",
+          "T2"
+        ],
+        "tag": "M"
+      }
+    },
+    "contact3": {
+      "iec": {
+        "rot": 1,
+        "mirrorY": true,
+        "terminals": [
+          "1",
+          "3",
+          "5",
+          "2",
+          "4",
+          "6"
+        ],
+        "tag": "K"
+      },
+      "ansi": {
+        "rot": 1,
+        "mirrorY": true,
+        "terminals": [
+          "L1",
+          "L2",
+          "L3",
+          "T1",
+          "T2",
+          "T3"
+        ],
+        "tag": "M"
+      }
+    },
+    "contact4": {
+      "iec": {
+        "rot": 1,
+        "mirrorY": true,
+        "terminals": [
+          "1",
+          "3",
+          "5",
+          "7",
+          "2",
+          "4",
+          "6",
+          "8"
+        ],
+        "tag": "K"
+      },
+      "ansi": {
+        "rot": 1,
+        "mirrorY": true,
+        "terminals": [
+          "L1",
+          "L2",
+          "L3",
+          "L4",
+          "T1",
+          "T2",
+          "T3",
+          "T4"
+        ],
+        "tag": "M"
+      }
+    },
+    "timerNO": {
+      "iec": {
+        "rot": 1,
+        "mirrorY": false,
+        "terminals": [
+          "15",
+          "18"
+        ],
+        "tag": "KT"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "",
+          ""
+        ],
+        "tag": "TR"
+      }
+    },
+    "timerNC": {
+      "iec": {
+        "rot": 1,
+        "mirrorY": false,
+        "terminals": [
+          "15",
+          "16"
+        ],
+        "tag": "KT"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "",
+          ""
+        ],
+        "tag": "TR"
+      }
+    },
+    "coil": {
+      "iec": {
+        "rot": 1,
+        "mirrorY": false,
+        "terminals": [
+          "A1",
+          "A2"
+        ],
+        "tag": "K"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "",
+          ""
+        ],
+        "tag": "CR"
+      }
+    },
+    "solenoid": {
+      "iec": {
+        "rot": 1,
+        "mirrorY": false,
+        "terminals": [
+          "A1",
+          "A2"
+        ],
+        "tag": "Y"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "",
+          ""
+        ],
+        "tag": "SOL"
+      }
+    },
+    "timerOn": {
+      "iec": {
+        "rot": 1,
+        "mirrorY": false,
+        "terminals": [
+          "A1",
+          "A2"
+        ],
+        "tag": "KT"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "",
+          ""
+        ],
+        "tag": "TR"
+      }
+    },
+    "timerOff": {
+      "iec": {
+        "rot": 1,
+        "mirrorY": false,
+        "terminals": [
+          "A1",
+          "A2"
+        ],
+        "tag": "KT"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "",
+          ""
+        ],
+        "tag": "TR"
+      }
+    },
+    "fuse": {
+      "iec": {
+        "rot": 1,
+        "mirrorY": false,
+        "terminals": [
+          "1",
+          "2"
+        ],
+        "tag": "F"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1",
+          "2"
+        ],
+        "tag": "FU"
+      }
+    },
+    "fuse3": {
+      "iec": {
+        "rot": 1,
+        "mirrorY": true,
+        "terminals": [
+          "1",
+          "3",
+          "5",
+          "2",
+          "4",
+          "6"
+        ],
+        "tag": "F"
+      },
+      "ansi": {
+        "rot": 1,
+        "mirrorY": true,
+        "terminals": [
+          "1",
+          "3",
+          "5",
+          "2",
+          "4",
+          "6"
+        ],
+        "tag": "FU"
+      }
+    },
+    "breaker": {
+      "iec": {
+        "rot": 1,
+        "mirrorY": false,
+        "terminals": [
+          "1",
+          "2"
+        ],
+        "tag": "Q"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1",
+          "2"
+        ],
+        "tag": "CB"
+      }
+    },
+    "breaker2": {
+      "iec": {
+        "rot": 1,
+        "mirrorY": true,
+        "terminals": [
+          "1",
+          "3",
+          "2",
+          "4"
+        ],
+        "tag": "Q"
+      },
+      "ansi": {
+        "rot": 1,
+        "mirrorY": true,
+        "terminals": [
+          "1",
+          "3",
+          "2",
+          "4"
+        ],
+        "tag": "CB"
+      }
+    },
+    "breaker3": {
+      "iec": {
+        "rot": 1,
+        "mirrorY": true,
+        "terminals": [
+          "1",
+          "3",
+          "5",
+          "2",
+          "4",
+          "6"
+        ],
+        "tag": "Q"
+      },
+      "ansi": {
+        "rot": 1,
+        "mirrorY": true,
+        "terminals": [
+          "1",
+          "3",
+          "5",
+          "2",
+          "4",
+          "6"
+        ],
+        "tag": "CB"
+      }
+    },
+    "overload": {
+      "iec": {
+        "rot": 1,
+        "mirrorY": true,
+        "terminals": [
+          "1",
+          "3",
+          "5",
+          "2",
+          "4",
+          "6"
+        ],
+        "tag": "F"
+      },
+      "ansi": {
+        "rot": 1,
+        "mirrorY": true,
+        "terminals": [
+          "L1",
+          "L2",
+          "L3",
+          "T1",
+          "T2",
+          "T3"
+        ],
+        "tag": "OL"
+      }
+    },
+    "overloadNC": {
+      "iec": {
+        "rot": 1,
+        "mirrorY": false,
+        "terminals": [
+          "95",
+          "96"
+        ],
+        "tag": "F"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "",
+          ""
+        ],
+        "tag": "OL"
+      }
+    },
+    "overloadNO": {
+      "iec": {
+        "rot": 1,
+        "mirrorY": false,
+        "terminals": [
+          "97",
+          "98"
+        ],
+        "tag": "F"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "",
+          ""
+        ],
+        "tag": "OL"
+      }
+    },
+    "rcd": {
+      "iec": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1",
+          "3",
+          "2",
+          "4"
+        ],
+        "tag": "Q"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1",
+          "3",
+          "2",
+          "4"
+        ],
+        "tag": "Q"
+      }
+    },
+    "motorProt": {
+      "iec": {
+        "rot": 1,
+        "mirrorY": true,
+        "terminals": [
+          "1",
+          "3",
+          "5",
+          "2",
+          "4",
+          "6"
+        ],
+        "tag": "Q"
+      },
+      "ansi": {
+        "rot": 1,
+        "mirrorY": true,
+        "terminals": [
+          "L1",
+          "L2",
+          "L3",
+          "T1",
+          "T2",
+          "T3"
+        ],
+        "tag": "Q"
+      }
+    },
+    "surge": {
+      "iec": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "tag": "F"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "tag": "F"
+      }
+    },
+    "lamp": {
+      "iec": {
+        "rot": 1,
+        "mirrorY": false,
+        "terminals": [
+          "X1",
+          "X2"
+        ],
+        "tag": "H"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "",
+          ""
+        ],
+        "tag": "PL"
+      }
+    },
+    "lampGreen": {
+      "iec": {
+        "rot": 1,
+        "mirrorY": false,
+        "terminals": [
+          "X1",
+          "X2"
+        ],
+        "tag": "H"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "",
+          ""
+        ],
+        "tag": "PL"
+      }
+    },
+    "lampRed": {
+      "iec": {
+        "rot": 1,
+        "mirrorY": false,
+        "terminals": [
+          "X1",
+          "X2"
+        ],
+        "tag": "H"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "",
+          ""
+        ],
+        "tag": "PL"
+      }
+    },
+    "buzzer": {
+      "iec": {
+        "rot": 1,
+        "mirrorY": false,
+        "terminals": [
+          "X1",
+          "X2"
+        ],
+        "tag": "H"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "X1",
+          "X2"
+        ],
+        "tag": "H"
+      }
+    },
+    "resistor": {
+      "iec": {
+        "rot": 1,
+        "mirrorY": false,
+        "terminals": [
+          "1",
+          "2"
+        ],
+        "tag": "R"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1",
+          "2"
+        ],
+        "tag": "R"
+      }
+    },
+    "heater": {
+      "iec": {
+        "rot": 1,
+        "mirrorY": false,
+        "terminals": [
+          "1",
+          "2"
+        ],
+        "tag": "R"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1",
+          "2"
+        ],
+        "tag": "R"
+      }
+    },
+    "capacitor": {
+      "iec": {
+        "rot": 1,
+        "mirrorY": false,
+        "terminals": [
+          "1",
+          "2"
+        ],
+        "tag": "C"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1",
+          "2"
+        ],
+        "tag": "C"
+      }
+    },
+    "inductor": {
+      "iec": {
+        "rot": 1,
+        "mirrorY": false,
+        "terminals": [
+          "1",
+          "2"
+        ],
+        "tag": "L"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1",
+          "2"
+        ],
+        "tag": "L"
+      }
+    },
+    "diode": {
+      "iec": {
+        "rot": 1,
+        "mirrorY": false,
+        "terminals": [
+          "A",
+          "K"
+        ],
+        "tag": "D"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "A",
+          "K"
+        ],
+        "tag": "D"
+      }
+    },
+    "led": {
+      "iec": {
+        "rot": 1,
+        "mirrorY": false,
+        "terminals": [
+          "A",
+          "K"
+        ],
+        "tag": "D"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "A",
+          "K"
+        ],
+        "tag": "D"
+      }
+    },
+    "motorDC": {
+      "iec": {
+        "rot": 1,
+        "mirrorY": false,
+        "terminals": [
+          "A1",
+          "A2"
+        ],
+        "tag": "M"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "A1",
+          "A2"
+        ],
+        "tag": "M"
+      }
+    },
+    "motor1": {
+      "iec": {
+        "rot": 1,
+        "mirrorY": true,
+        "terminals": [
+          "U1",
+          "V1",
+          "PE"
+        ],
+        "tag": "M"
+      },
+      "ansi": {
+        "rot": 1,
+        "mirrorY": true,
+        "terminals": [
+          "U1",
+          "V1",
+          "PE"
+        ],
+        "tag": "M"
+      }
+    },
+    "motor3": {
+      "iec": {
+        "rot": 1,
+        "mirrorY": true,
+        "terminals": [
+          "U1",
+          "V1",
+          "W1",
+          "PE"
+        ],
+        "tag": "M"
+      },
+      "ansi": {
+        "rot": 1,
+        "mirrorY": true,
+        "terminals": [
+          "T1",
+          "T2",
+          "T3",
+          "PE"
+        ],
+        "tag": "M"
+      }
+    },
+    "motor6": {
+      "iec": {
+        "rot": 1,
+        "mirrorY": true,
+        "terminals": [
+          "U1",
+          "V1",
+          "W1",
+          "U2",
+          "V2",
+          "W2"
+        ],
+        "tag": "M"
+      },
+      "ansi": {
+        "rot": 1,
+        "mirrorY": true,
+        "terminals": [
+          "T1",
+          "T2",
+          "T3",
+          "T4",
+          "T5",
+          "T6"
+        ],
+        "tag": "M"
+      }
+    },
+    "vfd": {
+      "iec": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "L1",
+          "L2",
+          "L3",
+          "U",
+          "V",
+          "W"
+        ],
+        "tag": "G"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "L1",
+          "L2",
+          "L3",
+          "U",
+          "V",
+          "W"
+        ],
+        "tag": "G"
+      }
+    },
+    "voltmeter": {
+      "iec": {
+        "rot": 1,
+        "mirrorY": false,
+        "terminals": [
+          "+",
+          "−"
+        ],
+        "tag": "V"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "+",
+          "−"
+        ],
+        "tag": "V"
+      }
+    },
+    "ammeter": {
+      "iec": {
+        "rot": 1,
+        "mirrorY": false,
+        "terminals": [
+          "+",
+          "−"
+        ],
+        "tag": "A"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "+",
+          "−"
+        ],
+        "tag": "A"
+      }
+    },
+    "terminal": {
+      "iec": {
+        "rot": 1,
+        "mirrorY": false,
+        "terminals": [
+          "1",
+          "2"
+        ],
+        "tag": "X"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1",
+          "2"
+        ],
+        "tag": "X"
+      }
+    },
+    "terminal2": {
+      "iec": {
+        "rot": 1,
+        "mirrorY": true,
+        "terminals": [
+          "1",
+          "3",
+          "2",
+          "4"
+        ],
+        "tag": "X"
+      },
+      "ansi": {
+        "rot": 1,
+        "mirrorY": true,
+        "terminals": [
+          "1",
+          "3",
+          "2",
+          "4"
+        ],
+        "tag": "X"
+      }
+    },
+    "junction": {
+      "iec": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "•"
+        ],
+        "tag": ""
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "•"
+        ],
+        "tag": ""
+      }
+    },
+    "inductiveNO": {
+      "iec": {
+        "rot": 1,
+        "mirrorY": false,
+        "terminals": [
+          "1",
+          "2"
+        ],
+        "tag": "B"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1",
+          "2"
+        ],
+        "tag": "B"
+      }
+    },
+    "inductivePNPNO": {
+      "iec": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1 / L+",
+          "3 / L−",
+          "4 / Q"
+        ],
+        "tag": "B"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1 / L+",
+          "3 / L−",
+          "4 / Q"
+        ],
+        "tag": "B"
+      }
+    },
+    "inductiveNPNNO": {
+      "iec": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1 / L+",
+          "3 / L−",
+          "4 / Q"
+        ],
+        "tag": "B"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1 / L+",
+          "3 / L−",
+          "4 / Q"
+        ],
+        "tag": "B"
+      }
+    },
+    "inductiveNC": {
+      "iec": {
+        "rot": 1,
+        "mirrorY": false,
+        "terminals": [
+          "1",
+          "2"
+        ],
+        "tag": "B"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1",
+          "2"
+        ],
+        "tag": "B"
+      }
+    },
+    "inductivePNPNC": {
+      "iec": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1 / L+",
+          "3 / L−",
+          "2 / Q"
+        ],
+        "tag": "B"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1 / L+",
+          "3 / L−",
+          "2 / Q"
+        ],
+        "tag": "B"
+      }
+    },
+    "inductiveNPNNC": {
+      "iec": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1 / L+",
+          "3 / L−",
+          "2 / Q"
+        ],
+        "tag": "B"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1 / L+",
+          "3 / L−",
+          "2 / Q"
+        ],
+        "tag": "B"
+      }
+    },
+    "capacitiveNO": {
+      "iec": {
+        "rot": 1,
+        "mirrorY": false,
+        "terminals": [
+          "1",
+          "2"
+        ],
+        "tag": "B"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1",
+          "2"
+        ],
+        "tag": "B"
+      }
+    },
+    "capacitivePNPNO": {
+      "iec": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1 / L+",
+          "3 / L−",
+          "4 / Q"
+        ],
+        "tag": "B"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1 / L+",
+          "3 / L−",
+          "4 / Q"
+        ],
+        "tag": "B"
+      }
+    },
+    "capacitiveNPNNO": {
+      "iec": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1 / L+",
+          "3 / L−",
+          "4 / Q"
+        ],
+        "tag": "B"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1 / L+",
+          "3 / L−",
+          "4 / Q"
+        ],
+        "tag": "B"
+      }
+    },
+    "capacitiveNC": {
+      "iec": {
+        "rot": 1,
+        "mirrorY": false,
+        "terminals": [
+          "1",
+          "2"
+        ],
+        "tag": "B"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1",
+          "2"
+        ],
+        "tag": "B"
+      }
+    },
+    "capacitivePNPNC": {
+      "iec": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1 / L+",
+          "3 / L−",
+          "2 / Q"
+        ],
+        "tag": "B"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1 / L+",
+          "3 / L−",
+          "2 / Q"
+        ],
+        "tag": "B"
+      }
+    },
+    "capacitiveNPNNC": {
+      "iec": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1 / L+",
+          "3 / L−",
+          "2 / Q"
+        ],
+        "tag": "B"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1 / L+",
+          "3 / L−",
+          "2 / Q"
+        ],
+        "tag": "B"
+      }
+    },
+    "magneticNO": {
+      "iec": {
+        "rot": 1,
+        "mirrorY": false,
+        "terminals": [
+          "1",
+          "2"
+        ],
+        "tag": "B"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1",
+          "2"
+        ],
+        "tag": "B"
+      }
+    },
+    "magneticPNPNO": {
+      "iec": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1 / L+",
+          "3 / L−",
+          "4 / Q"
+        ],
+        "tag": "B"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1 / L+",
+          "3 / L−",
+          "4 / Q"
+        ],
+        "tag": "B"
+      }
+    },
+    "magneticNPNNO": {
+      "iec": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1 / L+",
+          "3 / L−",
+          "4 / Q"
+        ],
+        "tag": "B"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1 / L+",
+          "3 / L−",
+          "4 / Q"
+        ],
+        "tag": "B"
+      }
+    },
+    "magneticNC": {
+      "iec": {
+        "rot": 1,
+        "mirrorY": false,
+        "terminals": [
+          "1",
+          "2"
+        ],
+        "tag": "B"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1",
+          "2"
+        ],
+        "tag": "B"
+      }
+    },
+    "magneticPNPNC": {
+      "iec": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1 / L+",
+          "3 / L−",
+          "2 / Q"
+        ],
+        "tag": "B"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1 / L+",
+          "3 / L−",
+          "2 / Q"
+        ],
+        "tag": "B"
+      }
+    },
+    "magneticNPNNC": {
+      "iec": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1 / L+",
+          "3 / L−",
+          "2 / Q"
+        ],
+        "tag": "B"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1 / L+",
+          "3 / L−",
+          "2 / Q"
+        ],
+        "tag": "B"
+      }
+    },
+    "reedNO": {
+      "iec": {
+        "rot": 1,
+        "mirrorY": false,
+        "terminals": [
+          "1",
+          "2"
+        ],
+        "tag": "B"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1",
+          "2"
+        ],
+        "tag": "B"
+      }
+    },
+    "reedNC": {
+      "iec": {
+        "rot": 1,
+        "mirrorY": false,
+        "terminals": [
+          "1",
+          "2"
+        ],
+        "tag": "B"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1",
+          "2"
+        ],
+        "tag": "B"
+      }
+    },
+    "photoDiffuseNO": {
+      "iec": {
+        "rot": 1,
+        "mirrorY": false,
+        "terminals": [
+          "1",
+          "2"
+        ],
+        "tag": "B"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1",
+          "2"
+        ],
+        "tag": "B"
+      }
+    },
+    "photoDiffusePNPNO": {
+      "iec": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1 / L+",
+          "3 / L−",
+          "4 / Q"
+        ],
+        "tag": "B"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1 / L+",
+          "3 / L−",
+          "4 / Q"
+        ],
+        "tag": "B"
+      }
+    },
+    "photoDiffuseNPNNO": {
+      "iec": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1 / L+",
+          "3 / L−",
+          "4 / Q"
+        ],
+        "tag": "B"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1 / L+",
+          "3 / L−",
+          "4 / Q"
+        ],
+        "tag": "B"
+      }
+    },
+    "photoDiffuseNC": {
+      "iec": {
+        "rot": 1,
+        "mirrorY": false,
+        "terminals": [
+          "1",
+          "2"
+        ],
+        "tag": "B"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1",
+          "2"
+        ],
+        "tag": "B"
+      }
+    },
+    "photoDiffusePNPNC": {
+      "iec": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1 / L+",
+          "3 / L−",
+          "2 / Q"
+        ],
+        "tag": "B"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1 / L+",
+          "3 / L−",
+          "2 / Q"
+        ],
+        "tag": "B"
+      }
+    },
+    "photoDiffuseNPNNC": {
+      "iec": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1 / L+",
+          "3 / L−",
+          "2 / Q"
+        ],
+        "tag": "B"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1 / L+",
+          "3 / L−",
+          "2 / Q"
+        ],
+        "tag": "B"
+      }
+    },
+    "photoRetroNO": {
+      "iec": {
+        "rot": 1,
+        "mirrorY": false,
+        "terminals": [
+          "1",
+          "2"
+        ],
+        "tag": "B"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1",
+          "2"
+        ],
+        "tag": "B"
+      }
+    },
+    "photoRetroPNPNO": {
+      "iec": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1 / L+",
+          "3 / L−",
+          "4 / Q"
+        ],
+        "tag": "B"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1 / L+",
+          "3 / L−",
+          "4 / Q"
+        ],
+        "tag": "B"
+      }
+    },
+    "photoRetroNPNNO": {
+      "iec": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1 / L+",
+          "3 / L−",
+          "4 / Q"
+        ],
+        "tag": "B"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1 / L+",
+          "3 / L−",
+          "4 / Q"
+        ],
+        "tag": "B"
+      }
+    },
+    "photoRetroNC": {
+      "iec": {
+        "rot": 1,
+        "mirrorY": false,
+        "terminals": [
+          "1",
+          "2"
+        ],
+        "tag": "B"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1",
+          "2"
+        ],
+        "tag": "B"
+      }
+    },
+    "photoRetroPNPNC": {
+      "iec": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1 / L+",
+          "3 / L−",
+          "2 / Q"
+        ],
+        "tag": "B"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1 / L+",
+          "3 / L−",
+          "2 / Q"
+        ],
+        "tag": "B"
+      }
+    },
+    "photoRetroNPNNC": {
+      "iec": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1 / L+",
+          "3 / L−",
+          "2 / Q"
+        ],
+        "tag": "B"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1 / L+",
+          "3 / L−",
+          "2 / Q"
+        ],
+        "tag": "B"
+      }
+    },
+    "photoBeamNO": {
+      "iec": {
+        "rot": 1,
+        "mirrorY": false,
+        "terminals": [
+          "1",
+          "2"
+        ],
+        "tag": "B"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1",
+          "2"
+        ],
+        "tag": "B"
+      }
+    },
+    "photoBeamPNPNO": {
+      "iec": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1 / L+",
+          "3 / L−",
+          "4 / Q"
+        ],
+        "tag": "B"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1 / L+",
+          "3 / L−",
+          "4 / Q"
+        ],
+        "tag": "B"
+      }
+    },
+    "photoBeamNPNNO": {
+      "iec": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1 / L+",
+          "3 / L−",
+          "4 / Q"
+        ],
+        "tag": "B"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1 / L+",
+          "3 / L−",
+          "4 / Q"
+        ],
+        "tag": "B"
+      }
+    },
+    "photoBeamNC": {
+      "iec": {
+        "rot": 1,
+        "mirrorY": false,
+        "terminals": [
+          "1",
+          "2"
+        ],
+        "tag": "B"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1",
+          "2"
+        ],
+        "tag": "B"
+      }
+    },
+    "photoBeamPNPNC": {
+      "iec": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1 / L+",
+          "3 / L−",
+          "2 / Q"
+        ],
+        "tag": "B"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1 / L+",
+          "3 / L−",
+          "2 / Q"
+        ],
+        "tag": "B"
+      }
+    },
+    "photoBeamNPNNC": {
+      "iec": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1 / L+",
+          "3 / L−",
+          "2 / Q"
+        ],
+        "tag": "B"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1 / L+",
+          "3 / L−",
+          "2 / Q"
+        ],
+        "tag": "B"
+      }
+    },
+    "laserDiffuseNO": {
+      "iec": {
+        "rot": 1,
+        "mirrorY": false,
+        "terminals": [
+          "1",
+          "2"
+        ],
+        "tag": "B"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1",
+          "2"
+        ],
+        "tag": "B"
+      }
+    },
+    "laserDiffusePNPNO": {
+      "iec": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1 / L+",
+          "3 / L−",
+          "4 / Q"
+        ],
+        "tag": "B"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1 / L+",
+          "3 / L−",
+          "4 / Q"
+        ],
+        "tag": "B"
+      }
+    },
+    "laserDiffuseNPNNO": {
+      "iec": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1 / L+",
+          "3 / L−",
+          "4 / Q"
+        ],
+        "tag": "B"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1 / L+",
+          "3 / L−",
+          "4 / Q"
+        ],
+        "tag": "B"
+      }
+    },
+    "laserDiffuseNC": {
+      "iec": {
+        "rot": 1,
+        "mirrorY": false,
+        "terminals": [
+          "1",
+          "2"
+        ],
+        "tag": "B"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1",
+          "2"
+        ],
+        "tag": "B"
+      }
+    },
+    "laserDiffusePNPNC": {
+      "iec": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1 / L+",
+          "3 / L−",
+          "2 / Q"
+        ],
+        "tag": "B"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1 / L+",
+          "3 / L−",
+          "2 / Q"
+        ],
+        "tag": "B"
+      }
+    },
+    "laserDiffuseNPNNC": {
+      "iec": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1 / L+",
+          "3 / L−",
+          "2 / Q"
+        ],
+        "tag": "B"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1 / L+",
+          "3 / L−",
+          "2 / Q"
+        ],
+        "tag": "B"
+      }
+    },
+    "laserRetroNO": {
+      "iec": {
+        "rot": 1,
+        "mirrorY": false,
+        "terminals": [
+          "1",
+          "2"
+        ],
+        "tag": "B"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1",
+          "2"
+        ],
+        "tag": "B"
+      }
+    },
+    "laserRetroPNPNO": {
+      "iec": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1 / L+",
+          "3 / L−",
+          "4 / Q"
+        ],
+        "tag": "B"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1 / L+",
+          "3 / L−",
+          "4 / Q"
+        ],
+        "tag": "B"
+      }
+    },
+    "laserRetroNPNNO": {
+      "iec": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1 / L+",
+          "3 / L−",
+          "4 / Q"
+        ],
+        "tag": "B"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1 / L+",
+          "3 / L−",
+          "4 / Q"
+        ],
+        "tag": "B"
+      }
+    },
+    "laserRetroNC": {
+      "iec": {
+        "rot": 1,
+        "mirrorY": false,
+        "terminals": [
+          "1",
+          "2"
+        ],
+        "tag": "B"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1",
+          "2"
+        ],
+        "tag": "B"
+      }
+    },
+    "laserRetroPNPNC": {
+      "iec": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1 / L+",
+          "3 / L−",
+          "2 / Q"
+        ],
+        "tag": "B"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1 / L+",
+          "3 / L−",
+          "2 / Q"
+        ],
+        "tag": "B"
+      }
+    },
+    "laserRetroNPNNC": {
+      "iec": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1 / L+",
+          "3 / L−",
+          "2 / Q"
+        ],
+        "tag": "B"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1 / L+",
+          "3 / L−",
+          "2 / Q"
+        ],
+        "tag": "B"
+      }
+    },
+    "laserBeamNO": {
+      "iec": {
+        "rot": 1,
+        "mirrorY": false,
+        "terminals": [
+          "1",
+          "2"
+        ],
+        "tag": "B"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1",
+          "2"
+        ],
+        "tag": "B"
+      }
+    },
+    "laserBeamPNPNO": {
+      "iec": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1 / L+",
+          "3 / L−",
+          "4 / Q"
+        ],
+        "tag": "B"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1 / L+",
+          "3 / L−",
+          "4 / Q"
+        ],
+        "tag": "B"
+      }
+    },
+    "laserBeamNPNNO": {
+      "iec": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1 / L+",
+          "3 / L−",
+          "4 / Q"
+        ],
+        "tag": "B"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1 / L+",
+          "3 / L−",
+          "4 / Q"
+        ],
+        "tag": "B"
+      }
+    },
+    "laserBeamNC": {
+      "iec": {
+        "rot": 1,
+        "mirrorY": false,
+        "terminals": [
+          "1",
+          "2"
+        ],
+        "tag": "B"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1",
+          "2"
+        ],
+        "tag": "B"
+      }
+    },
+    "laserBeamPNPNC": {
+      "iec": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1 / L+",
+          "3 / L−",
+          "2 / Q"
+        ],
+        "tag": "B"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1 / L+",
+          "3 / L−",
+          "2 / Q"
+        ],
+        "tag": "B"
+      }
+    },
+    "laserBeamNPNNC": {
+      "iec": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1 / L+",
+          "3 / L−",
+          "2 / Q"
+        ],
+        "tag": "B"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1 / L+",
+          "3 / L−",
+          "2 / Q"
+        ],
+        "tag": "B"
+      }
+    },
+    "ultrasonicNO": {
+      "iec": {
+        "rot": 1,
+        "mirrorY": false,
+        "terminals": [
+          "1",
+          "2"
+        ],
+        "tag": "B"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1",
+          "2"
+        ],
+        "tag": "B"
+      }
+    },
+    "ultrasonicPNPNO": {
+      "iec": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1 / L+",
+          "3 / L−",
+          "4 / Q"
+        ],
+        "tag": "B"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1 / L+",
+          "3 / L−",
+          "4 / Q"
+        ],
+        "tag": "B"
+      }
+    },
+    "ultrasonicNPNNO": {
+      "iec": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1 / L+",
+          "3 / L−",
+          "4 / Q"
+        ],
+        "tag": "B"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1 / L+",
+          "3 / L−",
+          "4 / Q"
+        ],
+        "tag": "B"
+      }
+    },
+    "ultrasonicNC": {
+      "iec": {
+        "rot": 1,
+        "mirrorY": false,
+        "terminals": [
+          "1",
+          "2"
+        ],
+        "tag": "B"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1",
+          "2"
+        ],
+        "tag": "B"
+      }
+    },
+    "ultrasonicPNPNC": {
+      "iec": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1 / L+",
+          "3 / L−",
+          "2 / Q"
+        ],
+        "tag": "B"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1 / L+",
+          "3 / L−",
+          "2 / Q"
+        ],
+        "tag": "B"
+      }
+    },
+    "ultrasonicNPNNC": {
+      "iec": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1 / L+",
+          "3 / L−",
+          "2 / Q"
+        ],
+        "tag": "B"
+      },
+      "ansi": {
+        "rot": 0,
+        "mirrorY": false,
+        "terminals": [
+          "1 / L+",
+          "3 / L−",
+          "2 / Q"
+        ],
+        "tag": "B"
+      }
+    }
+  }
+}

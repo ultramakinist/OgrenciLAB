@@ -1,0 +1,11110 @@
+{
+  "1000": {
+    "code": 1000,
+    "category": "motor",
+    "tr": "Trifaze motor",
+    "en": "Three-phase motor",
+    "status": "visual-match",
+    "examples": [
+      {
+        "fields": [
+          "-M",
+          "",
+          "U1",
+          "V1",
+          "W1",
+          "PE",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 1
+      },
+      {
+        "fields": [
+          "-M",
+          "",
+          "U1",
+          "V1",
+          "W1",
+          "PE",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 4
+      },
+      {
+        "fields": [
+          "-M",
+          "",
+          "U1",
+          "V1",
+          "W1",
+          "PE",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "2D companenetler",
+      "3D companentler",
+      "Motorlar",
+      "manyotermik anahtarlı mootor devresi"
+    ]
+  },
+  "1001": {
+    "code": 1001,
+    "category": "motor",
+    "tr": "Altı uçlu trifaze motor",
+    "en": "Six-terminal three-phase motor",
+    "status": "visual-match",
+    "examples": [
+      {
+        "fields": [
+          "-M",
+          "",
+          "U1",
+          "V1",
+          "W1",
+          "PE",
+          "W2",
+          "U2",
+          "V2",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "viewCode": 1
+      },
+      {
+        "fields": [
+          "-M",
+          "",
+          "U1",
+          "V1",
+          "W1",
+          "PE",
+          "W2",
+          "U2",
+          "V2",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "viewCode": 4
+      },
+      {
+        "fields": [
+          "-M",
+          "",
+          "U1",
+          "V1",
+          "W1",
+          "PE",
+          "W2",
+          "U2",
+          "V2",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "2D companenetler",
+      "3D companentler",
+      "Motorlar"
+    ]
+  },
+  "1002": {
+    "code": 1002,
+    "category": "motor",
+    "tr": "Monofaze motor",
+    "en": "Single-phase motor",
+    "status": "visual-match",
+    "examples": [
+      {
+        "fields": [
+          "-M",
+          "",
+          "U1",
+          "V1",
+          "PE",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "Motorlar"
+    ]
+  },
+  "1003": {
+    "code": 1003,
+    "category": "motor",
+    "tr": "Dahlander motor",
+    "en": "Dahlander motor",
+    "status": "visual-match",
+    "examples": [
+      {
+        "fields": [
+          "-M",
+          "",
+          "U1",
+          "V1",
+          "W1",
+          "PE",
+          "U2",
+          "V2",
+          "W2",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "Motorlar"
+    ]
+  },
+  "1004": {
+    "code": 1004,
+    "category": "motor",
+    "tr": "Bilezikli motor",
+    "en": "Wound rotor motor",
+    "status": "visual-match",
+    "examples": [
+      {
+        "fields": [
+          "-M",
+          "",
+          "U1",
+          "V1",
+          "W1",
+          "PE",
+          "K",
+          "L",
+          "M",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "Motorlar"
+    ]
+  },
+  "1005": {
+    "code": 1005,
+    "category": "motor",
+    "tr": "İki sargılı motor",
+    "en": "Two-winding motor",
+    "status": "visual-match",
+    "examples": [
+      {
+        "fields": [
+          "-M",
+          "",
+          "U1",
+          "V1",
+          "W1",
+          "PE",
+          "U2",
+          "V2",
+          "W2",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "Motorlar"
+    ]
+  },
+  "1006": {
+    "code": 1006,
+    "category": "motor",
+    "tr": "DC motor",
+    "en": "DC motor",
+    "status": "visual-match",
+    "examples": [
+      {
+        "fields": [
+          "-M",
+          "",
+          "A1",
+          "A2",
+          "PE",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "Motorlar"
+    ]
+  },
+  "1007": {
+    "code": 1007,
+    "category": "motor",
+    "tr": "Ayrı alan sargılı DC motor",
+    "en": "Separately excited DC motor",
+    "status": "visual-match",
+    "examples": [
+      {
+        "fields": [
+          "-M",
+          "",
+          "A1",
+          "A2",
+          "PE",
+          "F1",
+          "F2",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "Motorlar"
+    ]
+  },
+  "1008": {
+    "code": 1008,
+    "category": "motor",
+    "tr": "Kondansatörlü monofaze motor",
+    "en": "Capacitor single-phase motor",
+    "status": "visual-match",
+    "examples": [
+      {
+        "fields": [
+          "-M",
+          "",
+          "U1",
+          "V1",
+          "PE",
+          "U2",
+          "V2",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "Motorlar"
+    ]
+  },
+  "1009": {
+    "code": 1009,
+    "category": "motor",
+    "tr": "Elektromanyetik fren",
+    "en": "Electromagnetic brake",
+    "status": "visual-match",
+    "examples": [
+      {
+        "fields": [
+          "-Fr",
+          "",
+          "U1",
+          "V1",
+          "PE",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "Motorlar"
+    ]
+  },
+  "1010": {
+    "code": 1010,
+    "category": "motor",
+    "tr": "Özel trifaze motor",
+    "en": "Special three-phase motor",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-M",
+          "",
+          "U1",
+          "V1",
+          "W1",
+          "PE",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "Motorlar"
+    ]
+  },
+  "1011": {
+    "code": 1011,
+    "category": "motor",
+    "tr": "Altı uçlu adım motoru",
+    "en": "Six-terminal stepper",
+    "status": "visual-match",
+    "examples": [
+      {
+        "fields": [
+          "-M",
+          "",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "Motorlar"
+    ]
+  },
+  "1012": {
+    "code": 1012,
+    "category": "motor",
+    "tr": "Dört uçlu adım motoru",
+    "en": "Four-terminal stepper",
+    "status": "visual-match",
+    "examples": [
+      {
+        "fields": [
+          "-M",
+          "",
+          "1",
+          "2",
+          "3",
+          "4",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "Motorlar"
+    ]
+  },
+  "1050": {
+    "code": 1050,
+    "category": "drive",
+    "tr": "Direnç",
+    "en": "Resistor",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-R",
+          "",
+          "1",
+          "2",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "Power"
+    ]
+  },
+  "1051": {
+    "code": 1051,
+    "category": "drive",
+    "tr": "Üç fazlı direnç",
+    "en": "Three-phase resistor",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-R",
+          "",
+          "1",
+          "3",
+          "5",
+          "2",
+          "4",
+          "6",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "Power"
+    ]
+  },
+  "1052": {
+    "code": 1052,
+    "category": "drive",
+    "tr": "Üç fazlı transformatör",
+    "en": "Three-phase transformer",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-T",
+          "",
+          "1",
+          "4",
+          "7",
+          "2",
+          "5",
+          "8",
+          "3",
+          "6",
+          "9"
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "Power"
+    ]
+  },
+  "1053": {
+    "code": 1053,
+    "category": "drive",
+    "tr": "Yumuşak yol verici adayı",
+    "en": "Soft starter candidate",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-G",
+          "",
+          "1",
+          "3",
+          "5",
+          "2",
+          "4",
+          "6",
+          "PE",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "Power"
+    ]
+  },
+  "1054": {
+    "code": 1054,
+    "category": "drive",
+    "tr": "Tek faz girişli sürücü",
+    "en": "Single-phase input drive",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-G",
+          "",
+          "L1",
+          "N",
+          "PE",
+          "U",
+          "V",
+          "W",
+          "PE",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "Power"
+    ]
+  },
+  "1055": {
+    "code": 1055,
+    "category": "drive",
+    "tr": "Üç faz girişli sürücü",
+    "en": "Three-phase input drive",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-G",
+          "",
+          "L1",
+          "L2",
+          "L3",
+          "PE",
+          "U",
+          "V",
+          "W",
+          "PE"
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "Power"
+    ]
+  },
+  "1056": {
+    "code": 1056,
+    "category": "drive",
+    "tr": "Sürücü kontrol modülü",
+    "en": "Drive control module",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-G",
+          "",
+          "RA",
+          "RC",
+          "I1",
+          "I2",
+          "I3",
+          "I4",
+          "+",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "Power"
+    ]
+  },
+  "1057": {
+    "code": 1057,
+    "category": "drive",
+    "tr": "DC sürücü tek faz",
+    "en": "Single-phase DC drive",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-G",
+          "",
+          "L1",
+          "N",
+          "PE",
+          "M1",
+          "M2",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "Power"
+    ]
+  },
+  "1058": {
+    "code": 1058,
+    "category": "drive",
+    "tr": "DC sürücü alan sargılı tek faz",
+    "en": "Single-phase field DC drive",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-G",
+          "",
+          "L1",
+          "N",
+          "PE",
+          "M1",
+          "M2",
+          "F1",
+          "F2",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "Power"
+    ]
+  },
+  "1059": {
+    "code": 1059,
+    "category": "drive",
+    "tr": "DC sürücü üç faz",
+    "en": "Three-phase DC drive",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-G",
+          "",
+          "L1",
+          "L2",
+          "L3",
+          "PE",
+          "M1",
+          "M2",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "Power"
+    ]
+  },
+  "1060": {
+    "code": 1060,
+    "category": "drive",
+    "tr": "DC sürücü alan sargılı üç faz",
+    "en": "Three-phase field DC drive",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-G",
+          "",
+          "L1",
+          "L2",
+          "L3",
+          "PE",
+          "M1",
+          "M2",
+          "F1",
+          "F2"
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "Power"
+    ]
+  },
+  "1061": {
+    "code": 1061,
+    "category": "drive",
+    "tr": "DC sürücü kontrol",
+    "en": "DC drive control",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-G",
+          "",
+          "RA",
+          "RC",
+          "IN",
+          "V+",
+          "+",
+          "AI",
+          "0V",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "Power"
+    ]
+  },
+  "1062": {
+    "code": 1062,
+    "category": "drive",
+    "tr": "READY/RUN kontrol modülü",
+    "en": "READY/RUN control module",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-G",
+          "",
+          "IN",
+          "A1",
+          "A2",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "Power"
+    ]
+  },
+  "1065": {
+    "code": 1065,
+    "category": "drive",
+    "tr": "Unipolar step sürücü",
+    "en": "Unipolar step drive",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-G",
+          "",
+          "I1",
+          "I2",
+          "I3",
+          "I4",
+          "Q1",
+          "Q2",
+          "Q3",
+          "Q4"
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "Power"
+    ]
+  },
+  "1066": {
+    "code": 1066,
+    "category": "drive",
+    "tr": "Unipolar CW/CCW sürücü",
+    "en": "Unipolar CW/CCW drive",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-G",
+          "",
+          "I1",
+          "I2",
+          "I3",
+          " ",
+          "Q1",
+          "Q2",
+          "Q3",
+          "Q4"
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "Power"
+    ]
+  },
+  "1067": {
+    "code": 1067,
+    "category": "drive",
+    "tr": "Unipolar CK/UD sürücü",
+    "en": "Unipolar CK/UD drive",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-G",
+          "",
+          "I1",
+          "I2",
+          "I3",
+          " ",
+          "Q1",
+          "Q2",
+          "Q3",
+          "Q4"
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "Power"
+    ]
+  },
+  "1070": {
+    "code": 1070,
+    "category": "relay",
+    "tr": "DC SSR",
+    "en": "DC SSR",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-K",
+          "",
+          "A1",
+          "A2",
+          "1",
+          "2",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "elektronik role",
+      "koruma devre elemanları"
+    ]
+  },
+  "1071": {
+    "code": 1071,
+    "category": "relay",
+    "tr": "AC SSR",
+    "en": "AC SSR",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-K",
+          "",
+          "A1",
+          "A2",
+          "1",
+          "2",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "elektronik role",
+      "koruma devre elemanları"
+    ]
+  },
+  "1072": {
+    "code": 1072,
+    "category": "relay",
+    "tr": "Trifaze SSR",
+    "en": "Three-phase SSR",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-K",
+          "",
+          "1",
+          "3",
+          "5",
+          "2",
+          "4",
+          "6",
+          "A1",
+          "A2"
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "elektronik role",
+      "koruma devre elemanları"
+    ]
+  },
+  "1073": {
+    "code": 1073,
+    "category": "relay",
+    "tr": "Trifaze SSR özel",
+    "en": "Special three-phase SSR",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-K",
+          "",
+          "1",
+          "3",
+          "5",
+          "2",
+          "4",
+          "6",
+          "A1",
+          "A2",
+          "A3"
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "elektronik role",
+      "koruma devre elemanları"
+    ]
+  },
+  "1074": {
+    "code": 1074,
+    "category": "relay",
+    "tr": "Birleşik NO röle",
+    "en": "Integrated NO relay",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-K",
+          "",
+          "A1",
+          "A2",
+          "13",
+          "14",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "elektronik role"
+    ]
+  },
+  "1075": {
+    "code": 1075,
+    "category": "relay",
+    "tr": "Birleşik değiştirici röle",
+    "en": "Integrated changeover relay",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-K",
+          "",
+          "A1",
+          "A2",
+          "12",
+          "11",
+          "14",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "elektronik role"
+    ]
+  },
+  "1076": {
+    "code": 1076,
+    "category": "drive",
+    "tr": "Tanımlanacak kayıt",
+    "en": "Unmapped record",
+    "status": "observed",
+    "examples": [
+      {
+        "fields": [
+          "-K",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 4
+      },
+      {
+        "fields": [
+          "-K",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 8
+      }
+    ],
+    "sourceFiles": [
+      "2D companenetler",
+      "3D companentler"
+    ]
+  },
+  "2000": {
+    "code": 2000,
+    "category": "switchgear",
+    "tr": "Güç kontağı 2P",
+    "en": "Power contact 2P",
+    "status": "visual-match",
+    "examples": [
+      {
+        "fields": [
+          "-KM",
+          "",
+          "1",
+          "3",
+          "2",
+          "4",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "kontaktor , swichler"
+    ]
+  },
+  "2001": {
+    "code": 2001,
+    "category": "switchgear",
+    "tr": "Güç kontağı 3P",
+    "en": "Power contact 3P",
+    "status": "visual-match",
+    "examples": [
+      {
+        "fields": [
+          "-KM1",
+          "",
+          "1",
+          "3",
+          "5",
+          "2",
+          "4",
+          "6",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "viewCode": 0
+      },
+      {
+        "fields": [
+          "-KM",
+          "",
+          "1",
+          "3",
+          "5",
+          "2",
+          "4",
+          "6",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "viewCode": 0
+      },
+      {
+        "fields": [
+          "-K",
+          "",
+          "1",
+          "3",
+          "5",
+          "2",
+          "4",
+          "6",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "KM1 isimli bobin ve KM1 isimli NO kontak",
+      "kontaktor , swichler",
+      "manyotermik anahtarlı mootor devresi"
+    ]
+  },
+  "2002": {
+    "code": 2002,
+    "category": "switchgear",
+    "tr": "Güç kontağı 4P",
+    "en": "Power contact 4P",
+    "status": "visual-match",
+    "examples": [
+      {
+        "fields": [
+          "-KM",
+          "",
+          "1",
+          "3",
+          "5",
+          "7",
+          "2",
+          "4",
+          "6",
+          "8"
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "kontaktor , swichler"
+    ]
+  },
+  "2003": {
+    "code": 2003,
+    "category": "switchgear",
+    "tr": "Manuel şalter 2P",
+    "en": "Manual switch 2P",
+    "status": "visual-match",
+    "examples": [
+      {
+        "fields": [
+          "-S",
+          "",
+          "1",
+          "3",
+          "2",
+          "4",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "kontaktor , swichler"
+    ]
+  },
+  "2004": {
+    "code": 2004,
+    "category": "switchgear",
+    "tr": "Manuel şalter 3P",
+    "en": "Manual switch 3P",
+    "status": "visual-match",
+    "examples": [
+      {
+        "fields": [
+          "-S",
+          "",
+          "1",
+          "3",
+          "5",
+          "2",
+          "4",
+          "6",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "kontaktor , swichler"
+    ]
+  },
+  "2005": {
+    "code": 2005,
+    "category": "switchgear",
+    "tr": "Manuel şalter 4P",
+    "en": "Manual switch 4P",
+    "status": "visual-match",
+    "examples": [
+      {
+        "fields": [
+          "-S",
+          "",
+          "1",
+          "3",
+          "5",
+          "7",
+          "2",
+          "4",
+          "6",
+          "8"
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "kontaktor , swichler"
+    ]
+  },
+  "2006": {
+    "code": 2006,
+    "category": "switchgear",
+    "tr": "Güç kontağı 1P",
+    "en": "Power contact 1P",
+    "status": "visual-match",
+    "examples": [
+      {
+        "fields": [
+          "-KM",
+          "",
+          "1",
+          "2",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "kontaktor , swichler"
+    ]
+  },
+  "2007": {
+    "code": 2007,
+    "category": "switchgear",
+    "tr": "Manuel şalter 1P",
+    "en": "Manual switch 1P",
+    "status": "visual-match",
+    "examples": [
+      {
+        "fields": [
+          "-S",
+          "",
+          "1",
+          "2",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "kontaktor , swichler"
+    ]
+  },
+  "2008": {
+    "code": 2008,
+    "category": "switchgear",
+    "tr": "Özel 3P güç kontağı",
+    "en": "Special 3P power contact",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-KM",
+          "",
+          "1",
+          "3",
+          "5",
+          "2",
+          "4",
+          "6",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "kontaktor , swichler"
+    ]
+  },
+  "2009": {
+    "code": 2009,
+    "category": "switchgear",
+    "tr": "Mekanik kilitleme",
+    "en": "Mechanical interlock",
+    "status": "visual-match",
+    "examples": [
+      {
+        "fields": [
+          "-KM1",
+          "-KM2",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "kontaktor , swichler"
+    ]
+  },
+  "3000": {
+    "code": 3000,
+    "category": "supply",
+    "tr": "Faz L",
+    "en": "Line L",
+    "status": "visual-match",
+    "examples": [
+      {
+        "fields": [
+          "-X",
+          "",
+          "13",
+          "14",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      },
+      {
+        "fields": [
+          "-X",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "Beslemeler",
+      "manyotermik anahtarlı mootor devresi"
+    ]
+  },
+  "3001": {
+    "code": 3001,
+    "category": "supply",
+    "tr": "Nötr N",
+    "en": "Neutral N",
+    "status": "visual-match",
+    "examples": [
+      {
+        "fields": [
+          "-X",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "Beslemeler",
+      "manyotermik anahtarlı mootor devresi"
+    ]
+  },
+  "3002": {
+    "code": 3002,
+    "category": "supply",
+    "tr": "Koruyucu toprak PE",
+    "en": "Protective earth PE",
+    "status": "visual-match",
+    "examples": [
+      {
+        "fields": [
+          "-X",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "Beslemeler"
+    ]
+  },
+  "3003": {
+    "code": 3003,
+    "category": "supply",
+    "tr": "L+N",
+    "en": "L+N",
+    "status": "visual-match",
+    "examples": [
+      {
+        "fields": [
+          "-X",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "Beslemeler"
+    ]
+  },
+  "3004": {
+    "code": 3004,
+    "category": "supply",
+    "tr": "L1+L2+L3",
+    "en": "L1+L2+L3",
+    "status": "visual-match",
+    "examples": [
+      {
+        "fields": [
+          "-X",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "Beslemeler",
+      "manyotermik anahtarlı mootor devresi"
+    ]
+  },
+  "3005": {
+    "code": 3005,
+    "category": "supply",
+    "tr": "L1+L2+L3+PE",
+    "en": "L1+L2+L3+PE",
+    "status": "visual-match",
+    "examples": [
+      {
+        "fields": [
+          "-X",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "Beslemeler"
+    ]
+  },
+  "3006": {
+    "code": 3006,
+    "category": "supply",
+    "tr": "L1+L2+L3+N",
+    "en": "L1+L2+L3+N",
+    "status": "visual-match",
+    "examples": [
+      {
+        "fields": [
+          "-X",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "Beslemeler"
+    ]
+  },
+  "3007": {
+    "code": 3007,
+    "category": "supply",
+    "tr": "L1+L2+L3+N+PE",
+    "en": "L1+L2+L3+N+PE",
+    "status": "visual-match",
+    "examples": [
+      {
+        "fields": [
+          "-X",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "Beslemeler"
+    ]
+  },
+  "3008": {
+    "code": 3008,
+    "category": "supply",
+    "tr": "DC pozitif",
+    "en": "DC positive",
+    "status": "visual-match",
+    "examples": [
+      {
+        "fields": [
+          "-X",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "Beslemeler",
+      "Ladder"
+    ]
+  },
+  "3009": {
+    "code": 3009,
+    "category": "supply",
+    "tr": "DC negatif",
+    "en": "DC negative",
+    "status": "visual-match",
+    "examples": [
+      {
+        "fields": [
+          "-X",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "Beslemeler",
+      "Ladder"
+    ]
+  },
+  "3010": {
+    "code": 3010,
+    "category": "supply",
+    "tr": "DC +/−",
+    "en": "DC +/−",
+    "status": "visual-match",
+    "examples": [
+      {
+        "fields": [
+          "-X",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "Beslemeler"
+    ]
+  },
+  "3011": {
+    "code": 3011,
+    "category": "supply",
+    "tr": "L+N+PE",
+    "en": "L+N+PE",
+    "status": "visual-match",
+    "examples": [
+      {
+        "fields": [
+          "-X",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "Beslemeler"
+    ]
+  },
+  "3012": {
+    "code": 3012,
+    "category": "supply",
+    "tr": "Tek fazlı transformatör",
+    "en": "Single-phase transformer",
+    "status": "visual-match",
+    "examples": [
+      {
+        "fields": [
+          "-T",
+          "",
+          "1",
+          "2",
+          "3",
+          "4",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "Beslemeler"
+    ]
+  },
+  "3013": {
+    "code": 3013,
+    "category": "supply",
+    "tr": "Köprü doğrultucu",
+    "en": "Bridge rectifier",
+    "status": "visual-match",
+    "examples": [
+      {
+        "fields": [
+          "-V",
+          "",
+          "1",
+          "2",
+          "3",
+          "4",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "Beslemeler"
+    ]
+  },
+  "3014": {
+    "code": 3014,
+    "category": "supply",
+    "tr": "Tek fazlı AC/DC güç kaynağı",
+    "en": "Single-phase AC/DC supply",
+    "status": "visual-match",
+    "examples": [
+      {
+        "fields": [
+          "-V",
+          "",
+          "1",
+          "2",
+          "3",
+          "4",
+          "PE",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "Beslemeler"
+    ]
+  },
+  "3015": {
+    "code": 3015,
+    "category": "supply",
+    "tr": "Toprak",
+    "en": "Earth",
+    "status": "visual-match",
+    "examples": [
+      {
+        "fields": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "Beslemeler"
+    ]
+  },
+  "3016": {
+    "code": 3016,
+    "category": "supply",
+    "tr": "Diyot",
+    "en": "Diode",
+    "status": "visual-match",
+    "examples": [
+      {
+        "fields": [
+          "-D",
+          "",
+          "1",
+          "2",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "Beslemeler"
+    ]
+  },
+  "3017": {
+    "code": 3017,
+    "category": "supply",
+    "tr": "Üç fazlı transformatör",
+    "en": "Three-phase transformer",
+    "status": "visual-match",
+    "examples": [
+      {
+        "fields": [
+          "-T",
+          "",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "Beslemeler"
+    ]
+  },
+  "3018": {
+    "code": 3018,
+    "category": "supply",
+    "tr": "Üç fazlı AC/DC güç kaynağı",
+    "en": "Three-phase AC/DC supply",
+    "status": "visual-match",
+    "examples": [
+      {
+        "fields": [
+          "-V",
+          "",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "PE",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "Beslemeler"
+    ]
+  },
+  "3019": {
+    "code": 3019,
+    "category": "supply",
+    "tr": "Pil",
+    "en": "Cell",
+    "status": "visual-match",
+    "examples": [
+      {
+        "fields": [
+          "-V",
+          "",
+          "+",
+          "-",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "Beslemeler"
+    ]
+  },
+  "3020": {
+    "code": 3020,
+    "category": "supply",
+    "tr": "Priz adayı",
+    "en": "Socket candidate",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-TC",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "Beslemeler"
+    ]
+  },
+  "4000": {
+    "code": 4000,
+    "category": "wire",
+    "tr": "İletken",
+    "en": "Conductor",
+    "status": "sample-match",
+    "examples": [
+      {
+        "fields": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      },
+      {
+        "fields": [
+          "-H",
+          "",
+          "X1",
+          "X2",
+          "0",
+          "2",
+          "4",
+          "6",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "viewCode": 0
+      },
+      {
+        "fields": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 1
+      }
+    ],
+    "sourceFiles": [
+      "Dört yönlü, bağlantılı",
+      "Dört yönlü, bağlantılı 2 tip çizimli",
+      "Dört yönlü, bağlantısız",
+      "Kablo",
+      "kablolar ve bağlantılar",
+      "manyotermik anahtarlı mootor devresi",
+      "İki kablonun kesiştiği fakat birleşmedi",
+      "İki kablonun kesiştiği ve birleştiği devre"
+    ]
+  },
+  "4001": {
+    "code": 4001,
+    "category": "wire",
+    "tr": "Bağlantı noktası",
+    "en": "Junction",
+    "status": "sample-match",
+    "examples": [
+      {
+        "fields": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "Dört yönlü, bağlantılı",
+      "Dört yönlü, bağlantılı 2 tip çizimli",
+      "Logic",
+      "kablolar ve bağlantılar",
+      "manyotermik anahtarlı mootor devresi"
+    ]
+  },
+  "4002": {
+    "code": 4002,
+    "category": "wire",
+    "tr": "Tanımlanacak kayıt",
+    "en": "Unmapped record",
+    "status": "observed",
+    "examples": [
+      {
+        "fields": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "kablolar ve bağlantılar"
+    ]
+  },
+  "4003": {
+    "code": 4003,
+    "category": "wire",
+    "tr": "Tanımlanacak kayıt",
+    "en": "Unmapped record",
+    "status": "observed",
+    "examples": [
+      {
+        "fields": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "kablolar ve bağlantılar"
+    ]
+  },
+  "4004": {
+    "code": 4004,
+    "category": "wire",
+    "tr": "Tanımlanacak kayıt",
+    "en": "Unmapped record",
+    "status": "observed",
+    "examples": [
+      {
+        "fields": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "kablolar ve bağlantılar"
+    ]
+  },
+  "4009": {
+    "code": 4009,
+    "category": "wire",
+    "tr": "Tanımlanacak kayıt",
+    "en": "Unmapped record",
+    "status": "observed",
+    "examples": [
+      {
+        "fields": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "kablolar ve bağlantılar"
+    ]
+  },
+  "4010": {
+    "code": 4010,
+    "category": "wire",
+    "tr": "Tanımlanacak kayıt",
+    "en": "Unmapped record",
+    "status": "observed",
+    "examples": [
+      {
+        "fields": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "kablolar ve bağlantılar"
+    ]
+  },
+  "4011": {
+    "code": 4011,
+    "category": "wire",
+    "tr": "Tanımlanacak kayıt",
+    "en": "Unmapped record",
+    "status": "observed",
+    "examples": [
+      {
+        "fields": [
+          "-X",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 2
+      },
+      {
+        "fields": [
+          "-X",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 6
+      },
+      {
+        "fields": [
+          "-X",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "2D companenetler",
+      "3D companentler",
+      "kablolar ve bağlantılar"
+    ]
+  },
+  "4012": {
+    "code": 4012,
+    "category": "wire",
+    "tr": "Tanımlanacak kayıt",
+    "en": "Unmapped record",
+    "status": "observed",
+    "examples": [
+      {
+        "fields": [
+          "-X",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "kablolar ve bağlantılar"
+    ]
+  },
+  "4013": {
+    "code": 4013,
+    "category": "wire",
+    "tr": "Tanımlanacak kayıt",
+    "en": "Unmapped record",
+    "status": "observed",
+    "examples": [
+      {
+        "fields": [
+          "-X",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "kablolar ve bağlantılar"
+    ]
+  },
+  "4014": {
+    "code": 4014,
+    "category": "wire",
+    "tr": "Tanımlanacak kayıt",
+    "en": "Unmapped record",
+    "status": "observed",
+    "examples": [
+      {
+        "fields": [
+          "-X",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "kablolar ve bağlantılar"
+    ]
+  },
+  "4015": {
+    "code": 4015,
+    "category": "wire",
+    "tr": "Tanımlanacak kayıt",
+    "en": "Unmapped record",
+    "status": "observed",
+    "examples": [
+      {
+        "fields": [
+          "-X",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "kablolar ve bağlantılar"
+    ]
+  },
+  "4016": {
+    "code": 4016,
+    "category": "wire",
+    "tr": "Tanımlanacak kayıt",
+    "en": "Unmapped record",
+    "status": "observed",
+    "examples": [
+      {
+        "fields": [
+          "-X",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "kablolar ve bağlantılar"
+    ]
+  },
+  "4017": {
+    "code": 4017,
+    "category": "wire",
+    "tr": "Tanımlanacak kayıt",
+    "en": "Unmapped record",
+    "status": "observed",
+    "examples": [
+      {
+        "fields": [
+          "-X",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "kablolar ve bağlantılar"
+    ]
+  },
+  "4018": {
+    "code": 4018,
+    "category": "wire",
+    "tr": "Tanımlanacak kayıt",
+    "en": "Unmapped record",
+    "status": "observed",
+    "examples": [
+      {
+        "fields": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "Ladder",
+      "Logic",
+      "kablolar ve bağlantılar"
+    ]
+  },
+  "4019": {
+    "code": 4019,
+    "category": "wire",
+    "tr": "Tanımlanacak kayıt",
+    "en": "Unmapped record",
+    "status": "observed",
+    "examples": [
+      {
+        "fields": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "Ladder",
+      "kablolar ve bağlantılar"
+    ]
+  },
+  "5000": {
+    "code": 5000,
+    "category": "protection",
+    "tr": "Sigorta 1P",
+    "en": "Fuse 1P",
+    "status": "visual-match",
+    "examples": [
+      {
+        "fields": [
+          "-F",
+          "",
+          "1",
+          "2",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "koruma devre elemanları"
+    ]
+  },
+  "5001": {
+    "code": 5001,
+    "category": "protection",
+    "tr": "Sigorta 1P+N",
+    "en": "Fuse 1P+N",
+    "status": "visual-match",
+    "examples": [
+      {
+        "fields": [
+          "-F",
+          "",
+          "1",
+          "3",
+          "2",
+          "4",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "koruma devre elemanları"
+    ]
+  },
+  "5002": {
+    "code": 5002,
+    "category": "protection",
+    "tr": "Sigorta 2P",
+    "en": "Fuse 2P",
+    "status": "visual-match",
+    "examples": [
+      {
+        "fields": [
+          "-F",
+          "",
+          "1",
+          "3",
+          "2",
+          "4",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "koruma devre elemanları"
+    ]
+  },
+  "5003": {
+    "code": 5003,
+    "category": "protection",
+    "tr": "Sigorta 3P",
+    "en": "Fuse 3P",
+    "status": "visual-match",
+    "examples": [
+      {
+        "fields": [
+          "-F",
+          "",
+          "1",
+          "3",
+          "5",
+          "2",
+          "4",
+          "6",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "koruma devre elemanları"
+    ]
+  },
+  "5004": {
+    "code": 5004,
+    "category": "protection",
+    "tr": "Sigorta 3P+N",
+    "en": "Fuse 3P+N",
+    "status": "visual-match",
+    "examples": [
+      {
+        "fields": [
+          "-F",
+          "",
+          "1",
+          "3",
+          "5",
+          "7",
+          "2",
+          "4",
+          "6",
+          "8"
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "koruma devre elemanları"
+    ]
+  },
+  "5005": {
+    "code": 5005,
+    "category": "protection",
+    "tr": "Sigortalı ayırıcı 1P",
+    "en": "Fuse-disconnector 1P",
+    "status": "visual-match",
+    "examples": [
+      {
+        "fields": [
+          "-F",
+          "",
+          "1",
+          "2",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "koruma devre elemanları"
+    ]
+  },
+  "5006": {
+    "code": 5006,
+    "category": "protection",
+    "tr": "Sigortalı ayırıcı 1P+N",
+    "en": "Fuse-disconnector 1P+N",
+    "status": "visual-match",
+    "examples": [
+      {
+        "fields": [
+          "-F",
+          "",
+          "1",
+          "3",
+          "2",
+          "4",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "koruma devre elemanları"
+    ]
+  },
+  "5007": {
+    "code": 5007,
+    "category": "protection",
+    "tr": "Sigortalı ayırıcı 2P",
+    "en": "Fuse-disconnector 2P",
+    "status": "visual-match",
+    "examples": [
+      {
+        "fields": [
+          "-F",
+          "",
+          "1",
+          "3",
+          "2",
+          "4",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "koruma devre elemanları"
+    ]
+  },
+  "5008": {
+    "code": 5008,
+    "category": "protection",
+    "tr": "Sigortalı ayırıcı 3P",
+    "en": "Fuse-disconnector 3P",
+    "status": "visual-match",
+    "examples": [
+      {
+        "fields": [
+          "-F",
+          "",
+          "1",
+          "3",
+          "5",
+          "2",
+          "4",
+          "6",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "koruma devre elemanları"
+    ]
+  },
+  "5009": {
+    "code": 5009,
+    "category": "protection",
+    "tr": "Sigortalı ayırıcı 3P+N",
+    "en": "Fuse-disconnector 3P+N",
+    "status": "visual-match",
+    "examples": [
+      {
+        "fields": [
+          "-F",
+          "",
+          "1",
+          "3",
+          "5",
+          "7",
+          "2",
+          "4",
+          "6",
+          "8"
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "koruma devre elemanları"
+    ]
+  },
+  "6000": {
+    "code": 6000,
+    "category": "protection",
+    "tr": "Otomatik sigorta 1P",
+    "en": "Circuit breaker 1P",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-F",
+          "",
+          "1",
+          "2",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "koruma devre elemanları"
+    ]
+  },
+  "6001": {
+    "code": 6001,
+    "category": "protection",
+    "tr": "Otomatik sigorta 1P+N",
+    "en": "Circuit breaker 1P+N",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-F",
+          "",
+          "1",
+          "3",
+          "2",
+          "4",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "koruma devre elemanları"
+    ]
+  },
+  "6002": {
+    "code": 6002,
+    "category": "protection",
+    "tr": "Otomatik sigorta 2P",
+    "en": "Circuit breaker 2P",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-F",
+          "",
+          "1",
+          "3",
+          "2",
+          "4",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "koruma devre elemanları"
+    ]
+  },
+  "6003": {
+    "code": 6003,
+    "category": "protection",
+    "tr": "Otomatik sigorta 3P",
+    "en": "Circuit breaker 3P",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-F",
+          "",
+          "1",
+          "3",
+          "5",
+          "2",
+          "4",
+          "6",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "koruma devre elemanları"
+    ]
+  },
+  "6004": {
+    "code": 6004,
+    "category": "protection",
+    "tr": "Otomatik sigorta 3P+N",
+    "en": "Circuit breaker 3P+N",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-F",
+          "",
+          "1",
+          "3",
+          "5",
+          "7",
+          "2",
+          "4",
+          "6",
+          "8"
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "koruma devre elemanları"
+    ]
+  },
+  "6005": {
+    "code": 6005,
+    "category": "protection",
+    "tr": "Kaçak akım rölesi 2P",
+    "en": "RCD 2P",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-F",
+          "",
+          "1",
+          "3",
+          "2",
+          "4",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "koruma devre elemanları"
+    ]
+  },
+  "6006": {
+    "code": 6006,
+    "category": "protection",
+    "tr": "Kaçak akım rölesi 4P adayı",
+    "en": "RCD 4P candidate",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-F",
+          "",
+          "1",
+          "3",
+          "5",
+          "7",
+          "2",
+          "4",
+          "6",
+          "8"
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "koruma devre elemanları"
+    ]
+  },
+  "6007": {
+    "code": 6007,
+    "category": "protection",
+    "tr": "Termik röle",
+    "en": "Thermal overload relay",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-F",
+          "",
+          "1",
+          "3",
+          "5",
+          "2",
+          "4",
+          "6",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "koruma devre elemanları"
+    ]
+  },
+  "6008": {
+    "code": 6008,
+    "category": "protection",
+    "tr": "Manyetotermik koruma 2P",
+    "en": "Thermomagnetic protection 2P",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-Q",
+          "",
+          "1",
+          "3",
+          "2",
+          "4",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "koruma devre elemanları"
+    ]
+  },
+  "6009": {
+    "code": 6009,
+    "category": "protection",
+    "tr": "Manyetotermik koruma 3P",
+    "en": "Thermomagnetic protection 3P",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-Q",
+          "",
+          "1",
+          "3",
+          "5",
+          "2",
+          "4",
+          "6",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "koruma devre elemanları",
+      "manyotermik anahtarlı mootor devresi"
+    ]
+  },
+  "6010": {
+    "code": 6010,
+    "category": "protection",
+    "tr": "Manyetotermik koruma 1P",
+    "en": "Thermomagnetic protection 1P",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-Q",
+          "",
+          "1",
+          "2",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "koruma devre elemanları"
+    ]
+  },
+  "6011": {
+    "code": 6011,
+    "category": "protection",
+    "tr": "Manyetotermik koruma 1P+N",
+    "en": "Thermomagnetic protection 1P+N",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-Q",
+          "",
+          "1",
+          "3",
+          "2",
+          "4",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "koruma devre elemanları"
+    ]
+  },
+  "6012": {
+    "code": 6012,
+    "category": "protection",
+    "tr": "Manyetotermik koruma 3P+N",
+    "en": "Thermomagnetic protection 3P+N",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-Q",
+          "",
+          "1",
+          "3",
+          "5",
+          "7",
+          "2",
+          "4",
+          "6",
+          "8"
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "koruma devre elemanları"
+    ]
+  },
+  "6013": {
+    "code": 6013,
+    "category": "protection",
+    "tr": "Parafudr 2 hat",
+    "en": "Surge protector 2 lines",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-F",
+          "",
+          "1",
+          "2",
+          "3",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "koruma devre elemanları"
+    ]
+  },
+  "6014": {
+    "code": 6014,
+    "category": "protection",
+    "tr": "Parafudr 4 hat",
+    "en": "Surge protector 4 lines",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-F",
+          "",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "koruma devre elemanları"
+    ]
+  },
+  "6015": {
+    "code": 6015,
+    "category": "protection",
+    "tr": "Tanımlanacak kayıt",
+    "en": "Unmapped record",
+    "status": "observed",
+    "examples": [
+      {
+        "fields": [
+          "-Q",
+          "",
+          "1",
+          "3",
+          "5",
+          "2",
+          "4",
+          "6",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "viewCode": 4
+      },
+      {
+        "fields": [
+          "-Q",
+          "",
+          "1",
+          "3",
+          "5",
+          "2",
+          "4",
+          "6",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "viewCode": 8
+      }
+    ],
+    "sourceFiles": [
+      "2D companenetler",
+      "3D companentler"
+    ]
+  },
+  "6016": {
+    "code": 6016,
+    "category": "protection",
+    "tr": "Tanımlanacak kayıt",
+    "en": "Unmapped record",
+    "status": "observed",
+    "examples": [
+      {
+        "fields": [
+          "-F",
+          "",
+          "1",
+          "3",
+          "5",
+          "2",
+          "4",
+          "6",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "viewCode": 4
+      },
+      {
+        "fields": [
+          "-F",
+          "",
+          "1",
+          "3",
+          "5",
+          "2",
+          "4",
+          "6",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "viewCode": 8
+      }
+    ],
+    "sourceFiles": [
+      "2D companenetler",
+      "3D companentler"
+    ]
+  },
+  "6017": {
+    "code": 6017,
+    "category": "protection",
+    "tr": "Tanımlanacak kayıt",
+    "en": "Unmapped record",
+    "status": "observed",
+    "examples": [
+      {
+        "fields": [
+          "-F",
+          "",
+          "N",
+          "1",
+          "3",
+          "5",
+          "2",
+          "4",
+          "6",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "viewCode": 13
+      },
+      {
+        "fields": [
+          "-F",
+          "",
+          "N",
+          "1",
+          "3",
+          "5",
+          "2",
+          "4",
+          "6",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "viewCode": 26
+      }
+    ],
+    "sourceFiles": [
+      "2D companenetler",
+      "3D companentler"
+    ]
+  },
+  "6018": {
+    "code": 6018,
+    "category": "protection",
+    "tr": "Tanımlanacak kayıt",
+    "en": "Unmapped record",
+    "status": "observed",
+    "examples": [
+      {
+        "fields": [
+          "-F",
+          "",
+          "N",
+          "1",
+          "3",
+          "5",
+          "2",
+          "4",
+          "6",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "viewCode": 13
+      },
+      {
+        "fields": [
+          "-F",
+          "",
+          "N",
+          "1",
+          "3",
+          "5",
+          "2",
+          "4",
+          "6",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "viewCode": 17
+      }
+    ],
+    "sourceFiles": [
+      "2D companenetler",
+      "3D companentler"
+    ]
+  },
+  "6019": {
+    "code": 6019,
+    "category": "protection",
+    "tr": "Tanımlanacak kayıt",
+    "en": "Unmapped record",
+    "status": "observed",
+    "examples": [
+      {
+        "fields": [
+          "-S",
+          "",
+          "N",
+          "1",
+          "3",
+          "5",
+          "2",
+          "4",
+          "6",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "viewCode": 13
+      },
+      {
+        "fields": [
+          "-S",
+          "",
+          "N",
+          "1",
+          "3",
+          "5",
+          "2",
+          "4",
+          "6",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "viewCode": 26
+      }
+    ],
+    "sourceFiles": [
+      "2D companenetler",
+      "3D companentler"
+    ]
+  },
+  "6020": {
+    "code": 6020,
+    "category": "protection",
+    "tr": "Tanımlanacak kayıt",
+    "en": "Unmapped record",
+    "status": "observed",
+    "examples": [
+      {
+        "fields": [
+          "-S",
+          "",
+          "N",
+          "1",
+          "3",
+          "5",
+          "2",
+          "4",
+          "6",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "viewCode": 13
+      },
+      {
+        "fields": [
+          "-S",
+          "",
+          "N",
+          "1",
+          "3",
+          "5",
+          "2",
+          "4",
+          "6",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "viewCode": 26
+      }
+    ],
+    "sourceFiles": [
+      "2D companenetler",
+      "3D companentler"
+    ]
+  },
+  "7000": {
+    "code": 7000,
+    "category": "contact",
+    "tr": "Yardımcı kontak NO",
+    "en": "Auxiliary contact NO",
+    "status": "visual-match",
+    "examples": [
+      {
+        "fields": [
+          "-K",
+          "",
+          "13",
+          "14",
+          "5",
+          "2",
+          "4",
+          "6",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "viewCode": 0
+      },
+      {
+        "fields": [
+          "-K",
+          "",
+          "13",
+          "14",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "NO contak",
+      "manyotermik anahtarlı mootor devresi",
+      "yardımcı kontaklar, zaman kontakları"
+    ]
+  },
+  "7001": {
+    "code": 7001,
+    "category": "contact",
+    "tr": "Yardımcı kontak NC",
+    "en": "Auxiliary contact NC",
+    "status": "visual-match",
+    "examples": [
+      {
+        "fields": [
+          "-K",
+          "",
+          "11",
+          "12",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "yardımcı kontaklar, zaman kontakları"
+    ]
+  },
+  "7002": {
+    "code": 7002,
+    "category": "contact",
+    "tr": "Yardımcı kontak NO+NC",
+    "en": "Auxiliary contact NO+NC",
+    "status": "visual-match",
+    "examples": [
+      {
+        "fields": [
+          "-K",
+          "",
+          "11",
+          "13",
+          "12",
+          "14",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "yardımcı kontaklar, zaman kontakları"
+    ]
+  },
+  "7003": {
+    "code": 7003,
+    "category": "contact",
+    "tr": "Yardımcı kontak Değiştirici",
+    "en": "Auxiliary contact Changeover",
+    "status": "visual-match",
+    "examples": [
+      {
+        "fields": [
+          "-K",
+          "",
+          "11",
+          "12",
+          "14",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "yardımcı kontaklar, zaman kontakları"
+    ]
+  },
+  "7004": {
+    "code": 7004,
+    "category": "contact",
+    "tr": "Zamanlı kontak 1 / NO",
+    "en": "Timed contact 1 / NO",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-KA",
+          "",
+          "67",
+          "68",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "yardımcı kontaklar, zaman kontakları"
+    ]
+  },
+  "7005": {
+    "code": 7005,
+    "category": "contact",
+    "tr": "Zamanlı kontak 1 / NC",
+    "en": "Timed contact 1 / NC",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-KA",
+          "",
+          "55",
+          "56",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "yardımcı kontaklar, zaman kontakları"
+    ]
+  },
+  "7006": {
+    "code": 7006,
+    "category": "contact",
+    "tr": "Zamanlı kontak 1 / NO+NC",
+    "en": "Timed contact 1 / NO+NC",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-KA",
+          "",
+          "55",
+          "57",
+          "56",
+          "58",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "yardımcı kontaklar, zaman kontakları"
+    ]
+  },
+  "7007": {
+    "code": 7007,
+    "category": "contact",
+    "tr": "Zamanlı kontak 1 / Değiştirici",
+    "en": "Timed contact 1 / Changeover",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-KA",
+          "",
+          "55",
+          "56",
+          "58",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "yardımcı kontaklar, zaman kontakları"
+    ]
+  },
+  "7008": {
+    "code": 7008,
+    "category": "contact",
+    "tr": "Zamanlı kontak 2 / NO",
+    "en": "Timed contact 2 / NO",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-KA",
+          "",
+          "67",
+          "68",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "yardımcı kontaklar, zaman kontakları"
+    ]
+  },
+  "7009": {
+    "code": 7009,
+    "category": "contact",
+    "tr": "Zamanlı kontak 2 / NC",
+    "en": "Timed contact 2 / NC",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-KA",
+          "",
+          "55",
+          "56",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "yardımcı kontaklar, zaman kontakları"
+    ]
+  },
+  "7010": {
+    "code": 7010,
+    "category": "contact",
+    "tr": "Zamanlı kontak 2 / NO+NC",
+    "en": "Timed contact 2 / NO+NC",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-KA",
+          "",
+          "55",
+          "57",
+          "56",
+          "58",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "yardımcı kontaklar, zaman kontakları"
+    ]
+  },
+  "7011": {
+    "code": 7011,
+    "category": "contact",
+    "tr": "Zamanlı kontak 2 / Değiştirici",
+    "en": "Timed contact 2 / Changeover",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-KA",
+          "",
+          "55",
+          "56",
+          "58",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "yardımcı kontaklar, zaman kontakları"
+    ]
+  },
+  "7012": {
+    "code": 7012,
+    "category": "contact",
+    "tr": "Zamanlı kontak 3 / NO",
+    "en": "Timed contact 3 / NO",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-KA",
+          "",
+          "67",
+          "68",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "yardımcı kontaklar, zaman kontakları"
+    ]
+  },
+  "7013": {
+    "code": 7013,
+    "category": "contact",
+    "tr": "Zamanlı kontak 3 / NC",
+    "en": "Timed contact 3 / NC",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-KA",
+          "",
+          "55",
+          "56",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "yardımcı kontaklar, zaman kontakları"
+    ]
+  },
+  "7014": {
+    "code": 7014,
+    "category": "contact",
+    "tr": "Zamanlı kontak 3 / NO+NC",
+    "en": "Timed contact 3 / NO+NC",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-KA",
+          "",
+          "55",
+          "57",
+          "56",
+          "58",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "yardımcı kontaklar, zaman kontakları"
+    ]
+  },
+  "7015": {
+    "code": 7015,
+    "category": "contact",
+    "tr": "Zamanlı kontak 3 / Değiştirici",
+    "en": "Timed contact 3 / Changeover",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-KA",
+          "",
+          "55",
+          "56",
+          "58",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "yardımcı kontaklar, zaman kontakları"
+    ]
+  },
+  "7016": {
+    "code": 7016,
+    "category": "contact",
+    "tr": "Tanımlanacak kayıt",
+    "en": "Unmapped record",
+    "status": "observed",
+    "examples": [
+      {
+        "fields": [
+          "-KA",
+          "",
+          "13",
+          "14",
+          "0",
+          "1",
+          "9",
+          "1",
+          "5",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "viewCode": 1
+      },
+      {
+        "fields": [
+          "-KA",
+          "",
+          "13",
+          "14",
+          "0",
+          "1",
+          "9",
+          "1",
+          "5",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "viewCode": 2
+      }
+    ],
+    "sourceFiles": [
+      "2D companenetler",
+      "3D companentler"
+    ]
+  },
+  "7017": {
+    "code": 7017,
+    "category": "contact",
+    "tr": "Tanımlanacak kayıt",
+    "en": "Unmapped record",
+    "status": "observed",
+    "examples": [
+      {
+        "fields": [
+          "-KA",
+          "",
+          "13",
+          "14",
+          "0",
+          "1",
+          "9",
+          "1",
+          "5",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "viewCode": 1
+      },
+      {
+        "fields": [
+          "-KA",
+          "",
+          "13",
+          "14",
+          "0",
+          "1",
+          "9",
+          "1",
+          "5",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "viewCode": 2
+      }
+    ],
+    "sourceFiles": [
+      "2D companenetler",
+      "3D companentler"
+    ]
+  },
+  "7018": {
+    "code": 7018,
+    "category": "contact",
+    "tr": "Tanımlanacak kayıt",
+    "en": "Unmapped record",
+    "status": "observed",
+    "examples": [
+      {
+        "fields": [
+          "-KM",
+          "",
+          "A1",
+          "A2",
+          "1",
+          "2",
+          "3",
+          "4",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "viewCode": 4
+      },
+      {
+        "fields": [
+          "-KM",
+          "",
+          "A1",
+          "A2",
+          "1",
+          "2",
+          "3",
+          "4",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "viewCode": 8
+      }
+    ],
+    "sourceFiles": [
+      "2D companenetler",
+      "3D companentler"
+    ]
+  },
+  "7019": {
+    "code": 7019,
+    "category": "contact",
+    "tr": "Tanımlanacak kayıt",
+    "en": "Unmapped record",
+    "status": "observed",
+    "examples": [
+      {
+        "fields": [
+          "-KM",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 4
+      }
+    ],
+    "sourceFiles": [
+      "2D companenetler"
+    ]
+  },
+  "7020": {
+    "code": 7020,
+    "category": "contact",
+    "tr": "Tanımlanacak kayıt",
+    "en": "Unmapped record",
+    "status": "observed",
+    "examples": [
+      {
+        "fields": [
+          "-KM",
+          "",
+          "",
+          "",
+          "0",
+          "1",
+          "9",
+          "1",
+          "5",
+          ""
+        ],
+        "flags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 4
+      },
+      {
+        "fields": [
+          "-KM",
+          "",
+          "",
+          "",
+          "0",
+          "1",
+          "9",
+          "1",
+          "5",
+          ""
+        ],
+        "flags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 8
+      }
+    ],
+    "sourceFiles": [
+      "2D companenetler",
+      "3D companentler"
+    ]
+  },
+  "7021": {
+    "code": 7021,
+    "category": "contact",
+    "tr": "Tanımlanacak kayıt",
+    "en": "Unmapped record",
+    "status": "observed",
+    "examples": [
+      {
+        "fields": [
+          "-KM",
+          "",
+          "",
+          "",
+          "0",
+          "1",
+          "9",
+          "1",
+          "5",
+          ""
+        ],
+        "flags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 4
+      },
+      {
+        "fields": [
+          "-KM",
+          "",
+          "",
+          "",
+          "0",
+          "1",
+          "9",
+          "1",
+          "5",
+          ""
+        ],
+        "flags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 8
+      }
+    ],
+    "sourceFiles": [
+      "2D companenetler",
+      "3D companentler"
+    ]
+  },
+  "7500": {
+    "code": 7500,
+    "category": "sensor",
+    "tr": "Endüktif NO",
+    "en": "Inductive NO",
+    "status": "visual-match",
+    "examples": [
+      {
+        "fields": [
+          "-B",
+          "",
+          "1",
+          "2",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "dedektors, sensörler"
+    ]
+  },
+  "7506": {
+    "code": 7506,
+    "category": "sensor",
+    "tr": "Kapasitif NO",
+    "en": "Capacitive NO",
+    "status": "visual-match",
+    "examples": [
+      {
+        "fields": [
+          "-B",
+          "",
+          "1",
+          "2",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "dedektors, sensörler"
+    ]
+  },
+  "7512": {
+    "code": 7512,
+    "category": "sensor",
+    "tr": "Manyetik NO",
+    "en": "Magnetic NO",
+    "status": "visual-match",
+    "examples": [
+      {
+        "fields": [
+          "-B",
+          "",
+          "1",
+          "2",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "dedektors, sensörler"
+    ]
+  },
+  "7520": {
+    "code": 7520,
+    "category": "sensor",
+    "tr": "Endüktif NC",
+    "en": "Inductive NC",
+    "status": "visual-match",
+    "examples": [
+      {
+        "fields": [
+          "-B",
+          "",
+          "1",
+          "2",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "dedektors, sensörler"
+    ]
+  },
+  "7526": {
+    "code": 7526,
+    "category": "sensor",
+    "tr": "Kapasitif NC",
+    "en": "Capacitive NC",
+    "status": "visual-match",
+    "examples": [
+      {
+        "fields": [
+          "-B",
+          "",
+          "1",
+          "2",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "dedektors, sensörler"
+    ]
+  },
+  "7532": {
+    "code": 7532,
+    "category": "sensor",
+    "tr": "Manyetik NC",
+    "en": "Magnetic NC",
+    "status": "visual-match",
+    "examples": [
+      {
+        "fields": [
+          "-B",
+          "",
+          "1",
+          "2",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "dedektors, sensörler"
+    ]
+  },
+  "7550": {
+    "code": 7550,
+    "category": "sensor",
+    "tr": "Optik sensör",
+    "en": "Optical sensor",
+    "status": "visual-match",
+    "examples": [
+      {
+        "fields": [
+          "-B",
+          "",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "dedektors, sensörler"
+    ]
+  },
+  "7551": {
+    "code": 7551,
+    "category": "sensor",
+    "tr": "Optik verici",
+    "en": "Optical emitter",
+    "status": "visual-match",
+    "examples": [
+      {
+        "fields": [
+          "-B",
+          "",
+          "1",
+          "2",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "dedektors, sensörler"
+    ]
+  },
+  "7553": {
+    "code": 7553,
+    "category": "sensor",
+    "tr": "Optik alıcı NO",
+    "en": "Optical receiver NO",
+    "status": "visual-match",
+    "examples": [
+      {
+        "fields": [
+          "-B",
+          "",
+          "1",
+          "2",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "dedektors, sensörler"
+    ]
+  },
+  "7559": {
+    "code": 7559,
+    "category": "sensor",
+    "tr": "Optik alıcı NC",
+    "en": "Optical receiver NC",
+    "status": "visual-match",
+    "examples": [
+      {
+        "fields": [
+          "-B",
+          "",
+          "1",
+          "2",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "dedektors, sensörler"
+    ]
+  },
+  "7570": {
+    "code": 7570,
+    "category": "sensor",
+    "tr": "Basınç NO",
+    "en": "Pressure NO",
+    "status": "visual-match",
+    "examples": [
+      {
+        "fields": [
+          "-B",
+          "",
+          "1",
+          "2",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "dedektors, sensörler"
+    ]
+  },
+  "7576": {
+    "code": 7576,
+    "category": "sensor",
+    "tr": "Vakum NO",
+    "en": "Vacuum NO",
+    "status": "visual-match",
+    "examples": [
+      {
+        "fields": [
+          "-B",
+          "",
+          "1",
+          "2",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "dedektors, sensörler"
+    ]
+  },
+  "7582": {
+    "code": 7582,
+    "category": "sensor",
+    "tr": "Basınç NC",
+    "en": "Pressure NC",
+    "status": "visual-match",
+    "examples": [
+      {
+        "fields": [
+          "-B",
+          "",
+          "1",
+          "2",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "dedektors, sensörler"
+    ]
+  },
+  "7588": {
+    "code": 7588,
+    "category": "sensor",
+    "tr": "Vakum NC",
+    "en": "Vacuum NC",
+    "status": "visual-match",
+    "examples": [
+      {
+        "fields": [
+          "-B",
+          "",
+          "1",
+          "2",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "dedektors, sensörler"
+    ]
+  },
+  "7594": {
+    "code": 7594,
+    "category": "sensor",
+    "tr": "Sıcaklık NO",
+    "en": "Temperature NO",
+    "status": "visual-match",
+    "examples": [
+      {
+        "fields": [
+          "-B",
+          "",
+          "1",
+          "2",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "dedektors, sensörler"
+    ]
+  },
+  "7600": {
+    "code": 7600,
+    "category": "sensor",
+    "tr": "Sıcaklık NC",
+    "en": "Temperature NC",
+    "status": "visual-match",
+    "examples": [
+      {
+        "fields": [
+          "-B",
+          "",
+          "1",
+          "2",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "dedektors, sensörler"
+    ]
+  },
+  "8000": {
+    "code": 8000,
+    "category": "control",
+    "tr": "Buton NO",
+    "en": "Pushbutton NO",
+    "status": "visual-match",
+    "examples": [
+      {
+        "fields": [
+          "-S",
+          "",
+          "13",
+          "14",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      },
+      {
+        "fields": [
+          "-S1",
+          "",
+          "13",
+          "14",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "180 derece döndürülmüş NO buton",
+      "Aynalanmış NO buton",
+      "NO butonun 90 derece",
+      "NO butonun farklı konum",
+      "NO_buton",
+      "drive buton",
+      "manyotermik anahtarlı mootor devresi",
+      "y ekseni Aynalanmış NO buton"
+    ]
+  },
+  "8001": {
+    "code": 8001,
+    "category": "control",
+    "tr": "Buton NC",
+    "en": "Pushbutton NC",
+    "status": "visual-match",
+    "examples": [
+      {
+        "fields": [
+          "-S",
+          "",
+          "11",
+          "12",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "NC_buton",
+      "drive buton",
+      "manyotermik anahtarlı mootor devresi"
+    ]
+  },
+  "8002": {
+    "code": 8002,
+    "category": "control",
+    "tr": "Buton NO+NC",
+    "en": "Pushbutton NO+NC",
+    "status": "visual-match",
+    "examples": [
+      {
+        "fields": [
+          "-S",
+          "",
+          "11",
+          "13",
+          "12",
+          "14",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "drive buton"
+    ]
+  },
+  "8003": {
+    "code": 8003,
+    "category": "control",
+    "tr": "Buton Değiştirici",
+    "en": "Pushbutton Changeover",
+    "status": "visual-match",
+    "examples": [
+      {
+        "fields": [
+          "-S",
+          "",
+          "11",
+          "12",
+          "14",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "drive buton"
+    ]
+  },
+  "8004": {
+    "code": 8004,
+    "category": "control",
+    "tr": "Mantar buton NO",
+    "en": "Mushroom button NO",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-S",
+          "",
+          "13",
+          "14",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "drive buton"
+    ]
+  },
+  "8005": {
+    "code": 8005,
+    "category": "control",
+    "tr": "Mantar buton NC",
+    "en": "Mushroom button NC",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-S",
+          "",
+          "11",
+          "12",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "drive buton"
+    ]
+  },
+  "8006": {
+    "code": 8006,
+    "category": "control",
+    "tr": "Mantar buton NO+NC",
+    "en": "Mushroom button NO+NC",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-S",
+          "",
+          "11",
+          "13",
+          "12",
+          "14",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "drive buton"
+    ]
+  },
+  "8007": {
+    "code": 8007,
+    "category": "control",
+    "tr": "Mantar buton Değiştirici",
+    "en": "Mushroom button Changeover",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-S",
+          "",
+          "11",
+          "12",
+          "14",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "drive buton"
+    ]
+  },
+  "8008": {
+    "code": 8008,
+    "category": "control",
+    "tr": "Kalıcı konumlu kumanda NO",
+    "en": "Maintained control NO",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-S",
+          "",
+          "13",
+          "14",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "drive buton"
+    ]
+  },
+  "8009": {
+    "code": 8009,
+    "category": "control",
+    "tr": "Kalıcı konumlu kumanda NC",
+    "en": "Maintained control NC",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-S",
+          "",
+          "11",
+          "12",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "drive buton"
+    ]
+  },
+  "8010": {
+    "code": 8010,
+    "category": "control",
+    "tr": "Kalıcı konumlu kumanda NO+NC",
+    "en": "Maintained control NO+NC",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-S",
+          "",
+          "11",
+          "13",
+          "12",
+          "14",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "drive buton"
+    ]
+  },
+  "8011": {
+    "code": 8011,
+    "category": "control",
+    "tr": "Kalıcı konumlu kumanda Değiştirici",
+    "en": "Maintained control Changeover",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-S",
+          "",
+          "11",
+          "12",
+          "14",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "drive buton"
+    ]
+  },
+  "8012": {
+    "code": 8012,
+    "category": "control",
+    "tr": "Sınır anahtarı NO",
+    "en": "Limit switch NO",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-S",
+          "",
+          "13",
+          "14",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "drive buton"
+    ]
+  },
+  "8013": {
+    "code": 8013,
+    "category": "control",
+    "tr": "Sınır anahtarı NC",
+    "en": "Limit switch NC",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-S",
+          "",
+          "11",
+          "12",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "drive buton"
+    ]
+  },
+  "8014": {
+    "code": 8014,
+    "category": "control",
+    "tr": "Sınır anahtarı NO+NC",
+    "en": "Limit switch NO+NC",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-S",
+          "",
+          "11",
+          "13",
+          "12",
+          "14",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "drive buton"
+    ]
+  },
+  "8015": {
+    "code": 8015,
+    "category": "control",
+    "tr": "Sınır anahtarı Değiştirici",
+    "en": "Limit switch Changeover",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-S",
+          "",
+          "11",
+          "12",
+          "14",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "drive buton"
+    ]
+  },
+  "8016": {
+    "code": 8016,
+    "category": "control",
+    "tr": "Termik yardımcı kontak NO",
+    "en": "Overload auxiliary contact NO",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-F",
+          "",
+          "97",
+          "98",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "drive buton"
+    ]
+  },
+  "8017": {
+    "code": 8017,
+    "category": "control",
+    "tr": "Termik yardımcı kontak NC",
+    "en": "Overload auxiliary contact NC",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-F",
+          "",
+          "95",
+          "96",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "drive buton"
+    ]
+  },
+  "8018": {
+    "code": 8018,
+    "category": "control",
+    "tr": "Termik yardımcı kontak NO+NC",
+    "en": "Overload auxiliary contact NO+NC",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-F",
+          "",
+          "95",
+          "97",
+          "96",
+          "98",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "drive buton"
+    ]
+  },
+  "8019": {
+    "code": 8019,
+    "category": "control",
+    "tr": "Termik yardımcı kontak Değiştirici",
+    "en": "Overload auxiliary contact Changeover",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-F",
+          "",
+          "95",
+          "96",
+          "98",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "drive buton"
+    ]
+  },
+  "8020": {
+    "code": 8020,
+    "category": "control",
+    "tr": "I-0-II seçici",
+    "en": "I-0-II selector",
+    "status": "visual-match",
+    "examples": [
+      {
+        "fields": [
+          "-S",
+          "",
+          "1",
+          "2",
+          "3",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "drive buton"
+    ]
+  },
+  "8021": {
+    "code": 8021,
+    "category": "control",
+    "tr": "I-II-III seçici",
+    "en": "I-II-III selector",
+    "status": "visual-match",
+    "examples": [
+      {
+        "fields": [
+          "-S",
+          "",
+          "1",
+          "2",
+          "3",
+          "4",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "drive buton"
+    ]
+  },
+  "8022": {
+    "code": 8022,
+    "category": "control",
+    "tr": "Çapraz seçici",
+    "en": "Cross selector",
+    "status": "visual-match",
+    "examples": [
+      {
+        "fields": [
+          "-S",
+          "",
+          "1",
+          "2",
+          "3",
+          "4",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "drive buton"
+    ]
+  },
+  "8023": {
+    "code": 8023,
+    "category": "control",
+    "tr": "Grafik buton",
+    "en": "Graphical pushbutton",
+    "status": "visual-match",
+    "examples": [
+      {
+        "fields": [
+          "-S",
+          "",
+          "",
+          "",
+          "0",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "drive buton"
+    ]
+  },
+  "8100": {
+    "code": 8100,
+    "category": "panel",
+    "tr": "Tanımlanacak kayıt",
+    "en": "Unmapped record",
+    "status": "observed",
+    "examples": [
+      {
+        "fields": [
+          "-S",
+          "",
+          ".1",
+          ".3",
+          ".2",
+          ".4",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 1
+      },
+      {
+        "fields": [
+          "-S",
+          "",
+          ".1",
+          ".3",
+          ".2",
+          ".4",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 3
+      }
+    ],
+    "sourceFiles": [
+      "2D companenetler",
+      "3D companentler"
+    ]
+  },
+  "8101": {
+    "code": 8101,
+    "category": "panel",
+    "tr": "Tanımlanacak kayıt",
+    "en": "Unmapped record",
+    "status": "observed",
+    "examples": [
+      {
+        "fields": [
+          "-H",
+          "",
+          "X1",
+          "X2",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 1
+      },
+      {
+        "fields": [
+          "-H",
+          "",
+          "X1",
+          "X2",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 3
+      }
+    ],
+    "sourceFiles": [
+      "2D companenetler",
+      "3D companentler"
+    ]
+  },
+  "8102": {
+    "code": 8102,
+    "category": "panel",
+    "tr": "Tanımlanacak kayıt",
+    "en": "Unmapped record",
+    "status": "observed",
+    "examples": [
+      {
+        "fields": [
+          "-H",
+          "",
+          "13",
+          "14",
+          "13",
+          "14",
+          "11",
+          "12",
+          "13",
+          "14"
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "viewCode": 1
+      }
+    ],
+    "sourceFiles": [
+      "2D companenetler",
+      "3D companentler"
+    ]
+  },
+  "8103": {
+    "code": 8103,
+    "category": "panel",
+    "tr": "Tanımlanacak kayıt",
+    "en": "Unmapped record",
+    "status": "observed",
+    "examples": [
+      {
+        "fields": [
+          "-H",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 1
+      },
+      {
+        "fields": [
+          "-H",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 2
+      }
+    ],
+    "sourceFiles": [
+      "2D companenetler",
+      "3D companentler"
+    ]
+  },
+  "9000": {
+    "code": 9000,
+    "category": "relay",
+    "tr": "Kontaktör bobini",
+    "en": "Contactor coil",
+    "status": "sample-match",
+    "examples": [
+      {
+        "fields": [
+          "-K",
+          "",
+          "A1",
+          "A2",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      },
+      {
+        "fields": [
+          "-KM1",
+          "",
+          "A1",
+          "A2",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "Bobin",
+      "KM1 isimli bobin ve KM1 isimli NO kontak",
+      "bobin ve sinyaller",
+      "manyotermik anahtarlı mootor devresi"
+    ]
+  },
+  "9001": {
+    "code": 9001,
+    "category": "relay",
+    "tr": "Özel bobin 1",
+    "en": "Special coil 1",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-K",
+          "",
+          "A1",
+          "B1",
+          "A2",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "bobin ve sinyaller"
+    ]
+  },
+  "9002": {
+    "code": 9002,
+    "category": "relay",
+    "tr": "Özel bobin 2",
+    "en": "Special coil 2",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-K",
+          "",
+          "A1",
+          "A2",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "bobin ve sinyaller"
+    ]
+  },
+  "9003": {
+    "code": 9003,
+    "category": "relay",
+    "tr": "Solenoid valf bobini",
+    "en": "Solenoid coil",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-EV  ",
+          "",
+          "A1",
+          "A2",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "bobin ve sinyaller"
+    ]
+  },
+  "9004": {
+    "code": 9004,
+    "category": "relay",
+    "tr": "Özel bobin 3",
+    "en": "Special coil 3",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-K",
+          "",
+          "A1",
+          "A2",
+          "0",
+          "1",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "bobin ve sinyaller"
+    ]
+  },
+  "9005": {
+    "code": 9005,
+    "category": "relay",
+    "tr": "Zaman rölesi",
+    "en": "Timer relay",
+    "status": "sample-match",
+    "examples": [
+      {
+        "fields": [
+          "-K",
+          "",
+          "A1",
+          "A2",
+          "3",
+          "5",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      },
+      {
+        "fields": [
+          "-K",
+          "",
+          "A1",
+          "A2",
+          "1",
+          "1",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      },
+      {
+        "fields": [
+          "-K",
+          "",
+          "A1",
+          "A2",
+          "0",
+          "25",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      },
+      {
+        "fields": [
+          "-K",
+          "",
+          "A1",
+          "A2",
+          "0",
+          "5",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      },
+      {
+        "fields": [
+          "-K",
+          "",
+          "A1",
+          "A2",
+          "0",
+          "1",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "0,5 saniyelik zaman rölesi",
+      "10 saniyeye ayarlanmış zaman rölesi",
+      "25 saniyelik zaman rölesi",
+      "5 saniyeye ayarlanmış zaman rölesi",
+      "bobin ve sinyaller"
+    ]
+  },
+  "9006": {
+    "code": 9006,
+    "category": "relay",
+    "tr": "Zaman rölesi tipi 2",
+    "en": "Timer relay type 2",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-K",
+          "",
+          "A1",
+          "A2",
+          "0",
+          "1",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "bobin ve sinyaller"
+    ]
+  },
+  "9007": {
+    "code": 9007,
+    "category": "relay",
+    "tr": "Darbe rölesi adayı",
+    "en": "Pulse relay candidate",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-K",
+          "",
+          "A1",
+          "A2",
+          "0",
+          "1",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "bobin ve sinyaller"
+    ]
+  },
+  "9008": {
+    "code": 9008,
+    "category": "relay",
+    "tr": "Sinyal lambası (9008)",
+    "en": "Signal lamp (9008)",
+    "status": "sample-match",
+    "examples": [
+      {
+        "fields": [
+          "-H",
+          "",
+          "X1",
+          "X2",
+          "0",
+          "2",
+          "4",
+          "6",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "viewCode": 0
+      },
+      {
+        "fields": [
+          "-H",
+          "",
+          "X1",
+          "X2",
+          "0",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "Lamba",
+      "bobin ve sinyaller"
+    ]
+  },
+  "9009": {
+    "code": 9009,
+    "category": "relay",
+    "tr": "Sinyal lambası",
+    "en": "Signal lamp",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-H",
+          "",
+          "X1",
+          "X2",
+          "0",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "bobin ve sinyaller"
+    ]
+  },
+  "9010": {
+    "code": 9010,
+    "category": "relay",
+    "tr": "Sesli uyarı 1",
+    "en": "Audible signal 1",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-H",
+          "",
+          "X1",
+          "X2",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "bobin ve sinyaller"
+    ]
+  },
+  "9011": {
+    "code": 9011,
+    "category": "relay",
+    "tr": "Sesli uyarı 2",
+    "en": "Audible signal 2",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-H",
+          "",
+          "X1",
+          "X2",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "bobin ve sinyaller"
+    ]
+  },
+  "9012": {
+    "code": 9012,
+    "category": "relay",
+    "tr": "Sesli uyarı 3",
+    "en": "Audible signal 3",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-H",
+          "",
+          "X1",
+          "X2",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "bobin ve sinyaller"
+    ]
+  },
+  "9013": {
+    "code": 9013,
+    "category": "relay",
+    "tr": "Sesli uyarı 4",
+    "en": "Audible signal 4",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-H",
+          "",
+          "X1",
+          "X2",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "bobin ve sinyaller"
+    ]
+  },
+  "9014": {
+    "code": 9014,
+    "category": "relay",
+    "tr": "Zaman saati",
+    "en": "Time switch",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-K",
+          "",
+          "A1",
+          "A2",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "flags": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "bobin ve sinyaller"
+    ]
+  },
+  "9015": {
+    "code": 9015,
+    "category": "relay",
+    "tr": "Zaman/darbe rölesi",
+    "en": "Timing/pulse relay",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-K",
+          "",
+          "A1",
+          "A2",
+          "0",
+          "1",
+          "0",
+          "1",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "bobin ve sinyaller"
+    ]
+  },
+  "9016": {
+    "code": 9016,
+    "category": "relay",
+    "tr": "Sayıcı",
+    "en": "Counter",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-C",
+          "",
+          "A1",
+          "C",
+          "D",
+          "R",
+          "0",
+          "0",
+          "A2",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "bobin ve sinyaller"
+    ]
+  },
+  "9040": {
+    "code": 9040,
+    "category": "relay",
+    "tr": "Faz izleme rölesi 4 uç",
+    "en": "Phase monitoring relay 4 terminals",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-K",
+          "",
+          "L1",
+          "L2",
+          "L3",
+          "N",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "elektronik role",
+      "koruma devre elemanları"
+    ]
+  },
+  "9041": {
+    "code": 9041,
+    "category": "relay",
+    "tr": "Faz izleme rölesi 3 uç",
+    "en": "Phase monitoring relay 3 terminals",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-K",
+          "",
+          "L1",
+          "L2",
+          "L3",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "elektronik role",
+      "koruma devre elemanları"
+    ]
+  },
+  "9042": {
+    "code": 9042,
+    "category": "relay",
+    "tr": "Faz sırası rölesi adayı 1",
+    "en": "Phase sequence relay candidate 1",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-K",
+          "",
+          "L1",
+          "L2",
+          "L3",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "elektronik role",
+      "koruma devre elemanları"
+    ]
+  },
+  "9043": {
+    "code": 9043,
+    "category": "relay",
+    "tr": "Faz sırası rölesi adayı 2",
+    "en": "Phase sequence relay candidate 2",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-K",
+          "",
+          "L1",
+          "L2",
+          "L3",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "elektronik role",
+      "koruma devre elemanları"
+    ]
+  },
+  "9044": {
+    "code": 9044,
+    "category": "relay",
+    "tr": "Gerilim kontrollü koruma 2P",
+    "en": "Voltage-controlled protection 2P",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-F",
+          "",
+          "1",
+          "3",
+          "2",
+          "4",
+          "A1",
+          "A2",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "elektronik role",
+      "koruma devre elemanları"
+    ]
+  },
+  "9045": {
+    "code": 9045,
+    "category": "relay",
+    "tr": "Gerilim kontrollü koruma 4P",
+    "en": "Voltage-controlled protection 4P",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-F",
+          "",
+          "1",
+          "3",
+          "5",
+          "7",
+          "2",
+          "4",
+          "6",
+          "8"
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "elektronik role"
+    ]
+  },
+  "10000": {
+    "code": 10000,
+    "category": "logic",
+    "tr": "AND",
+    "en": "AND",
+    "status": "visual-match",
+    "examples": [
+      {
+        "fields": [
+          "-U",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "Logic"
+    ]
+  },
+  "10010": {
+    "code": 10010,
+    "category": "logic",
+    "tr": "OR",
+    "en": "OR",
+    "status": "visual-match",
+    "examples": [
+      {
+        "fields": [
+          "-U",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "Logic"
+    ]
+  },
+  "10020": {
+    "code": 10020,
+    "category": "logic",
+    "tr": "NAND",
+    "en": "NAND",
+    "status": "visual-match",
+    "examples": [
+      {
+        "fields": [
+          "-U",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "Logic"
+    ]
+  },
+  "10030": {
+    "code": 10030,
+    "category": "logic",
+    "tr": "NOR",
+    "en": "NOR",
+    "status": "visual-match",
+    "examples": [
+      {
+        "fields": [
+          "-U",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "Logic"
+    ]
+  },
+  "10040": {
+    "code": 10040,
+    "category": "logic",
+    "tr": "NOT",
+    "en": "NOT",
+    "status": "visual-match",
+    "examples": [
+      {
+        "fields": [
+          "-U",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "Logic"
+    ]
+  },
+  "10041": {
+    "code": 10041,
+    "category": "logic",
+    "tr": "XOR",
+    "en": "XOR",
+    "status": "visual-match",
+    "examples": [
+      {
+        "fields": [
+          "-U",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "Logic"
+    ]
+  },
+  "10050": {
+    "code": 10050,
+    "category": "plc",
+    "tr": "Ladder NO",
+    "en": "Ladder NO",
+    "status": "visual-match",
+    "examples": [
+      {
+        "fields": [
+          "-U",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "Ladder"
+    ]
+  },
+  "10051": {
+    "code": 10051,
+    "category": "plc",
+    "tr": "Ladder NC",
+    "en": "Ladder NC",
+    "status": "visual-match",
+    "examples": [
+      {
+        "fields": [
+          "-U",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "Ladder"
+    ]
+  },
+  "10052": {
+    "code": 10052,
+    "category": "plc",
+    "tr": "Yükselen kenar",
+    "en": "Rising edge",
+    "status": "visual-match",
+    "examples": [
+      {
+        "fields": [
+          "-U",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "Ladder"
+    ]
+  },
+  "10053": {
+    "code": 10053,
+    "category": "plc",
+    "tr": "Düşen kenar",
+    "en": "Falling edge",
+    "status": "visual-match",
+    "examples": [
+      {
+        "fields": [
+          "-U",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "Ladder"
+    ]
+  },
+  "10060": {
+    "code": 10060,
+    "category": "plc",
+    "tr": "Ladder bobin",
+    "en": "Ladder coil",
+    "status": "visual-match",
+    "examples": [
+      {
+        "fields": [
+          "-U",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "Ladder"
+    ]
+  },
+  "10061": {
+    "code": 10061,
+    "category": "plc",
+    "tr": "SET bobin",
+    "en": "SET coil",
+    "status": "visual-match",
+    "examples": [
+      {
+        "fields": [
+          "-U",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "Ladder"
+    ]
+  },
+  "10062": {
+    "code": 10062,
+    "category": "plc",
+    "tr": "RESET bobin",
+    "en": "RESET coil",
+    "status": "visual-match",
+    "examples": [
+      {
+        "fields": [
+          "-U",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "Ladder"
+    ]
+  },
+  "10063": {
+    "code": 10063,
+    "category": "logic",
+    "tr": "Sayıcı",
+    "en": "Counter",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-C",
+          "",
+          "R",
+          "C",
+          "D",
+          "Q",
+          "0",
+          "0",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "Ladder",
+      "Logic"
+    ]
+  },
+  "10064": {
+    "code": 10064,
+    "category": "logic",
+    "tr": "SR blok",
+    "en": "SR block",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-U",
+          "",
+          "S",
+          "R",
+          "Q",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "Ladder",
+      "Logic"
+    ]
+  },
+  "10065": {
+    "code": 10065,
+    "category": "logic",
+    "tr": "Darbe bloğu",
+    "en": "Pulse block",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-U",
+          "",
+          "S",
+          "R",
+          "Q",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "Ladder",
+      "Logic"
+    ]
+  },
+  "10066": {
+    "code": 10066,
+    "category": "logic",
+    "tr": "Zamanlayıcı 1",
+    "en": "Timer 1",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-T",
+          "",
+          "IN",
+          "Q",
+          "0",
+          "1",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "Ladder",
+      "Logic"
+    ]
+  },
+  "10067": {
+    "code": 10067,
+    "category": "logic",
+    "tr": "Zamanlayıcı 2",
+    "en": "Timer 2",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-T",
+          "",
+          "IN",
+          "Q",
+          "0",
+          "1",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "Ladder",
+      "Logic"
+    ]
+  },
+  "10068": {
+    "code": 10068,
+    "category": "logic",
+    "tr": "Zamanlayıcı 3",
+    "en": "Timer 3",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-T",
+          "",
+          "IN",
+          "Q",
+          "0",
+          "1",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "Ladder",
+      "Logic"
+    ]
+  },
+  "10069": {
+    "code": 10069,
+    "category": "logic",
+    "tr": "Zamanlayıcı 4",
+    "en": "Timer 4",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-T",
+          "",
+          "IN",
+          "Q",
+          "0",
+          "1",
+          "0",
+          "1",
+          "",
+          ""
+        ],
+        "flags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "Ladder",
+      "Logic"
+    ]
+  },
+  "10070": {
+    "code": 10070,
+    "category": "logic",
+    "tr": "Dijital giriş",
+    "en": "Digital input",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-I",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "Logic"
+    ]
+  },
+  "10071": {
+    "code": 10071,
+    "category": "logic",
+    "tr": "Dijital çıkış",
+    "en": "Digital output",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-Q",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "Logic"
+    ]
+  },
+  "10072": {
+    "code": 10072,
+    "category": "logic",
+    "tr": "Gösterge 1",
+    "en": "Display 1",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-D",
+          "",
+          "a",
+          "b",
+          "0",
+          "c",
+          "d",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "Logic"
+    ]
+  },
+  "10073": {
+    "code": 10073,
+    "category": "logic",
+    "tr": "Gösterge 2",
+    "en": "Display 2",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-D",
+          "",
+          "a",
+          "b",
+          "0",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g"
+        ],
+        "flags": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "Logic"
+    ]
+  },
+  "10075": {
+    "code": 10075,
+    "category": "logic",
+    "tr": "İleri geri sayıcı",
+    "en": "Up/down counter",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-C",
+          "",
+          "+",
+          "-",
+          "R",
+          "Q",
+          "0",
+          "0",
+          "L",
+          ""
+        ],
+        "flags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "Ladder",
+      "Logic"
+    ]
+  },
+  "10076": {
+    "code": 10076,
+    "category": "plc",
+    "tr": "İlk tarama",
+    "en": "First scan",
+    "status": "visual-match",
+    "examples": [
+      {
+        "fields": [
+          "FIRST",
+          "SCAN",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "Ladder"
+    ]
+  },
+  "10077": {
+    "code": 10077,
+    "category": "logic",
+    "tr": "İkili sayıcı 1",
+    "en": "Binary counter 1",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-C",
+          "",
+          "14",
+          "1",
+          "2",
+          "3",
+          "12",
+          "9",
+          "8",
+          "11"
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "Logic"
+    ]
+  },
+  "10078": {
+    "code": 10078,
+    "category": "logic",
+    "tr": "İkili sayıcı 2",
+    "en": "Binary counter 2",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-C",
+          "",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "viewCode": 3
+      }
+    ],
+    "sourceFiles": [
+      "Logic"
+    ]
+  },
+  "10080": {
+    "code": 10080,
+    "category": "logic",
+    "tr": "Kod çözücü",
+    "en": "Decoder",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-C",
+          "",
+          "7",
+          "1",
+          "2",
+          "6",
+          "13",
+          "12",
+          "11",
+          "10"
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "Logic"
+    ]
+  },
+  "10081": {
+    "code": 10081,
+    "category": "logic",
+    "tr": "Zaman bloğu",
+    "en": "Timing block",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-T",
+          "",
+          "IN",
+          "Q",
+          "0",
+          "1",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "Logic"
+    ]
+  },
+  "10082": {
+    "code": 10082,
+    "category": "logic",
+    "tr": "İkili sayıcı 3",
+    "en": "Binary counter 3",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-C",
+          "",
+          "15",
+          "1",
+          "10",
+          "9",
+          "14",
+          "4",
+          "5",
+          "11"
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "Logic"
+    ]
+  },
+  "10083": {
+    "code": 10083,
+    "category": "logic",
+    "tr": "Onlu sayıcı",
+    "en": "Decade counter",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-C",
+          "",
+          "14",
+          "13",
+          "15",
+          "3",
+          "2",
+          "4",
+          "7",
+          "10"
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "Logic"
+    ]
+  },
+  "10100": {
+    "code": 10100,
+    "category": "grafcet",
+    "tr": "Tanımlanacak kayıt",
+    "en": "Unmapped record",
+    "status": "observed",
+    "examples": [
+      {
+        "fields": [
+          "0",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "grafcet"
+    ]
+  },
+  "10101": {
+    "code": 10101,
+    "category": "grafcet",
+    "tr": "Tanımlanacak kayıt",
+    "en": "Unmapped record",
+    "status": "observed",
+    "examples": [
+      {
+        "fields": [
+          "1",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "grafcet"
+    ]
+  },
+  "10102": {
+    "code": 10102,
+    "category": "grafcet",
+    "tr": "Tanımlanacak kayıt",
+    "en": "Unmapped record",
+    "status": "observed",
+    "examples": [
+      {
+        "fields": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      },
+      {
+        "fields": [
+          "1",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      },
+      {
+        "fields": [
+          "=1",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "grafcet"
+    ]
+  },
+  "10103": {
+    "code": 10103,
+    "category": "grafcet",
+    "tr": "Tanımlanacak kayıt",
+    "en": "Unmapped record",
+    "status": "observed",
+    "examples": [
+      {
+        "fields": [
+          "",
+          "",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          ""
+        ],
+        "flags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "grafcet"
+    ]
+  },
+  "10104": {
+    "code": 10104,
+    "category": "grafcet",
+    "tr": "Tanımlanacak kayıt",
+    "en": "Unmapped record",
+    "status": "observed",
+    "examples": [
+      {
+        "fields": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "grafcet"
+    ]
+  },
+  "10105": {
+    "code": 10105,
+    "category": "grafcet",
+    "tr": "Tanımlanacak kayıt",
+    "en": "Unmapped record",
+    "status": "observed",
+    "examples": [
+      {
+        "fields": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "grafcet"
+    ]
+  },
+  "10106": {
+    "code": 10106,
+    "category": "grafcet",
+    "tr": "Tanımlanacak kayıt",
+    "en": "Unmapped record",
+    "status": "observed",
+    "examples": [
+      {
+        "fields": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "grafcet"
+    ]
+  },
+  "10107": {
+    "code": 10107,
+    "category": "grafcet",
+    "tr": "Tanımlanacak kayıt",
+    "en": "Unmapped record",
+    "status": "observed",
+    "examples": [
+      {
+        "fields": [
+          "1",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "grafcet"
+    ]
+  },
+  "10108": {
+    "code": 10108,
+    "category": "grafcet",
+    "tr": "Tanımlanacak kayıt",
+    "en": "Unmapped record",
+    "status": "observed",
+    "examples": [
+      {
+        "fields": [
+          "1",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "grafcet"
+    ]
+  },
+  "10111": {
+    "code": 10111,
+    "category": "grafcet",
+    "tr": "Tanımlanacak kayıt",
+    "en": "Unmapped record",
+    "status": "observed",
+    "examples": [
+      {
+        "fields": [
+          "M",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "grafcet"
+    ]
+  },
+  "10112": {
+    "code": 10112,
+    "category": "grafcet",
+    "tr": "Tanımlanacak kayıt",
+    "en": "Unmapped record",
+    "status": "observed",
+    "examples": [
+      {
+        "fields": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "grafcet"
+    ]
+  },
+  "10200": {
+    "code": 10200,
+    "category": "io",
+    "tr": "Tanımlanacak kayıt",
+    "en": "Unmapped record",
+    "status": "observed",
+    "examples": [
+      {
+        "fields": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "Giriş -çıkış modülleri"
+    ]
+  },
+  "10201": {
+    "code": 10201,
+    "category": "io",
+    "tr": "Tanımlanacak kayıt",
+    "en": "Unmapped record",
+    "status": "observed",
+    "examples": [
+      {
+        "fields": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "Giriş -çıkış modülleri"
+    ]
+  },
+  "10202": {
+    "code": 10202,
+    "category": "io",
+    "tr": "Tanımlanacak kayıt",
+    "en": "Unmapped record",
+    "status": "observed",
+    "examples": [
+      {
+        "fields": [
+          "LOGO",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 1
+      }
+    ],
+    "sourceFiles": [
+      "Giriş -çıkış modülleri"
+    ]
+  },
+  "10203": {
+    "code": 10203,
+    "category": "io",
+    "tr": "Tanımlanacak kayıt",
+    "en": "Unmapped record",
+    "status": "observed",
+    "examples": [
+      {
+        "fields": [
+          "PLC",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 1
+      }
+    ],
+    "sourceFiles": [
+      "Giriş -çıkış modülleri"
+    ]
+  },
+  "10204": {
+    "code": 10204,
+    "category": "io",
+    "tr": "Tanımlanacak kayıt",
+    "en": "Unmapped record",
+    "status": "observed",
+    "examples": [
+      {
+        "fields": [
+          "I0.0",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 1
+      }
+    ],
+    "sourceFiles": [
+      "Giriş -çıkış modülleri"
+    ]
+  },
+  "10205": {
+    "code": 10205,
+    "category": "io",
+    "tr": "Tanımlanacak kayıt",
+    "en": "Unmapped record",
+    "status": "observed",
+    "examples": [
+      {
+        "fields": [
+          "Q0.0",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 1
+      }
+    ],
+    "sourceFiles": [
+      "Giriş -çıkış modülleri"
+    ]
+  },
+  "10206": {
+    "code": 10206,
+    "category": "io",
+    "tr": "Tanımlanacak kayıt",
+    "en": "Unmapped record",
+    "status": "observed",
+    "examples": [
+      {
+        "fields": [
+          "-CPU",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "Giriş -çıkış modülleri"
+    ]
+  },
+  "10207": {
+    "code": 10207,
+    "category": "io",
+    "tr": "Tanımlanacak kayıt",
+    "en": "Unmapped record",
+    "status": "observed",
+    "examples": [
+      {
+        "fields": [
+          "1M",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 1
+      }
+    ],
+    "sourceFiles": [
+      "Giriş -çıkış modülleri"
+    ]
+  },
+  "10208": {
+    "code": 10208,
+    "category": "io",
+    "tr": "Tanımlanacak kayıt",
+    "en": "Unmapped record",
+    "status": "observed",
+    "examples": [
+      {
+        "fields": [
+          "1L",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "Giriş -çıkış modülleri"
+    ]
+  },
+  "10209": {
+    "code": 10209,
+    "category": "io",
+    "tr": "Tanımlanacak kayıt",
+    "en": "Unmapped record",
+    "status": "observed",
+    "examples": [
+      {
+        "fields": [
+          "PLC",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 1
+      }
+    ],
+    "sourceFiles": [
+      "Giriş -çıkış modülleri"
+    ]
+  },
+  "10210": {
+    "code": 10210,
+    "category": "io",
+    "tr": "Tanımlanacak kayıt",
+    "en": "Unmapped record",
+    "status": "observed",
+    "examples": [
+      {
+        "fields": [
+          "PLC",
+          "",
+          "0",
+          "0",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 1
+      }
+    ],
+    "sourceFiles": [
+      "Giriş -çıkış modülleri"
+    ]
+  },
+  "10212": {
+    "code": 10212,
+    "category": "io",
+    "tr": "Tanımlanacak kayıt",
+    "en": "Unmapped record",
+    "status": "observed",
+    "examples": [
+      {
+        "fields": [
+          "PLC",
+          "",
+          "0",
+          "0",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 1
+      }
+    ],
+    "sourceFiles": [
+      "Giriş -çıkış modülleri"
+    ]
+  },
+  "10213": {
+    "code": 10213,
+    "category": "io",
+    "tr": "Tanımlanacak kayıt",
+    "en": "Unmapped record",
+    "status": "observed",
+    "examples": [
+      {
+        "fields": [
+          "PLC",
+          "",
+          "0",
+          "0",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 1
+      }
+    ],
+    "sourceFiles": [
+      "Giriş -çıkış modülleri"
+    ]
+  },
+  "10214": {
+    "code": 10214,
+    "category": "io",
+    "tr": "Tanımlanacak kayıt",
+    "en": "Unmapped record",
+    "status": "observed",
+    "examples": [
+      {
+        "fields": [
+          "LOGO",
+          "",
+          "9",
+          "5",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 1
+      }
+    ],
+    "sourceFiles": [
+      "Giriş -çıkış modülleri"
+    ]
+  },
+  "10215": {
+    "code": 10215,
+    "category": "io",
+    "tr": "Tanımlanacak kayıt",
+    "en": "Unmapped record",
+    "status": "observed",
+    "examples": [
+      {
+        "fields": [
+          "PLC",
+          "",
+          "2",
+          "2",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 1
+      }
+    ],
+    "sourceFiles": [
+      "Giriş -çıkış modülleri"
+    ]
+  },
+  "10220": {
+    "code": 10220,
+    "category": "io",
+    "tr": "Tanımlanacak kayıt",
+    "en": "Unmapped record",
+    "status": "observed",
+    "examples": [
+      {
+        "fields": [
+          "ARDUINO_UNO",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "flags": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "viewCode": 1
+      }
+    ],
+    "sourceFiles": [
+      "Giriş -çıkış modülleri"
+    ]
+  },
+  "10500": {
+    "code": 10500,
+    "category": "pneumatic",
+    "tr": "Tek etkili silindir devresi",
+    "en": "Single acting cylinder assembly",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-A",
+          "",
+          "50",
+          "50",
+          "-a0",
+          "",
+          "-a1",
+          "-a0",
+          "",
+          "-a1",
+          "-A+"
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 5
+      }
+    ],
+    "sourceFiles": [
+      "Pnomatik"
+    ]
+  },
+  "10501": {
+    "code": 10501,
+    "category": "pneumatic",
+    "tr": "Çift etkili silindir devresi",
+    "en": "Double acting cylinder assembly",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-A",
+          "",
+          "50",
+          "50",
+          "-a0",
+          "",
+          "-a1",
+          "-a0",
+          "",
+          "-a1",
+          "-A+"
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 6
+      }
+    ],
+    "sourceFiles": [
+      "Pnomatik"
+    ]
+  },
+  "10502": {
+    "code": 10502,
+    "category": "pneumatic",
+    "tr": "Milsiz silindir devresi adayı",
+    "en": "Rodless cylinder candidate",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-A",
+          "",
+          "50",
+          "50",
+          "-a0",
+          "",
+          "-a1",
+          "-a0",
+          "",
+          "-a1",
+          "-A+"
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 6
+      }
+    ],
+    "sourceFiles": [
+      "Pnomatik"
+    ]
+  },
+  "10503": {
+    "code": 10503,
+    "category": "pneumatic",
+    "tr": "Özel silindir devresi",
+    "en": "Special cylinder assembly",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-A",
+          "",
+          "50",
+          "50",
+          "-a0",
+          "",
+          "-a1",
+          "-a0",
+          "",
+          "-a1",
+          "-A+"
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 6
+      }
+    ],
+    "sourceFiles": [
+      "Pnomatik"
+    ]
+  },
+  "10504": {
+    "code": 10504,
+    "category": "pneumatic",
+    "tr": "Döner aktüatör devresi",
+    "en": "Rotary actuator assembly",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-A",
+          "",
+          "50",
+          "50",
+          "-a0",
+          "",
+          "-a1",
+          "-a0",
+          "",
+          "-a1",
+          "-A+"
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 6
+      }
+    ],
+    "sourceFiles": [
+      "Pnomatik"
+    ]
+  },
+  "10505": {
+    "code": 10505,
+    "category": "pneumatic",
+    "tr": "Tek etkili tutucu devresi",
+    "en": "Single acting gripper assembly",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-A",
+          "",
+          "50",
+          "50",
+          "-a0",
+          "",
+          "-a1",
+          "-a0",
+          "",
+          "-a1",
+          "-A+"
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 5
+      }
+    ],
+    "sourceFiles": [
+      "Pnomatik"
+    ]
+  },
+  "10506": {
+    "code": 10506,
+    "category": "pneumatic",
+    "tr": "Çift etkili tutucu devresi",
+    "en": "Double acting gripper assembly",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-A",
+          "",
+          "50",
+          "50",
+          "-a0",
+          "",
+          "-a1",
+          "-a0",
+          "",
+          "-a1",
+          "-A+"
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 6
+      }
+    ],
+    "sourceFiles": [
+      "Pnomatik"
+    ]
+  },
+  "10507": {
+    "code": 10507,
+    "category": "pneumatic",
+    "tr": "Vakum devresi",
+    "en": "Vacuum assembly",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-V",
+          "",
+          "",
+          "",
+          "-v",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "V+"
+        ],
+        "flags": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 5
+      }
+    ],
+    "sourceFiles": [
+      "Pnomatik"
+    ]
+  },
+  "10508": {
+    "code": 10508,
+    "category": "pneumatic",
+    "tr": "Tek yönlü hava motoru",
+    "en": "Unidirectional air motor",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-M",
+          "",
+          "50",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "-M+"
+        ],
+        "flags": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 5
+      }
+    ],
+    "sourceFiles": [
+      "Pnomatik"
+    ]
+  },
+  "10509": {
+    "code": 10509,
+    "category": "pneumatic",
+    "tr": "Çift yönlü hava motoru",
+    "en": "Bidirectional air motor",
+    "status": "tentative",
+    "examples": [
+      {
+        "fields": [
+          "-M",
+          "",
+          "50",
+          "50",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "-MD"
+        ],
+        "flags": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "viewCode": 2
+      }
+    ],
+    "sourceFiles": [
+      "Pnomatik"
+    ]
+  },
+  "10550": {
+    "code": 10550,
+    "category": "motor",
+    "tr": "Lineer aktüatör",
+    "en": "Linear actuator",
+    "status": "visual-match",
+    "examples": [
+      {
+        "fields": [
+          "-M",
+          "",
+          "50",
+          "50",
+          "-FC2",
+          "",
+          "",
+          "",
+          "-FC1",
+          "000.025.050.075.100.-G   .0.-M   .0",
+          "-MD"
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "viewCode": 0
+      }
+    ],
+    "sourceFiles": [
+      "Motorlar"
+    ]
+  }
+}

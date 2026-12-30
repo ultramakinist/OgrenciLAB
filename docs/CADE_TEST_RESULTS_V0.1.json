@@ -1,0 +1,264 @@
+{
+  "files": 41,
+  "totalNonMetadataRecords": 416,
+  "distinctCodes": 273,
+  "warnings": 0,
+  "tested": [
+    "all supplied files parsed",
+    "raw body round trip",
+    "empty project",
+    "4 timer values",
+    "5 orientations",
+    "5 wire topology fixtures",
+    "24-number record",
+    "bad file rejection"
+  ],
+  "details": [
+    {
+      "name": "0,5 saniyelik zaman rölesi",
+      "records": 1,
+      "wireGroups": 0,
+      "warnings": 0
+    },
+    {
+      "name": "10 saniyeye ayarlanmış zaman rölesi",
+      "records": 1,
+      "wireGroups": 0,
+      "warnings": 0
+    },
+    {
+      "name": "180 derece döndürülmüş NO buton",
+      "records": 1,
+      "wireGroups": 0,
+      "warnings": 0
+    },
+    {
+      "name": "25 saniyelik zaman rölesi",
+      "records": 1,
+      "wireGroups": 0,
+      "warnings": 0
+    },
+    {
+      "name": "2D companenetler",
+      "records": 20,
+      "wireGroups": 0,
+      "warnings": 0
+    },
+    {
+      "name": "3D companentler",
+      "records": 19,
+      "wireGroups": 0,
+      "warnings": 0
+    },
+    {
+      "name": "5 saniyeye ayarlanmış zaman rölesi",
+      "records": 1,
+      "wireGroups": 0,
+      "warnings": 0
+    },
+    {
+      "name": "Aynalanmış NO buton",
+      "records": 1,
+      "wireGroups": 0,
+      "warnings": 0
+    },
+    {
+      "name": "Beslemeler",
+      "records": 21,
+      "wireGroups": 0,
+      "warnings": 0
+    },
+    {
+      "name": "Bobin",
+      "records": 1,
+      "wireGroups": 0,
+      "warnings": 0
+    },
+    {
+      "name": "Dört yönlü, bağlantılı",
+      "records": 6,
+      "wireGroups": 1,
+      "warnings": 0
+    },
+    {
+      "name": "Dört yönlü, bağlantılı 2 tip çizimli",
+      "records": 10,
+      "wireGroups": 2,
+      "warnings": 0
+    },
+    {
+      "name": "Dört yönlü, bağlantısız",
+      "records": 2,
+      "wireGroups": 2,
+      "warnings": 0
+    },
+    {
+      "name": "Giriş -çıkış modülleri",
+      "records": 17,
+      "wireGroups": 0,
+      "warnings": 0
+    },
+    {
+      "name": "KM1 isimli bobin ve KM1 isimli NO kontak",
+      "records": 2,
+      "wireGroups": 0,
+      "warnings": 0
+    },
+    {
+      "name": "Kablo",
+      "records": 1,
+      "wireGroups": 1,
+      "warnings": 0
+    },
+    {
+      "name": "Ladder",
+      "records": 20,
+      "wireGroups": 0,
+      "warnings": 0
+    },
+    {
+      "name": "Lamba",
+      "records": 1,
+      "wireGroups": 0,
+      "warnings": 0
+    },
+    {
+      "name": "Logic",
+      "records": 26,
+      "wireGroups": 0,
+      "warnings": 0
+    },
+    {
+      "name": "Motorlar",
+      "records": 14,
+      "wireGroups": 0,
+      "warnings": 0
+    },
+    {
+      "name": "NC_buton",
+      "records": 1,
+      "wireGroups": 0,
+      "warnings": 0
+    },
+    {
+      "name": "NO butonun 90 derece",
+      "records": 1,
+      "wireGroups": 0,
+      "warnings": 0
+    },
+    {
+      "name": "NO butonun farklı konum",
+      "records": 1,
+      "wireGroups": 0,
+      "warnings": 0
+    },
+    {
+      "name": "NO contak",
+      "records": 1,
+      "wireGroups": 0,
+      "warnings": 0
+    },
+    {
+      "name": "NO_buton",
+      "records": 1,
+      "wireGroups": 0,
+      "warnings": 0
+    },
+    {
+      "name": "Pnomatik",
+      "records": 10,
+      "wireGroups": 0,
+      "warnings": 0
+    },
+    {
+      "name": "Power",
+      "records": 16,
+      "wireGroups": 0,
+      "warnings": 0
+    },
+    {
+      "name": "bobin ve sinyaller",
+      "records": 17,
+      "wireGroups": 0,
+      "warnings": 0
+    },
+    {
+      "name": "boş dosya",
+      "records": 0,
+      "wireGroups": 0,
+      "warnings": 0
+    },
+    {
+      "name": "dedektors, sensörler",
+      "records": 16,
+      "wireGroups": 0,
+      "warnings": 0
+    },
+    {
+      "name": "drive buton",
+      "records": 24,
+      "wireGroups": 0,
+      "warnings": 0
+    },
+    {
+      "name": "elektronik role",
+      "records": 12,
+      "wireGroups": 0,
+      "warnings": 0
+    },
+    {
+      "name": "grafcet",
+      "records": 23,
+      "wireGroups": 0,
+      "warnings": 0
+    },
+    {
+      "name": "kablolar ve bağlantılar",
+      "records": 30,
+      "wireGroups": 15,
+      "warnings": 0
+    },
+    {
+      "name": "kontaktor , swichler",
+      "records": 10,
+      "wireGroups": 0,
+      "warnings": 0
+    },
+    {
+      "name": "koruma devre elemanları",
+      "records": 36,
+      "wireGroups": 0,
+      "warnings": 0
+    },
+    {
+      "name": "manyotermik anahtarlı mootor devresi",
+      "records": 30,
+      "wireGroups": 13,
+      "warnings": 0
+    },
+    {
+      "name": "y ekseni Aynalanmış NO buton",
+      "records": 1,
+      "wireGroups": 0,
+      "warnings": 0
+    },
+    {
+      "name": "yardımcı kontaklar, zaman kontakları",
+      "records": 16,
+      "wireGroups": 0,
+      "warnings": 0
+    },
+    {
+      "name": "İki kablonun kesiştiği fakat birleşmedi",
+      "records": 2,
+      "wireGroups": 2,
+      "warnings": 0
+    },
+    {
+      "name": "İki kablonun kesiştiği ve birleştiği devre",
+      "records": 2,
+      "wireGroups": 1,
+      "warnings": 0
+    }
+  ]
+}
