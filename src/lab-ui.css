@@ -1,0 +1,118 @@
+/* SPDX-License-Identifier: GPL-3.0-only */
+.elab-meter{margin-top:6px;gap:6px}
+.meter-keypad{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px}
+.meter-option{min-height:28px;border:1px solid var(--line);border-radius:3px;font-size:11px;white-space:normal}
+.meter-option.active{background:#dbeaf9;border-color:#488bbb;color:#173e5d}
+.meter-screen{display:flex;flex-direction:column;gap:2px;background:#cbd9c8;color:#1b3230;border:1px solid #91a999;border-radius:4px;padding:9px;min-height:73px;box-shadow:inset 0 1px 4px #354b3a29}
+.meter-screen span{font-size:10px;min-height:12px}
+.meter-screen strong{font:600 21px Consolas,monospace;text-align:right;letter-spacing:.3px;color:#18332c!important;overflow-wrap:anywhere}
+.meter-both{font:11px Consolas,monospace;white-space:normal}
+.meter-sound{display:flex!important;align-items:center;gap:5px;font-size:11px}
+.meter-sound input{width:auto!important}
+.lab-strip{border:1px solid var(--line);border-left:3px solid #397fa9;padding:7px;margin-bottom:8px;display:grid;gap:5px;font-size:11px}
+.lab-strip.teacher{border-left-color:#d58b26}
+.lab-strip span{line-height:1.4}
+#modalBody :is(input,select,textarea){display:block;max-width:100%;width:100%;border:1px solid var(--line);border-radius:3px;background:var(--paper);color:var(--symbol-ink);font:13px 'Segoe UI',sans-serif;padding:6px;margin:4px 0}
+#modalBody label{display:block;font-size:12px;margin-top:5px}
+.lab-actions{display:grid;gap:5px;margin:8px 0}
+.lab-fault-list,.lab-history{border:1px solid var(--line);padding:5px;margin:8px 0;max-height:190px;overflow:auto;font-size:11px}
+.lab-fault-list>div{display:flex;align-items:center;justify-content:space-between;padding:4px;border-bottom:1px solid var(--line)}
+.lab-history>div{padding:3px;border-bottom:1px solid var(--line)}
+.fault-mark{fill:none;stroke:#d58b26;stroke-width:3;stroke-dasharray:5 4;pointer-events:none}
+#potSlider{padding:0;width:100%;accent-color:#337eac}
+#modalBody h4,#modalBody h5{margin:4px 0}
+.lab-feedback{margin-top:8px;white-space:normal;color:#b34438;font-size:12px;font-weight:600}
+.library-actions{display:flex;gap:4px;padding:0 8px 5px}
+.library-actions button{flex:1;border:1px solid var(--line);border-radius:3px;font-size:11px;padding:3px}
+#paper .placement-ghost{pointer-events:none}
+.motion-card{display:flex;align-items:center;gap:9px;padding:7px 8px;margin:6px 0;border:1px solid var(--line);border-radius:4px;background:var(--pale)}
+.motion-card svg{width:40px;height:40px;flex:none;color:#287c75}.motion-card strong{font-size:13px}.motion-card span{font-size:11px}
+html[data-theme]:not([data-theme="light"]) .motion-card{background:var(--ui-raised);color:var(--ui-text);border-color:var(--ui-line)}
+html[data-theme]:not([data-theme="light"]) .motion-card svg{color:var(--ui-accent)}
+
+/* Readable instrument strip independent of drawing zoom and properties panel. */
+.live-timer-strip{display:flex;flex:none;gap:8px;padding:5px 8px;overflow:auto;background:var(--paper,#fff);border-bottom:1px solid var(--line);color:var(--symbol-ink,#172a3a);min-height:48px}
+.live-timer-strip[hidden]{display:none!important}
+.timer-strip-item{display:grid;grid-template-columns:auto auto;align-items:center;gap:3px 10px;min-width:186px;padding:3px 7px;border:1px solid var(--line);border-radius:4px;font-size:11px;white-space:nowrap}
+.timer-strip-item>span{font-size:13px;font-weight:700;font-variant-numeric:tabular-nums;text-align:right}
+.timer-strip-item>progress{width:100%;height:6px;accent-color:#889aa4}
+.timer-strip-item>small{text-align:right}
+.timer-strip-item.timing{border-color:#d72535}.timer-strip-item.timing>progress{accent-color:#d72535}.timer-strip-item.done{border-color:#21814e}.timer-strip-item.done>progress{accent-color:#21814e}
+/* Fixed drawing controls, independent of collapsible properties. */
+.power-strip{display:flex;flex-direction:column;gap:3px;padding:4px 6px;background:var(--panel,#eef5fa);border-bottom:1px solid var(--line,#b8cbd7);flex:0 0 auto;max-height:110px;overflow:auto}
+.power-controls,.power-views{display:flex;align-items:center;gap:5px;flex-wrap:wrap}
+.power-btn{border:1px solid #94afbf;background:var(--panel,#f1f6fa);color:var(--text,#17374b);border-radius:4px;padding:4px 9px;font:600 11px system-ui;white-space:nowrap;cursor:pointer}
+.power-btn:disabled{opacity:.4;cursor:default}.power-btn.chosen{background:#cbe8f5;border-color:#3488b7;color:#164969}
+.power-btn.start-control{background:#24855c;border-color:#186a47;color:white}.power-btn.stop-control{background:#cc4651;border-color:#a93640;color:white}
+.power-hint,.power-manual-label{font-size:11px;line-height:1.3;color:var(--text,#31516b)}.power-hint.warning-note{color:#ad5806}
+.stage-pill{border-radius:3px;padding:4px 9px;background:#dbeaf4;color:#164568;font:700 12px system-ui}
+.stage-pill[data-stage="stageStar"]{background:#e7c568;color:#553800}.stage-pill[data-stage="stageOpen"]{background:#d7e0e5;color:#283e50}.stage-pill[data-stage="stageDelta"]{background:#25865d;color:white}.stage-pill[data-stage="stageFault"],.stage-pill[data-stage="stageInvalid"]{background:#cc4651;color:white}
+.timer-strip-item small{min-width:0}.timer-coil-info{font-size:10px;white-space:nowrap}.timer-strip-item.timing{border-color:#d72535}
+
+.timer-strip-item>.timer-coil-info{grid-column:1/-1;text-align:left;white-space:normal;max-width:340px;line-height:1.3}
+
+/* Voltage marker is static; flow particles indicate current only. */
+.potential-ring{stroke:#c63d46}.potential-dot{fill:#c63d46}.potential-label{fill:#c63d46;font-size:10px;font-weight:600;paint-order:stroke;stroke:var(--paper);stroke-width:2.5px;stroke-linejoin:round}.potential-readout{font-size:11px;margin:3px 0}.potential-readout strong{font-variant-numeric:tabular-nums}
+html[data-theme="ocean"] .potential-ring,html[data-theme="teal"] .potential-ring{stroke:#ff9296}html[data-theme="ocean"] .potential-dot,html[data-theme="teal"] .potential-dot,html[data-theme="ocean"] .potential-label,html[data-theme="teal"] .potential-label{fill:#ff9296}
+
+/* V0.17 compact, single-line tool controls. Long control sets scroll sideways,
+   never consume multiple rows of circuit height. */
+.power-strip{flex-direction:row;align-items:center;gap:6px;min-height:29px;max-height:33px;padding:2px 5px;overflow-x:auto;overflow-y:hidden;background:var(--ui-raised,#eef5fa);color:var(--ui-text,#17374b);border-color:var(--ui-line,var(--line))}
+.power-controls,.power-views{flex:0 0 auto;flex-wrap:nowrap;gap:4px;white-space:nowrap}.power-views{border-left:1px solid var(--ui-line,var(--line));padding-left:5px}
+.power-btn{padding:3px 7px;line-height:15px}.power-hint,.power-manual-label{font-size:10.5px;max-width:250px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--ui-text,#31516b)}
+.stage-pill{padding:3px 7px;font-size:11px;white-space:nowrap}
+.live-timer-strip{align-items:center;min-height:0;max-height:30px;padding:2px 5px;gap:4px;overflow-x:auto;overflow-y:hidden}
+.live-timer-strip[data-expanded="false"] .timer-strip-item{display:flex;min-width:0;gap:6px;padding:2px 5px;font-size:10.5px;flex:0 0 auto}
+.live-timer-strip[data-expanded="false"] .timer-strip-item>span{font-size:12px}.live-timer-strip[data-expanded="false"] .timer-strip-item>progress{width:38px;flex:none;height:5px}
+.live-timer-strip[data-expanded="false"] .timer-strip-item>small,.live-timer-strip[data-expanded="false"]>.warning-note{display:none}
+.live-timer-strip[data-expanded="true"]{max-height:100px;align-items:flex-start;overflow:auto}.live-timer-strip>.power-btn{flex:none}
+.app{grid-template-rows:32px 35px 26px minmax(0,1fr) 22px}
+.ribbon{overflow-x:auto;overflow-y:hidden}.ribbon button{height:30px;min-width:34px;padding:1px 4px;font-size:10px}.ribbon svg{width:16px;height:16px}
+.rulers{height:17px}.sheetfooter{height:23px}.tabbar .tab{height:23px}
+html[data-drawing-focus="true"] .rulers{display:none}
+html[data-drawing-focus="true"][data-sim-running="true"] .app{grid-template-rows:32px 35px 26px minmax(0,1fr) 22px}
+html[data-drawing-focus="true"][data-sim-running="true"] .toolbar-row>.ribbon{display:none}
+/* Explicit row placement: hiding a child must never shift the canvas into a short row. */
+.app>.topbar{grid-row:1;grid-column:1}.app>.toolbar-row{grid-row:2;grid-column:1}.app>.tabbar{grid-row:3;grid-column:1}.app>.workspace{grid-row:4;grid-column:1;min-width:0;min-height:0}.app>.statusbar{grid-row:5;grid-column:1}
+#focusDrawing{font-weight:600;max-width:200px}
+@media(max-width:1000px){#focusDrawing{max-width:150px;overflow:hidden;text-overflow:ellipsis}.tabbar .tab{max-width:120px}}
+#paper .drawing-text{paint-order:stroke;stroke:var(--paper);stroke-width:1.5px;stroke-linejoin:round}
+html[data-theme="ocean"] #paper .motor-rotor,html[data-theme="teal"] #paper .motor-rotor{filter:brightness(1.4)}
+.power-strip,.live-timer-strip,.ribbon{scrollbar-width:thin}
+.power-strip::-webkit-scrollbar,.live-timer-strip::-webkit-scrollbar,.ribbon::-webkit-scrollbar{height:4px}
+.timer-chip-list{display:flex;align-items:center;gap:5px;flex:0 0 auto}
+.live-timer-strip[data-expanded="true"] .timer-chip-list{align-items:flex-start}
+.live-timer-strip[data-expanded="false"] .timer-chip-list>.warning-note{display:none}
+
+.toolbar-row{display:flex;align-items:stretch;min-width:0;min-height:0;overflow:hidden;background:var(--ui-bar,#eef5fa);border-bottom:1px solid var(--ui-line,var(--line))}
+.toolbar-row>.ribbon{flex:1 1 60%;min-width:0;border:0;overflow:auto;white-space:nowrap;flex-wrap:nowrap}
+.toolbar-row>.power-strip{flex:0 1 auto;max-width:48%;height:35px;max-height:35px;border:0;border-left:1px solid var(--ui-line,var(--line));min-width:150px;align-items:center}
+html[data-drawing-focus="true"][data-sim-running="true"] .toolbar-row>.power-strip{max-width:100%;flex:1}
+
+.ready-head{display:flex;align-items:center;justify-content:space-between;gap:6px}.ready-list{display:grid;gap:4px}.ready-entry{display:flex;flex-direction:column;align-items:flex-start;padding:7px 8px;border:1px solid var(--ui-line,var(--line));background:var(--ui-raised,#eef5fa);color:var(--ui-text,#243b50);border-radius:3px;text-align:left;cursor:pointer}.ready-entry:hover{background:var(--ui-hover,#dcebf7)}.ready-entry small{font-size:11px;color:var(--ui-muted,#526676)}#electronicModePick{min-width:57px;font-weight:600}
+
+/* V0.19: no empty grid tracks; maximize actual paper viewport. */
+html[data-drawing-focus="true"] .sheetfooter{display:none}
+html[data-drawing-focus="true"] .tabbar .profile-layout,html[data-drawing-focus="true"] .tabbar .hint{display:none}
+html[data-drawing-focus="true"] .tabbar .tab{max-width:48%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+html[data-drawing-focus="true"] .tabbar .panel-commands{margin-left:auto}
+#fullDrawing{font-size:16px;line-height:17px}
+.phase-pick{display:inline-flex;align-items:center;gap:6px;padding:3px 8px!important;font-weight:650}
+.phase-pick .phase-lines{display:inline-grid;gap:2px;width:16px}
+.phase-pick .phase-lines i{display:block;height:2px;background:currentColor;border-radius:2px}
+.phase-pick .phase-count{font-size:11px;padding:1px 5px;border-radius:4px;color:var(--symbol-ink);background:var(--paper)}
+.phase-pick.chosen{outline:2px solid #4395d1;outline-offset:-2px}
+
+.ready-pending{cursor:default;opacity:.68;border-style:dashed}.ready-pending:hover{background:var(--ui-raised,#eef5fa)}#readyQuery{width:100%}
+
+/* A quiet standalone phase control, away from the examples menu. */
+html[data-sim-running="false"] .toolbar-row>.power-strip{flex:0 0 auto;max-width:none;min-width:0;padding:2px 5px;overflow:visible}
+html[data-sim-running="false"] .power-controls{gap:0}
+.phase-pick{height:30px;gap:8px!important;padding:2px 7px 2px 3px!important;border-radius:6px!important;border:1px solid #8bafc1!important;color:#18475e!important;background:#e0f0f7!important;box-shadow:0 1px 2px #00000016;font-size:12px}
+.phase-pick .phase-icon{width:25px;height:24px;display:grid;place-items:center;background:#27728f;border-radius:4px;color:white}
+.phase-pick .phase-lines{width:15px;gap:2px}
+.phase-pick .phase-count{background:#fff!important;color:#205a78!important;border:1px solid #c0dbe8;padding:2px 6px;font-size:10px;letter-spacing:.1px;white-space:nowrap}
+.phase-pick.chosen{background:#c9e8d7!important;border-color:#469875!important;outline:none;box-shadow:0 0 0 1px #469875 inset}
+.phase-pick.chosen .phase-icon{background:#287a55}
+
+.magnetic-plot{border:1px solid var(--line);border-radius:5px;margin:6px 0;padding:2px}.magnetic-plot svg{width:100%;display:block}.intro #introWide{color:white;background:#2178c7;border:1px solid #61a7df;font-weight:600;padding:9px 15px}.intro #introSkip{padding:9px 15px}
