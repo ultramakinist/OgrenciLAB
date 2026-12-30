@@ -1,0 +1,25 @@
+import fs from 'node:fs';
+import {catalog} from '../src/catalog.mjs';
+import {renderSymbol,renderTerminalLabels} from '../src/symbols.mjs';
+import {defaultRotation,defaultMirror,profileTag} from '../src/profiles.mjs';
+import {symbolReference,symbolSources,symbolReferenceRecords} from '../src/symbol-reference.mjs';
+const e=s=>String(s).replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
+const captions={compared:'Çizimle karşılaştırıldı',adapted:'Kaynak ailesinden uyarlama',draft:'Tam norm şekli doğrulanmadı'};
+const counts={compared:0,adapted:0,draft:0},profiles=['iec','ansi'];
+const rows=Object.entries(catalog).map(([type,d])=>{
+ const cells=profiles.map(prof=>{
+  const ref=symbolReference(type,prof);counts[ref.status]++;
+  const c={type,rot:defaultRotation(type,prof),mirrorY:defaultMirror(type,prof),tag:profileTag(type,prof)+'1'};
+  const sources=ref.sources.map(k=>'<a href="#source-'+k+'">'+k+'</a>').join(' · ');
+  const draw=()=>'<svg viewBox="-220 -220 440 440" role="img" aria-label="'+e(d.tr)+'"><g transform="rotate('+c.rot*90+') scale(1 '+(c.mirrorY?-1:1)+')">'+renderSymbol(c,prof)+'</g>'+renderTerminalLabels(c,prof)+'</svg>';
+  return '<td><div class="symbol">'+draw()+'</div><small class="'+ref.status+'">'+captions[ref.status]+'</small><p>'+e(ref.tr)+'</p><small>'+sources+'</small></td>';
+ }).join('');
+ const statuses=profiles.map(x=>symbolReference(type,x).status).join(' ');
+ return '<tr data-search="'+e((type+' '+d.tr+' '+d.en).toLocaleLowerCase('tr'))+'" data-status="'+statuses+'"><th>'+e(d.tr)+'<small>'+e(d.en)+' · '+e(type)+'</small></th>'+cells+'</tr>';
+}).join('');
+const total=Object.keys(catalog).length*2;
+const sources=Object.entries(symbolSources).map(([k,v])=>'<li id="source-'+k+'"><strong>'+k+'</strong> · <a href="'+e(v.url)+'">'+e(v.title)+'</a></li>').join('');
+const html='<!doctype html><html lang="tr"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>ÖğrenciLab V0.24 sembol denetimi</title><style>*{box-sizing:border-box}body{font:14px Segoe UI,Arial,sans-serif;background:#eaf1f6;color:#233d50;margin:0}main{max-width:1160px;margin:auto;padding:24px}h1{font-size:26px;margin:4px 0}p{line-height:1.5;margin:6px 0}header{border-bottom:1px solid #abc5d7;margin-bottom:16px}.tools{display:flex;gap:12px;align-items:center;position:sticky;top:0;background:#eaf1f6;padding:12px 0;z-index:1}input,select{padding:9px;background:white;border:1px solid #b0c4d4;border-radius:4px}table{width:100%;border-collapse:collapse;background:white;border:1px solid #bacfdd}thead{background:#dbeaf4}th,td{padding:9px;text-align:left;border:1px solid #d7e5ee}th:first-child{width:31%}td{text-align:center;width:34.5%}small{display:block;color:#607989;font-weight:normal;margin-top:6px}svg{height:120px;width:100%;max-width:240px;background:#fff}.compared{color:#24734b}.adapted{color:#25588a}.draft{color:#99621e}a{color:#1d6294}tr[hidden]{display:none}td p{font-size:12px;color:#637585}.symbol{border:1px solid #e1e8ee;background:white}</style><main><header><h1>ÖğrenciLab V0.24 · Sembol karşılaştırması</h1><p>'+Object.keys(catalog).length+' komponent, '+total+' profil gösterimi: '+counts.compared+' çizimle karşılaştırıldı; '+counts.adapted+' kaynak ailesinden uyarlama; '+counts.draft+' tam şekil doğrulaması bekliyor. Bu denetim resmî uygunluk onayı değildir.</p><p>IEC/DIN Avrupa, ANSI/NEMA Amerikan endüstriyel çizim geleneğidir. IEC 60617 tam veritabanı erişimi ve güncel Amerikan norm kataloğu olmadan resmî kimlik numarası veya uygunluk beyanı verilmez. Ortak semboller gereksiz değiştirilmez. Sensörlerde 2007 Ek F bilgilendirici örnekleri kullanılmıştır; 2019 sürümü ek doğrulama gerektirir.</p><details><summary>Kaynaklar ve kapsam</summary><ul>'+sources+'</ul></details></header><div class="tools"><input id="search" placeholder="Komponent ara..."><select id="status"><option value="">Bütün gösterimler</option><option value="compared">Karşılaştırılan</option><option value="adapted">Uyarlama</option><option value="draft">Tam norm doğrulaması bekleyen</option></select><span id="count"></span></div><table><thead><tr><th>Komponent</th><th>IEC / DIN</th><th>ANSI / NEMA</th></tr></thead><tbody>'+rows+'</tbody></table></main><script>const search=document.getElementById("search"),status=document.getElementById("status"),rows=[...document.querySelectorAll("tbody tr")];function filter(){const q=search.value.toLocaleLowerCase("tr");let n=0;for(const row of rows){row.hidden=!row.dataset.search.includes(q)||status.value&&!row.dataset.status.split(" ").includes(status.value);if(!row.hidden)n++}document.getElementById("count").textContent=n+" komponent"}search.oninput=status.onchange=filter;filter()</script></html>';
+fs.writeFileSync(process.argv[2]||new URL('../docs/Sembol_Karsilastirma_V0.24.html',import.meta.url),html);
+fs.writeFileSync(new URL('../docs/symbol-references.json',import.meta.url),JSON.stringify({sources:symbolSources,records:symbolReferenceRecords(),counts},null,2));
+console.log(JSON.stringify({total,...counts}));

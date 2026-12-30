@@ -1,0 +1,24 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {empty,ports,key,validate,catalog} from '../src/engine.mjs';
+import {ElectronicSession} from '../src/electronic-engine.mjs';
+import {convertCircuitJsLegacy} from '../src/circuitjs-import.mjs';
+import {digitalOutputs,nextDigitalState} from '../src/digital-state.mjs';
+function circuit(parts){const p={...empty(),solver:'electronic'};for(const [i,[type,id,nets,args={}]] of parts.entries()){const c={type,id,tag:id,x:200+440*(i%5),y:220+440*Math.floor(i/5),rot:0,...args};p.components.push(c);for(const [j,pin] of ports(c).entries()){if(nets[j]==null)continue;const tag=nets[j],label={type:'sheetLink',id:id+'N'+j,tag,rot:0,x:pin[0]+40,y:pin[1]};p.components.push(label)}}return validate(p)}
+const close=(v,n,tol=.001)=>assert.ok(Math.abs(v-n)<tol,v+' expected '+n);
+function run(p,n=1,pressed={}){const e=new ElectronicSession(p);let s;for(let i=0;i<n;i++){s=e.step(pressed);assert.ok(s.stable&&!s.short&&!s.blocked,s.electronicReason)}return s}
+for(const op of ['vcvs','vccs','cccs','ccvs','ccII'])test('Controlled source '+op+' obeys its constitutive equation',()=>{
+ const parts=[['battery','B',['P','0'],{voltage:5}],['earth','E',['0']],['resistor','L',['O','0'],{r:100}]];
+ if(op==='ccII')parts.push(['resistor','X',['X','0'],{r:100}],['ccII','U',['X','P','O'],{elGain:1}]);
+ else if(op==='cccs'||op==='ccvs')parts.push(['resistor','R',['P','S'],{r:100}],[op,'U',['S','0','O','0'],{elGain:op==='cccs'?-2:100}]);
+ else parts.push([op,'U',['P','0','O','0'],{elGain:op==='vcvs'?2:-.01}]);
+ const p=circuit(parts),s=run(p),expected={vcvs:10,vccs:5,cccs:10,ccvs:5,ccII:5}[op];close(s.cvolts.L,expected);
+ assert.ok(Object.keys(s.voltage).length>new ElectronicSession(p).n);
+});
+test('CCII negative output and labelled terminal measurement',()=>{const p=circuit([['battery','B',['P','0'],{voltage:5}],['earth','E',['0']],['resistor','R',['X','0'],{r:100}],['ccII','U',['X','P','O'],{elGain:-1}],['resistor','L',['O','0'],{r:100}]]),s=run(p);close(s.cvolts.L,-5);const load=p.components.find(c=>c.id==='L');close(s.voltage[key(ports(load)[0])],-5)});
+test('Capacitor initial voltage and ESR produce RC time-domain response',()=>{const p=circuit([['capacitor','C',['P','0'],{capacitance:1000,elCapInitial:10,elCapESR:10}],['resistor','R',['P','0'],{r:90}],['earth','E',['0']]]);const s=run(p);close(s.cvolts.R,10*90/100.2,.001);close(s.dynamic.C.capacitorVoltage,10*100/100.2,.001)});
+test('Source series resistance gives predictable loaded voltage',()=>{const p=circuit([['battery','B',['P','0'],{voltage:10,elSourceR:100}],['resistor','R',['P','0'],{r:100}],['earth','E',['0']]]);close(run(p).cvolts.R,5)});
+test('SPDT changes the selected branch, with no connection between throws',()=>{const p=circuit([['battery','B',['P','0'],{voltage:12}],['earth','E',['0']],['spdt','S',['P','A','D']],['resistor','R1',['A','0'],{r:100}],['resistor','R2',['D','0'],{r:100}]]);let s=run(p);assert.ok(s.cvolts.R1>11.9&&s.cvolts.R2<.01);s=run(p,1,{S:true});assert.ok(s.cvolts.R2>11.9&&s.cvolts.R1<.01)});
+test('Electronic relay RL coil operates after delay, releases and has break-before-make',()=>{const p=circuit([['battery','B',['P','0'],{voltage:12}],['earth','E',['0']],['switch','S',['P','C']],['elRelay1','K',['P','N','Y','C','0'],{elRelayDelay:.003}],['resistor','R1',['N','0'],{r:100}],['resistor','R2',['Y','0'],{r:100}]]);const e=new ElectronicSession(p);let s=e.step();assert.ok(s.cvolts.R1>11.9&&s.cvolts.R2<.01);let bothOff=false;for(let i=0;i<100;i++){s=e.step({S:true});assert.ok(s.stable);if(!s.poleClosed.K.some(Boolean))bothOff=true}assert.ok(bothOff&&s.dynamic.K.on&&s.cvolts.R2>11.9&&s.cvolts.R1<.01);for(let i=0;i<160;i++)s=e.step();assert.ok(!s.dynamic.K.on&&s.cvolts.R1>11.9)});
+test('Numeric indicator and enlarged counter width',()=>{const p=circuit([['logicInput','I1',['A'],{initialClosed:true}],['logicInput','I3',['C'],{initialClosed:true}],['earth','E',['0']],['display4','D',['A','0','C','0'],{displayBase:16}]]);assert.equal(run(p).dynamic.D.display,'5');const d=catalog.counter8;const q=nextDigitalState({},d,{count:255,clock:false},[5,0]);assert.equal(q.count,0);assert.deepEqual(digitalOutputs(d,q),Array(8).fill(false));});
+test('XML parser retains named connections and rejects external entities or unknown elements',()=>{const xml='<cir><R x="0 0 0 -40" wf="0" maxv="10"/><ln x="0 0 20 0" te="A"/><ln x="160 0 180 0" te="A"/><r x="160 0 160 80" r="100"/><g x="160 80 160 120" f="0"/></cir>';const p=convertCircuitJsLegacy(xml),s=run(p),r=p.components.find(c=>c.type==='resistor');close(Math.abs(s.current[r.id]),.1);assert.ok(p.components.some(c=>c.type==='sheetLink'));assert.throws(()=>convertCircuitJsLegacy(xml.replace('</cir>','<junk x="1 2 3 4"/></cir>')));assert.throws(()=>convertCircuitJsLegacy('<!DOCTYPE cir [<!ENTITY a SYSTEM "file:///etc/passwd">]>'+xml))});
